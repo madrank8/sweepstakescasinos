@@ -1,0 +1,562 @@
+<style>
+.wr-article {
+    --bg:#faf8f0;
+    --ink:#10081e;
+    --ink-soft:#3d3552;
+    --ink-mute:#6f6880;
+    --amber:#fbbf24;
+    --gold:#d4a017;
+    --gold-deep:#b8880f;
+    --purple:#2d1b69;
+    --purple-deep:#10081e;
+    --green:#059669;
+    --rose:#9f1239;
+    --rose-bg:#ffe4e6;
+    --line:#e5dfcf;
+  }
+.wr-article * {box-sizing:border-box;margin:0;padding:0;}
+.wr-article {scroll-behavior:smooth;}
+.wr-article {
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:17px;
+    line-height:1.68;
+  }
+.wr-article .hero {
+    background:linear-gradient(160deg,#10081e 0%,#1d1145 55%,#2d1b69 100%);
+    color:#fff;
+    padding:56px 24px 48px;
+  }
+.wr-article .wrap {max-width:760px;margin:0 auto;}
+.wr-article .hero .kicker {
+    font-family:"DM Sans",sans-serif;
+    font-weight:700;
+    font-size:13px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--amber);
+    margin-bottom:18px;
+  }
+.wr-article h1 {
+    font-family:"Cormorant Garamond",serif;
+    font-weight:700;
+    font-size:clamp(34px,5.6vw,48px);
+    line-height:1.12;
+    margin-bottom:18px;
+  }
+.wr-article .hero .deck {
+    font-size:18px;
+    line-height:1.6;
+    color:#e8e4f4;
+    max-width:640px;
+  }
+.wr-article .hero .meta {
+    margin-top:26px;
+    font-family:"DM Sans",sans-serif;
+    font-size:13px;
+    color:#b9b0d6;
+    letter-spacing:.02em;
+  }
+.wr-article .hero .meta strong {color:#fff;font-weight:600;}
+.wr-article main .wrap {padding-top:40px;padding-bottom:24px;}
+.wr-article .lead-slot {margin:0 0 8px;}
+.wr-article h2 {
+    font-family:"Cormorant Garamond",serif;
+    font-weight:800;
+    font-size:clamp(24px,3.4vw,29px);
+    line-height:1.2;
+    margin:52px 0 16px;
+    color:var(--ink);
+  }
+.wr-article h3 {
+    font-family:"DM Sans",sans-serif;
+    font-weight:700;
+    font-size:16px;
+    margin:30px 0 10px;
+    color:var(--purple);
+    letter-spacing:.01em;
+  }
+.wr-article p {margin:0 0 18px;}
+.wr-article a {color:var(--gold-deep);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;}
+.wr-article a:hover {color:var(--purple);}
+.wr-article strong {font-weight:700;}
+.wr-article figure {
+    width:100%;
+    margin:30px 0 34px;
+    border:none;
+    background:transparent;
+    padding:0;
+  }
+.wr-article figcaption {
+    font-size:13.5px;
+    line-height:1.55;
+    color:var(--ink-mute);
+    margin-top:12px;
+    font-family:"DM Sans",sans-serif;
+  }
+.wr-article figcaption strong {color:var(--ink-soft);}
+.wr-article .callout {
+    border-left:3px solid var(--amber);
+    background:#fff;
+    padding:16px 20px;
+    margin:26px 0;
+    border-radius:3px;
+    font-size:15.5px;
+  }
+.wr-article .callout .tag {
+    font-family:"DM Sans",sans-serif;
+    font-weight:700;
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--gold-deep);
+    display:block;
+    margin-bottom:6px;
+  }
+.wr-article .label-inference {
+    display:inline-block;
+    font-family:"DM Sans",sans-serif;
+    font-weight:700;
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--rose);
+    background:var(--rose-bg);
+    padding:3px 9px;
+    border-radius:3px;
+    margin-bottom:10px;
+  }
+.wr-article .label-evidence {
+    display:inline-block;
+    font-family:"DM Sans",sans-serif;
+    font-weight:700;
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--green);
+    background:#e6f5ef;
+    padding:3px 9px;
+    border-radius:3px;
+    margin-bottom:10px;
+  }
+.wr-article /* generic table */
+  table {width:100%;border-collapse:collapse;font-size:14px;line-height:1.45;}
+.wr-article th {
+    font-family:"DM Sans",sans-serif;
+    font-size:11.5px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    color:var(--ink-mute);
+    text-align:left;
+    padding:8px 10px;
+    border-bottom:2px solid var(--ink);
+  }
+.wr-article td {padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+.wr-article tr:last-child td {border-bottom:none;}
+.wr-article .tbl-scroll {overflow-x:auto;}
+.wr-article /* excerpt */
+  .excerpt {
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:3px;
+    padding:22px 24px;
+    font-size:14.5px;
+    line-height:1.7;
+  }
+.wr-article .excerpt .doc {
+    font-family:"DM Sans",sans-serif;
+    font-weight:700;
+    font-size:12px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--ink-mute);
+    margin-bottom:12px;
+  }
+.wr-article .excerpt p {margin-bottom:14px;color:#2b2440;}
+.wr-article .excerpt p:last-child {margin-bottom:0;}
+.wr-article .hl-shadow {
+    background:linear-gradient(transparent 55%,#fde68a 55%);
+    font-weight:600;
+    padding:0 1px;
+  }
+.wr-article .hl-forfeit {
+    background:linear-gradient(transparent 55%,#fecdd3 55%);
+    font-weight:600;
+    padding:0 1px;
+  }
+.wr-article .key {
+    display:flex;flex-wrap:wrap;gap:16px;
+    font-family:"DM Sans",sans-serif;font-size:12.5px;color:var(--ink-soft);
+    margin:12px 0 4px;
+  }
+.wr-article .key span {display:flex;align-items:center;gap:6px;}
+.wr-article .sw {width:13px;height:13px;border-radius:2px;display:inline-block;}
+.wr-article /* heatmap */
+  .hm td, .wr-article .hm th {text-align:center;padding:7px 6px;font-size:12.5px;}
+.wr-article .hm td.state {text-align:left;font-weight:600;white-space:nowrap;}
+.wr-article .hm .c0 {background:#f1eee2;color:#6f6880;}
+.wr-article .hm .c1 {background:#f5d989;color:#2d1b69;font-weight:700;}
+.wr-article .hm .c2 {background:#8c6204;color:#ffffff;font-weight:700;}
+.wr-article .hm th {border-bottom:2px solid var(--ink);}
+.wr-article /* dumbbell */
+  .db-panel {margin-bottom:26px;}
+.wr-article .db-panel .panel-title {
+    font-family:"DM Sans",sans-serif;font-weight:700;font-size:13px;
+    letter-spacing:.06em;text-transform:uppercase;color:var(--purple);
+    margin-bottom:4px;
+  }
+.wr-article .db-panel .panel-sub {font-size:13px;color:var(--ink-mute);margin-bottom:10px;}
+.wr-article .db-row {
+    display:grid;grid-template-columns:170px 1fr;align-items:center;gap:10px;
+    padding:10px 0 6px;font-size:13px;
+  }
+.wr-article .db-label {font-weight:600;text-align:right;color:var(--ink-soft);}
+.wr-article .db-track {position:relative;height:22px;background:#f1eee2;border-radius:2px;}
+.wr-article .db-gap {position:absolute;top:9px;height:4px;background:var(--amber);border-radius:2px;}
+.wr-article .db-gap.early {background:var(--gold);}
+.wr-article .db-dot {position:absolute;top:6px;width:10px;height:10px;border-radius:50%;transform:translateX(-5px);}
+.wr-article .db-dot.exit {background:var(--purple);z-index:2;}
+.wr-article .db-dot.law {background:#fff;border:2.5px solid var(--rose);width:11px;height:11px;top:5px;z-index:2;}
+.wr-article .db-days {
+    position:absolute;top:-18px;transform:translateX(-50%);
+    font-family:"DM Sans",sans-serif;font-size:11px;font-weight:700;color:var(--gold-deep);
+    white-space:nowrap;line-height:1;
+  }
+.wr-article .db-lawline {position:absolute;top:-4px;bottom:-4px;width:0;border-left:2px dashed var(--rose);z-index:2;}
+.wr-article .db-axis {display:grid;grid-template-columns:170px 1fr;gap:10px;margin-top:6px;}
+.wr-article .db-axis .ticks {
+    display:flex;justify-content:space-between;
+    font-family:"DM Sans",sans-serif;font-size:11px;color:var(--ink-mute);
+  }
+.wr-article /* contrast */
+  .contrast {display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.wr-article .contrast .col {border-radius:3px;padding:18px 20px;font-size:14px;line-height:1.55;}
+.wr-article .contrast .col.law {background:#e6f5ef;border-top:3px solid var(--green);}
+.wr-article .contrast .col.shadow {background:#f4ecdc;border-top:3px solid var(--gold-deep);}
+.wr-article .contrast .col h4 {
+    font-family:"DM Sans",sans-serif;font-size:14px;font-weight:700;margin-bottom:12px;
+  }
+.wr-article .contrast .row-q {font-family:"DM Sans",sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-mute);margin-top:10px;}
+.wr-article .contrast .row-a {margin-bottom:2px;}
+.wr-article /* causal chain */
+  .chain {display:flex;flex-direction:column;gap:0;}
+.wr-article .chain .step {
+    display:grid;grid-template-columns:44px 1fr;gap:14px;padding:12px 0;position:relative;
+  }
+.wr-article .chain .num {
+    width:34px;height:34px;border-radius:50%;
+    background:var(--purple);color:#fff;
+    font-family:"DM Sans",sans-serif;font-weight:700;font-size:15px;
+    display:flex;align-items:center;justify-content:center;
+    margin-top:2px;
+  }
+.wr-article .chain .step::before {
+    content:"";position:absolute;left:16.5px;top:48px;bottom:-6px;width:1.5px;background:#d8d0ba;
+  }
+.wr-article .chain .step:last-child::before {display:none;}
+.wr-article .chain .step .t {font-weight:700;font-size:15px;}
+.wr-article .chain .step .d {font-size:14px;color:var(--ink-soft);line-height:1.55;}
+.wr-article .chain .step .src {font-size:12px;color:var(--ink-mute);font-family:"DM Sans",sans-serif;}
+.wr-article .chain .step.danger .num {background:var(--rose);}
+.wr-article /* decision tree */
+  .tree .node {
+    border:1px solid var(--line);background:#fff;border-radius:3px;
+    padding:12px 16px;font-size:14px;line-height:1.5;
+  }
+.wr-article .tree .node.q {background:var(--purple);color:#fff;border:none;font-weight:600;}
+.wr-article .tree .node.act {border-left:3px solid var(--amber);}
+.wr-article .tree .node.safe {border-left:3px solid var(--green);}
+.wr-article .tree .branch {margin:8px 0 8px 22px;border-left:2px solid #d8d0ba;padding-left:18px;display:flex;flex-direction:column;gap:8px;}
+.wr-article .tree .yn {
+    font-family:"DM Sans",sans-serif;font-weight:700;font-size:11px;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--gold-deep);margin:10px 0 4px;
+  }
+.wr-article .footnote {
+    font-size:13px;color:var(--ink-mute);line-height:1.6;
+    border-top:1px solid var(--line);margin-top:44px;padding-top:20px;
+  }
+.wr-article .footnote p {margin-bottom:10px;}
+.wr-article ul.plain {margin:0 0 18px 22px;}
+.wr-article ul.plain li {margin-bottom:8px;}
+@media(max-width:640px) {
+.wr-article {font-size:16px;}
+.wr-article .db-row {grid-template-columns:110px 1fr;}
+.wr-article .db-axis {grid-template-columns:110px 1fr;}
+.wr-article .contrast {grid-template-columns:1fr;}
+.wr-article .hero {padding:40px 18px 36px;}
+.wr-article table {font-size:12.5px;}
+.wr-article th, .wr-article td {padding:7px 6px;}
+  }
+
+.wr-article { box-shadow: 0 0 0 100vmax #faf8f0; clip-path: inset(0 -100vmax); }
+
+
+
+
+
+.wr-article .wr-lead { margin: 26px 0 30px; } .wr-article .wr-lead img { width: 100%; height: auto; display: block; border-radius: 3px; }
+</style>
+<div class="wr-article">
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">Sweepstakes Wiz · State Tracker</div>
+    <h1>The Shadow Ban Map: Which Sweepstakes Casinos Are Leaving Your State Before Any Law Forces Them To</h1>
+    <p class="deck">On December 1, Stake.us dropped five states by editing its terms and conditions. It is not the only operator doing this. We assembled the ledger of silent exits and built an early-warning map of the states operators are pricing in next.</p>
+    <div class="meta">Reviewed by <strong>Ilija Milosevic</strong>, iGaming analyst · Updated <strong>December 2, 2026</strong> · Re-checked monthly</div>
+  </div>
+</div>
+
+<div class="article-body">
+  <div class="wrap">
+
+    <figure class="wr-lead"><img src="/images/news/shadow-ban-map-which-sweepstakes-casinos-lead.jpg" alt="Smartphone on nighttime table showing casino app location block" width="1536" height="864" loading="eager"></figure>
+
+    <p>Texas players who opened Stake.us this week found they could no longer play. Nothing happened in Texas. No bill passed, no regulator wrote a letter, no attorney general filed suit. The restriction exists only in an edited terms-and-conditions document that the operator updated without telling anyone. Deadspin's Ian Valentino <a href="https://deadspin.com/sweepstakes-casinos/legal-news/stake-us-removes-five-more-states-from-its-sweepstakes-casino-footprint/" rel="nofollow">reported the change on December 1</a>: Stake.us added Texas, California, Michigan, Massachusetts, and Georgia to its restricted list, shrinking its US footprint by roughly 98 million people (about 59 million once you exclude California, which was already banned by law).</p>
+
+    <p>Valentino asked why these five states, and why now. The answer he landed on, uncertainty, is correct, but it describes only one operator. The bigger story is that Stake.us is following a playbook dozens of operators already use. They leave states through terms edits and geoblocks, sometimes years before any law requires it, and the players affected usually find out at login with a Sweeps Coin balance still sitting in the account.</p>
+
+    <p>Every tracker in this space maps the laws. Fourteen states now block dual-currency sweepstakes casinos, ten by explicit statute and four under pre-existing gambling law, according to our reading of <a href="https://www.gambling.com/us/sweepstakes-casinos/legal" rel="nofollow">gambling.com's 50-state guide</a> and <a href="https://settlementinsight.com/sweepstakes-casino-lawsuits" rel="nofollow">Settlement Insight's case tracker</a>. That map is well covered. The layer underneath, the states where operators pull out with no statute behind the decision, is barely tracked. We spent the past two days pulling that layer together from trade press, state trackers, and the operators' own terms documents. This page is the result: a ledger of documented shadow exits, and an early-warning board for the states where operators' own risk models are already flashing.</p>
+
+    <h2>The four layers of a sweepstakes ban</h2>
+
+    <p>When a sweepstakes casino disappears from your state, one of four things happened. The coverage almost always assumes the first.</p>
+
+    <p><strong>Layer one: a statute.</strong> Ten states ban dual-currency sweeps by law, from Montana's SB 555 (the first, effective October 1, 2025) to Oklahoma's SB 1589 (effective November 1, 2026). Washington, Idaho, Michigan, and Nevada make up the other four, blocked under pre-existing gambling law or regulator enforcement. These exits are public and dated, and they usually come with a redemption window. Indiana's ban, for example, gave players <a href="https://www.lines.com/indiana-sweepstakes-ban-45-days-to-redeem-your-coins" rel="nofollow">45 days to redeem Sweeps Coins</a>.</p>
+
+    <p><strong>Layer two: a letter.</strong> Regulators or attorneys general in at least nine states have sent cease-and-desist orders without any statute being passed: Arizona, Delaware, Illinois, Louisiana, Maryland, Mississippi, New York, Pennsylvania, and Tennessee, <a href="https://settlementinsight.com/sweepstakes-casino-lawsuits" rel="nofollow">per Settlement Insight's tally</a>. Operators comply, and the state goes dark. The Illinois Gaming Board's letters to more than 60 operators in February 2026 are the largest single salvo so far.</p>
+
+    <p><strong>Layer three: the shadow exit.</strong> No statute, no letter addressed to the brand. The operator's lawyers look at lawsuit volume, subpoena activity, felony bills moving in neighboring states, and payment-processor pressure, and decide a state stops being worth the risk. The change lands in the "Restricted Territories" clause of the terms, and geoblocking does the rest. West Virginia is the clearest mass example: Attorney General Patrick Morrisey's office issued 47 subpoenas in July 2025, and more than 40 platforms left the state without a single piece of legislation passing, <a href="https://www.lines.com/sweepstakes-casinos/states" rel="nofollow">per Lines.com's state tracker</a>.</p>
+
+    <p><strong>Layer four: jumping the gun.</strong> Even where a law exists, operators routinely set their own exit dates ahead of the statutory one, which silently shortens the time players have to redeem.</p>
+
+    <div class="callout">
+      <span class="tag">Why this matters for your balance</span>
+      In a statutory ban, the state sets the clock and operators announce it. In a shadow exit, the operator sets the clock, and the terms of service decide what happens to whatever you have not redeemed. Those terms are not generous.
+    </div>
+
+    <h2>The shadow-exit ledger</h2>
+
+    <p><span class="label-evidence">Evidence</span></p>
+
+    <p>Every row below is documented: trade-press reporting, official state actions, or the operator's own published terms. "Notice" means an announcement to players; "n/a" means we found none.</p>
+
+    <figure data-visual-form="data-table">
+      <div class="tbl-scroll">
+      <table>
+        <thead>
+          <tr><th>Brand(s)</th><th>State(s)</th><th>When</th><th>Driver</th><th>Notice</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Stake.us</strong></td><td>TX, GA, MA</td><td>Dec 1, 2026</td><td>T&amp;C edit; no law or order in these three states</td><td>n/a</td></tr>
+          <tr><td>Stake.us</td><td>CA, MI</td><td>Dec 1, 2026</td><td>Same edit; CA already banned (AB 831), MI under MGCB enforcement since 2024</td><td>n/a</td></tr>
+          <tr><td><strong>40+ platforms</strong></td><td>WV</td><td>From Jul 2025</td><td>47 AG subpoenas; no legislation ever passed</td><td>Varied</td></tr>
+          <tr><td>VGW (Chumba, LuckyLand)</td><td>KY</td><td>2023; partial re-entry Sep 2025</td><td>$11.75M class settlement; AG suit followed</td><td>n/a</td></tr>
+          <tr><td>VGW</td><td>NJ</td><td>Jul 2025</td><td>Sweeps Coins withdrawn weeks before A5447 was signed Aug 15</td><td>n/a</td></tr>
+          <tr><td>VGW</td><td>WV</td><td>Nov 6, 2025</td><td>Sweeps Coins withdrawn amid subpoena wave</td><td>n/a</td></tr>
+          <tr><td>VGW</td><td>DE</td><td>2023, renewed 2025</td><td>Division of Gaming Enforcement cease-and-desist; VGW complied</td><td>n/a</td></tr>
+          <tr><td>RubySweeps</td><td>NV</td><td>Aug 2025</td><td>Left a month before SB 256 took effect Oct 1</td><td>n/a</td></tr>
+          <tr><td><strong>Mega Bonanza, Jackpota</strong></td><td>IN, ME</td><td>Jun 2, 2026</td><td>Full block 29 days before Indiana's law, 57 days before Maine's; also kept AL and GA excluded</td><td>Terms update</td></tr>
+          <tr><td>ACE Casino</td><td>IN, ME</td><td>May 27, 2026</td><td>Preemptive full exclusion</td><td>n/a</td></tr>
+          <tr><td>Baba Casino</td><td>IN, ME</td><td>May 17, 2026 onward</td><td>Phased: registrations stopped May 17, redemptions until Jun 14, full cutoff Jun 21</td><td>Phased notice</td></tr>
+          <tr><td>Modo.us</td><td>IN, ME</td><td>May 29, 2026</td><td>Moved to "GC Only States": Sweeps play removed, Gold Coins kept</td><td>Terms update</td></tr>
+          <tr><td>McLuck, Hello Millions, PlayFame, SpinBlitz</td><td>IN, ME</td><td>Jul 1 / Jul 15, 2026</td><td>T&amp;C exit dates; Maine date beat the law by 14 days</td><td>Terms update</td></tr>
+          <tr><td>Pulsz, Pulsz Bingo, Ruby Sweeps</td><td>IN</td><td>May 2026</td><td>Withdrew ahead of the Jul 1 effective date</td><td>n/a</td></tr>
+          <tr><td>High 5, Baba</td><td>IA</td><td>Before Jul 1, 2026</td><td>Left ahead of new cease-and-desist powers under SF 2289</td><td>n/a</td></tr>
+          <tr><td>Smiles Casino</td><td>IL</td><td>Mar 2026</td><td>After Feb 5 C&amp;D letters to 65 operators</td><td>n/a</td></tr>
+          <tr><td><strong>Pulsz</strong></td><td>AL, WV, MD</td><td>TOU v5.2, Sep 1, 2026</td><td>Precautionary: none of the three states bans sweeps; we verified clause 3.4 directly</td><td>Terms update</td></tr>
+          <tr><td>McLuck, Hello Millions, SpinBlitz, PlayFame</td><td>AL, GA</td><td>2025; restored Aug 7, 2025</td><td>Civil lawsuits; Spree followed in Sep; Mega Bonanza and Jackpota kept both states excluded</td><td>n/a</td></tr>
+          <tr><td>High 5, Hello Millions</td><td>AL</td><td>2025, ongoing</td><td>Self-exclusion amid class-action cluster (21 new filings Jan 2026)</td><td>n/a</td></tr>
+          <tr><td>McLuck, Hello Millions, SpinBlitz, PlayFame, High 5, Stake.us</td><td>OK</td><td>Nov 1, 2026</td><td>Statutory ban (SB 1589); several operators set exit dates earlier than the law's date</td><td>Operator notices</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <figcaption><strong>The ledger of exits that went beyond what the law required, or beat it.</strong> Sources: <a href="https://deadspin.com/sweepstakes-casinos/legal-news/stake-us-removes-five-more-states-from-its-sweepstakes-casino-footprint/" rel="nofollow">Deadspin</a> (Stake.us), <a href="https://www.lines.com/sweepstakes-casinos/states" rel="nofollow">Lines.com</a> (WV, KY, MN, MD), <a href="https://www.oddstrader.com/news/sweepstakes-casino-operators-pull-back-from-indiana-and-maine-after-new-bans/" rel="nofollow">OddsTrader</a> (Indiana and Maine exit dates), <a href="https://www.gambling.com/us/sweepstakes-casinos/legal" rel="nofollow">gambling.com</a> (AL, GA, IA, IL, DE), <a href="https://settlementinsight.com/sweepstakes-casino-lawsuits" rel="nofollow">Settlement Insight</a> (KY, lawsuit counts), Pulsz Terms of Use v5.2 (read directly, Dec 2, 2026), <a href="https://rg.org/casinos/sweepstakes-casinos/newest-sweepstakes-casinos" rel="nofollow">rg.org</a> (Oklahoma exits). Checked December 2, 2026; availability changes fast.</figcaption>
+    </figure>
+
+    <p>Shadow exits cluster around lawsuit risk as much as around regulators. Alabama has no ban, no regulator action, and yet multiple major brands self-exclude there, because it has become the busiest venue for gambling-loss-recovery class actions, with 21 new filings in January 2026 alone per gambling.com's state guide. Georgia and Kentucky show the same litigation-driven behavior. The exits also reverse: B-Two Operations pulled four brands out of Alabama and Georgia in 2025 and restored access that August, and smaller operators re-entered Kentucky in September 2025 after VGW's departure. Reversibility like that marks these moves as portfolio decisions rather than legal conclusions.</p>
+
+    <h2>Operators beat the law by two to eight weeks</h2>
+
+    <p><span class="label-evidence">Evidence</span></p>
+
+    <p>Indiana and Maine both banned sweeps in the 2026 session, Indiana effective July 1 and Maine effective July 29. The operators did not wait for either date. <a href="https://www.oddstrader.com/news/sweepstakes-casino-operators-pull-back-from-indiana-and-maine-after-new-bans/" rel="nofollow">OddsTrader's exit tracker</a> recorded a patchwork of self-set deadlines, every one of them on or before the law's date, most of them weeks ahead. The chart shows each brand's exit date against the statutory deadline. The gap is time that existed on paper for players to redeem, and vanished in practice.</p>
+
+    <figure data-visual-form="dumbbell-chart faceting">
+      <div class="db-panel">
+        <div class="panel-title">Indiana panel · law took effect July 1, 2026</div>
+        <div class="panel-sub">Purple dot: the brand's own exit date. Red ring: the statutory deadline. Amber bar: days of redemption time the early exit removed.</div>
+        <div style="position:relative;">
+          <div class="db-row"><div class="db-label">Baba (registrations)</div><div class="db-track"><div class="db-lawline" style="left:68.5%"></div><div class="db-gap" style="left:18%;width:50.5%"></div><div class="db-dot exit" style="left:18%"></div><div class="db-dot law" style="left:68.5%"></div><div class="db-days" style="left:43%">45 days early</div></div></div>
+          <div class="db-row"><div class="db-label">ACE Casino</div><div class="db-track"><div class="db-lawline" style="left:68.5%"></div><div class="db-gap" style="left:29.2%;width:39.3%"></div><div class="db-dot exit" style="left:29.2%"></div><div class="db-dot law" style="left:68.5%"></div><div class="db-days" style="left:49%">35 days early</div></div></div>
+          <div class="db-row"><div class="db-label">Modo.us (SC removed)</div><div class="db-track"><div class="db-lawline" style="left:68.5%"></div><div class="db-gap" style="left:31.5%;width:37%"></div><div class="db-dot exit" style="left:31.5%"></div><div class="db-dot law" style="left:68.5%"></div><div class="db-days" style="left:50%">33 days early</div></div></div>
+          <div class="db-row"><div class="db-label">Mega Bonanza, Jackpota</div><div class="db-track"><div class="db-lawline" style="left:68.5%"></div><div class="db-gap" style="left:36%;width:32.5%"></div><div class="db-dot exit" style="left:36%"></div><div class="db-dot law" style="left:68.5%"></div><div class="db-days" style="left:52%">29 days early</div></div></div>
+          <div class="db-row"><div class="db-label">McLuck family</div><div class="db-track"><div class="db-lawline" style="left:68.5%"></div><div class="db-dot exit" style="left:68.5%"></div><div class="db-dot law" style="left:68.5%;opacity:0"></div><div class="db-days" style="left:60%">on the day</div></div></div>
+          <div class="db-axis"><div></div><div class="ticks"><span>May 1</span><span>Jun 1</span><span>Jul 1</span><span>Jul 29</span></div></div>
+        </div>
+      </div>
+      <div class="db-panel">
+        <div class="panel-title">Maine panel · law took effect July 29, 2026</div>
+        <div class="panel-sub">Same brands, same moves. Because Maine's effective date landed four weeks later, the same exit dates removed far more redemption time.</div>
+        <div style="position:relative;">
+          <div class="db-row"><div class="db-label">Baba (registrations)</div><div class="db-track"><div class="db-lawline" style="left:100%"></div><div class="db-gap" style="left:18%;width:82%"></div><div class="db-dot exit" style="left:18%"></div><div class="db-dot law" style="left:100%"></div><div class="db-days" style="left:55%">73 days early</div></div></div>
+          <div class="db-row"><div class="db-label">ACE Casino</div><div class="db-track"><div class="db-lawline" style="left:100%"></div><div class="db-gap" style="left:29.2%;width:70.8%"></div><div class="db-dot exit" style="left:29.2%"></div><div class="db-dot law" style="left:100%"></div><div class="db-days" style="left:62%">63 days early</div></div></div>
+          <div class="db-row"><div class="db-label">Mega Bonanza, Jackpota</div><div class="db-track"><div class="db-lawline" style="left:100%"></div><div class="db-gap" style="left:36%;width:64%"></div><div class="db-dot exit" style="left:36%"></div><div class="db-dot law" style="left:100%"></div><div class="db-days" style="left:66%">57 days early</div></div></div>
+          <div class="db-row"><div class="db-label">McLuck family</div><div class="db-track"><div class="db-lawline" style="left:100%"></div><div class="db-gap" style="left:84.3%;width:15.7%"></div><div class="db-dot exit" style="left:84.3%"></div><div class="db-dot law" style="left:100%"></div><div class="db-days" style="left:90%">14 days early</div></div></div>
+          <div class="db-axis"><div></div><div class="ticks"><span>May 1</span><span>Jun 1</span><span>Jul 1</span><span>Jul 29</span></div></div>
+        </div>
+      </div>
+      <figcaption><strong>Self-set exit dates versus the law's dates.</strong> OddsTrader recorded these announced timelines in May and June 2026 and clarified on October 27 that Maine's law took effect July 29 (earlier coverage had put the date at July 15). Baba's full account cutoff came June 21, ten days before Indiana's law and 38 days before Maine's. Pulsz, Pulsz Bingo, and Ruby Sweeps also withdrew from Indiana during May, without firm published dates, so they are not plotted. Oklahoma showed the same behavior in November 2026: gambling.com warned players that "many sites set their exit date earlier than the statutory one."</figcaption>
+    </figure>
+
+    <p>In practice, the statutory effective date is the outer bound of your timeline at best. When your state gets a ban bill, assume your real redemption window is whatever the operators choose, and plan around the earliest exit in the market rather than the date in the statute.</p>
+
+    <h2>We read the terms. Here is what a shadow ban looks like in the document.</h2>
+
+    <p><span class="label-evidence">Evidence, firsthand</span></p>
+
+    <p>On December 2 we pulled <a href="https://www.pulsz.com/terms-of-use" rel="nofollow">Pulsz's Terms of Use, version 5.2, effective September 1, 2026</a>, and read clause 3.4, the restricted-territories provision. Pulsz blocks fourteen states. Ten of them are banned by statute or pre-existing law. Four of them, Alabama, West Virginia, Maryland, and Arizona, have no ban statute at all. Three of those four are pure precaution by Pulsz: Arizona's regulator did name Pulsz in an August 2025 cease-and-desist round, but no Alabama, West Virginia, or Maryland law or order compels Pulsz to stay out. Clause 2.4, further down, says coins are forfeited if the service is "no longer available," with no refund. Put the two clauses together and you have the entire shadow-ban mechanism in one document.</p>
+
+    <figure data-visual-form="excerpt-callout">
+      <div class="excerpt">
+        <div class="doc">Pulsz Terms of Use v5.2 (Sep 1, 2026), read directly Dec 2, 2026</div>
+        <p><strong>3.4.</strong> You will not access the Games or Service from the states of Washington, Idaho, Michigan, Montana, Nevada, <span class="hl-shadow">Alabama</span>, Tennessee, Connecticut, New York, <span class="hl-shadow">West Virginia</span>, Louisiana, <span class="hl-shadow">Maryland</span>, California and <span class="hl-shadow">Arizona</span> or any jurisdiction outside the United States…</p>
+        <p><strong>2.4.</strong> …All Virtual Coins under this License <span class="hl-forfeit">are forfeited if Your User Account is terminated or suspended for any reason, in our sole and absolute discretion or if the Services are no longer available</span>. To the extent legally permissible… no refund will be granted, and no Virtual Coins will be credited to You or converted to cash or any other form of reimbursement.</p>
+      </div>
+      <div class="key">
+        <span><span class="sw" style="background:#fde68a;"></span> Restricted by Pulsz, though no state ban exists</span>
+        <span><span class="sw" style="background:#fecdd3;"></span> Forfeiture language that decides your balance's fate</span>
+      </div>
+      <figcaption>Pulsz also limits promotions in Mississippi, New Jersey, Indiana, Maine, and Oklahoma under the same clause, and clause 3.5 bars VPN access from restricted territory with account termination as the stated consequence. Pulsz is one of the brands we review, and its restricted list is typical of the majors: longer than the law requires.</figcaption>
+    </figure>
+
+    <p>Pulsz is one operator among many doing this. The offer disclosures on our own homepage carry exclusions for Alabama, Kentucky, Maryland, and West Virginia, four states where sweeps remain legal on paper. West Virginia, remember, never passed a law at all: 47 subpoenas were enough to empty the market. Utah has no sweeps-specific statute either, and operators self-exclude anyway because of its constitution's blanket anti-gambling language. The shadow layer is industry-wide behavior, and the only place it is written down is inside each brand's terms.</p>
+
+    <h2>Why operators leave without announcing it</h2>
+
+    <p>A shadow exit costs an operator revenue and earns it no goodwill, so the incentives have to be strong, and they are.</p>
+
+    <p><strong>Uncertainty is priced as liability.</strong> Valentino's Stake.us piece found the common thread across the five dropped states was not identical legislation but uncertainty. Texas is the largest untapped gambling market in the country with a legislature historically hostile to gambling expansion. Massachusetts has an active gaming commission and a bill, H 4431, that would ban sweeps while legalizing iGaming (it was sent to study in March 2026). Georgia has a gambling-loss-recovery statute and active civil suits. One correction to the coverage: California on Stake's list is not a shadow exit. AB 831 has banned dual-currency sweeps there since January 1, 2026, and Michigan's gaming board has enforced a functional ban with cease-and-desist letters since 2024, including one to Stake.us in January 2025. Three of the five states in that T&C edit were voluntary, which is still remarkable.</p>
+
+    <p><strong>The penalties are escalating from fines to prison.</strong> Wyoming's Select Committee on Gaming approved a draft for the 2027 session that would make operating a sweepstakes casino a felony carrying up to three years in prison, and PlayUSA reported that sweeps sites generate 80 percent of Wyoming's gaming complaints. Pennsylvania's HB 2801, with fines up to $500,000 per violation, died when the session ended November 30, and sponsors promised a retry. When the downside becomes criminal exposure, the threshold for leaving a state drops sharply.</p>
+
+    <p><strong>The chokepoint is moving to payment rails.</strong> Florida's attorney general sued Stake.us and VGW in August 2026 and named the payment processors behind them as defendants too (Worldpay, Trustly, Praxis, and Breeze Labs). Louisiana's racketeering add-on and New York's S5935A both push liability past the brands themselves, onto the processors, suppliers, and affiliates that keep them running. A processor that drops a state makes that state unserviceable for every brand at once, no legislature required.</p>
+
+    <p><strong>Silence is cheap and terms say it is allowed.</strong> Pulsz's clause 1.1 states the company may change its terms and "shall not be required" to notify players unless the law demands it. When the mechanism for leaving is a document edit, the default is no announcement, and players discover the change only when a geoblock fires.</p>
+
+    <h2>The early-warning board: where the shadow exits point next</h2>
+
+    <p><span class="label-inference">Our inference, labeled</span></p>
+
+    <p>Operators' lawyers see lawsuits, subpoena waves, failed bills, and processor pressure before the public does. When brands shadow-exit a state or load it with restrictions while it is still technically legal, they are publishing their internal risk assessment. States that accumulate those signals without a statute are the most likely candidates for 2027 legislation or enforcement. The board below scores fourteen still-legal (or still-served) jurisdictions on five documented signals.</p>
+
+    <figure data-visual-form="heatmap">
+      <div class="tbl-scroll">
+      <table class="hm">
+        <thead>
+          <tr>
+            <th style="text-align:left;">State (still legal)</th>
+            <th>Silent brand exits</th>
+            <th>Regulator C&amp;Ds</th>
+            <th>AG or city lawsuits</th>
+            <th>Failed ban bill queued for 2027</th>
+            <th>Loss-recovery statute</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="state">Pennsylvania</td><td class="c1">yes</td><td class="c2">18 letters</td><td class="c0">n/a</td><td class="c2">HB 2801, retry promised</td><td class="c0">n/a</td></tr>
+          <tr><td class="state">Minnesota</td><td class="c0">n/a</td><td class="c1">AG letters to 14</td><td class="c0">n/a</td><td class="c2">SF 4474 passed Senate, died</td><td class="c1">yes</td></tr>
+          <tr><td class="state">Maryland</td><td class="c1">several majors</td><td class="c2">named brands incl. McLuck, Stake.us</td><td class="c0">n/a</td><td class="c1">died in Senate Apr 2026</td><td class="c0">n/a</td></tr>
+          <tr><td class="state">Wyoming</td><td class="c0">n/a</td><td class="c0">n/a</td><td class="c0">n/a</td><td class="c2">felony draft, session Jan 12</td><td class="c0">n/a</td></tr>
+          <tr><td class="state">Mississippi</td><td class="c0">n/a</td><td class="c2">multiple rounds, incl. Apr 2026</td><td class="c0">n/a</td><td class="c1">SB 2104 passed Senate, died</td><td class="c1">yes</td></tr>
+          <tr><td class="state">Florida</td><td class="c0">n/a</td><td class="c0">n/a</td><td class="c2">AG sued Stake.us, VGW, processors</td><td class="c1">bills died Mar 2026</td><td class="c1">yes</td></tr>
+          <tr><td class="state">Texas</td><td class="c1">Stake.us, Dec 1</td><td class="c0">n/a</td><td class="c0">n/a</td><td class="c0">n/a</td><td class="c0">n/a</td></tr>
+          <tr><td class="state">Georgia</td><td class="c1">Stake.us, Dec 1</td><td class="c0">n/a</td><td class="c1">civil suits</td><td class="c0">n/a</td><td class="c1">yes</td></tr>
+          <tr><td class="state">Massachusetts</td><td class="c1">Stake.us, Dec 1</td><td class="c0">n/a</td><td class="c0">n/a</td><td class="c1">H 4431 sent to study</td><td class="c1">yes</td></tr>
+          <tr><td class="state">Kentucky</td><td class="c1">VGW left; smalls returned</td><td class="c0">n/a</td><td class="c2">AG suit + 12 suits in Jul 2026</td><td class="c0">n/a</td><td class="c1">yes</td></tr>
+          <tr><td class="state">Alabama</td><td class="c1">High 5, Hello Millions, others</td><td class="c0">n/a</td><td class="c2">21 new filings Jan 2026</td><td class="c0">n/a</td><td class="c1">yes, 6-month clock</td></tr>
+          <tr><td class="state">Iowa</td><td class="c1">High 5, Baba left</td><td class="c1">C&amp;D power live since Jul 1</td><td class="c0">n/a</td><td class="c0">n/a</td><td class="c0">n/a</td></tr>
+          <tr><td class="state">Illinois</td><td class="c1">Smiles; redeem-only modes</td><td class="c2">65 letters Feb 2026</td><td class="c0">n/a</td><td class="c1">bill in committee</td><td class="c1">yes</td></tr>
+          <tr><td class="state">West Virginia</td><td class="c2">40+ platforms</td><td class="c1">47 subpoenas</td><td class="c0">n/a</td><td class="c0">n/a</td><td class="c1">yes</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="key">
+        <span><span class="sw" style="background:#f1eee2;border:1px solid #ddd5c0;"></span> No documented signal</span>
+        <span><span class="sw" style="background:#f5d989;"></span> One signal</span>
+        <span><span class="sw" style="background:#8c6204;"></span> Heavy or repeated signal</span>
+      </div>
+      <figcaption><strong>Signal board for states where sweeps are still legal or still served, built from the sources linked throughout this piece.</strong> This is Sweepstakes Wiz's synthesis, offered as a read on risk rather than a prediction with odds. West Virginia sits on the board as a caution about reading it: it lost 40-plus platforms in 2025 and still has no ban law. Shadow exits show where operators smell risk; they do not guarantee legislation follows.</figcaption>
+    </figure>
+
+    <p>Reading across the board, our top of the list for 2027 action is Pennsylvania (eighteen C&amp;Ds, majors already self-excluding, a dead bill with a promised retry), Minnesota (AG demands plus a Senate-passed bill that ran out of time), Maryland (named-brand C&amp;Ds plus a House-passed bill), and Wyoming (a felony draft already cleared for the session that opens January 12). Texas, Georgia, and Massachusetts are the new entries as of this week: one brand's silent exit, no other signal yet. If a second major adds any of those three to its restricted list in the coming months, that is the single strongest tell available that more is coming, and we will update this page when it happens.</p>
+
+    <h2>What a shadow exit does to your balance</h2>
+
+    <p>A law-driven exit and a shadow exit end the same way; the difference is who controls the timeline and how much warning you get.</p>
+
+    <figure data-visual-form="contrast-visual">
+      <div class="contrast">
+        <div class="col law">
+          <h4>Exit driven by a statute</h4>
+          <div class="row-q">Announcement</div>
+          <div class="row-a">Press coverage, operator emails, regulator statements.</div>
+          <div class="row-q">Deadline</div>
+          <div class="row-a">Set in the law and published (Indiana: July 1, 2026; Oklahoma: November 1).</div>
+          <div class="row-q">Redemption window</div>
+          <div class="row-a">Often defined: Indiana allowed 45 days to redeem.</div>
+          <div class="row-q">How you hear about it</div>
+          <div class="row-a">News, then a notice from the casino.</div>
+        </div>
+        <div class="col shadow">
+          <h4>Shadow exit (T&amp;C edit)</h4>
+          <div class="row-q">Announcement</div>
+          <div class="row-a">Usually none. Clause 1.1-style terms say notification is optional.</div>
+          <div class="row-q">Deadline</div>
+          <div class="row-a">Set privately by the operator; takes effect when the geoblock ships.</div>
+          <div class="row-q">Redemption window</div>
+          <div class="row-a">Operator's discretion; terms like Pulsz 2.4 reserve outright forfeiture.</div>
+          <div class="row-q">How you hear about it</div>
+          <div class="row-a">At login, with your balance inside the account.</div>
+        </div>
+      </div>
+      <figcaption>Baba Casino's Indiana phase-out shows the kindest version of a shadow-style exit: four weeks of stepped notice and a defined redemption date (June 14). The terms reserve the right to do less. A player complaint we logged against Hello Millions describes an account banned and coins forfeited under exactly this discretion.</figcaption>
+    </figure>
+
+    <p>Do not VPN into a restricted state: clause 3.5-style provisions at every major brand make VPN play a forfeitable violation, and geolocation checks fire at purchase and redemption, so a balance built over VPN can be frozen at the moment you try to cash it out. And do not treat a "legal" status as permanent: the states in the board above are legal today, and some of the largest brands already treat several of them as restricted in their own terms.</p>
+
+    <h2>The next 30 minutes: a decision guide by state status</h2>
+
+    <figure data-visual-form="decision-tree">
+      <div class="tree">
+        <div class="node q">Check your state against the brand's own restricted list. It sits in the "Restricted Territories" or "eligible states" section of the terms, and usually in the signup footer too. Is your state listed?</div>
+        <div class="branch">
+          <div class="yn">Yes, and the state is banned by statute</div>
+          <div class="node act">Redeem inside the operator's stated window (Indiana's was 45 days; Oklahoma players were told to redeem before November 1). Complete KYC first, since verification can take 24 to 72 hours and blocks every payout. Skip the VPN entirely.</div>
+          <div class="yn">Yes, but no law bans your state (shadow restriction)</div>
+          <div class="node act">Assume the exit is already in motion. Redeem any Sweeps Coin balance above the brand's minimum now, while redemptions still process. Gift cards typically clear in 24 to 48 hours, e-wallets often under 48 hours. After that, decide whether to keep playing a product that can revoke your state by document edit.</div>
+          <div class="yn">No, but your state appears on the early-warning board</div>
+          <div class="node safe">You can play, but manage exposure: complete KYC now rather than at cash-out, keep your Sweeps balance near or below the redemption minimum so a sudden exit costs you little, and re-check the brand's terms monthly. Sessions in 2027 open within weeks; Pennsylvania, Minnesota, Maryland, and Wyoming are the bills to watch.</div>
+          <div class="yn">No, and no signals</div>
+          <div class="node safe">Business as usual. Re-check after each legislative session, and any time you see a major brand edit its terms. That edit is the earliest public signal there is.</div>
+        </div>
+      </div>
+      <figcaption>Redemption speed figures are the published ranges we track across the brands we review. Each brand sets its own minimums, so check the terms of the specific casino holding your balance.</figcaption>
+    </figure>
+
+    <h2>How we built this map</h2>
+
+    <p><span class="label-evidence">Method</span></p>
+
+    <p>The ledger rests on trade-press and regulator reporting on specific exits (<a href="https://deadspin.com/sweepstakes-casinos/legal-news/stake-us-removes-five-more-states-from-its-sweepstakes-casino-footprint/" rel="nofollow">Deadspin</a>, <a href="https://www.oddstrader.com/news/sweepstakes-casino-operators-pull-back-from-indiana-and-maine-after-new-bans/" rel="nofollow">OddsTrader</a>, <a href="https://www.lines.com/sweepstakes-casinos/states" rel="nofollow">Lines.com</a>, <a href="https://www.gambling.com/us/sweepstakes-casinos/legal" rel="nofollow">gambling.com</a>), the lawsuit and C&amp;D counts tracked by <a href="https://settlementinsight.com/sweepstakes-casino-lawsuits" rel="nofollow">Settlement Insight</a> (163 cases, CC BY data), and primary documents we read directly on December 2, 2026, including Pulsz's Terms of Use v5.2. Population figures use 2024 Census state estimates. The early-warning board is our synthesis of those sources, labeled as inference, and we will be wrong about some states. West Virginia proves that operators can hollow out a market and regulators can still never act.</p>
+
+    <p>We re-check restricted-state lists for every brand we rank each month, and the reviews on this site show each brand's full restricted list at the top. When a shadow exit moves, this page moves with it.</p>
+
+    <div class="footnote">
+      <p><strong>Responsible play:</strong> Gold Coin purchases cost real money even where Sweeps play is free. Set a budget, use the limit and self-exclusion tools, and if gambling spending is causing harm, call or text 1-800-GAMBLER. Nothing on this page is legal advice; state law changes faster than any tracker, and your operator's current terms govern your account.</p>
+      <p>No purchase necessary. Void where prohibited by law. 21+.</p>
+    </div>
+
+  </div>
+</div>
+</div>

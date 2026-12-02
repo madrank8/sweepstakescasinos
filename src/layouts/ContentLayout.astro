@@ -48,6 +48,10 @@ interface Props {
   jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
   /** Homepage uses a wider, full-bleed hero and comparison layout. */
   variant?: 'default' | 'homepage';
+  /** Skip the layout H1/hero so a designed article can own the title. */
+  hideHero?: boolean;
+  /** Skip the white content-card and max-width so a designed article can keep its own background. */
+  fullBleed?: boolean;
 }
 
 const {
@@ -67,6 +71,8 @@ const {
   primaryImageId,
   jsonLd,
   variant = 'default',
+  hideHero = false,
+  fullBleed = false,
 } = Astro.props;
 const isHomepage = variant === 'homepage';
 
@@ -106,26 +112,30 @@ const serializedPageGraph = serializeJsonLd(pageGraph);
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={SITE.publisher.name} />
     {ogImageUrl && (
       <>
         <meta property="og:image" content={ogImageUrl} />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={title} />
+        <meta name="twitter:description" content={description} />
         <meta name="twitter:image" content={ogImageUrl} />
       </>
     )}
+    <slot name="head" />
     <script src="/partials/include.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link href="/_external/fonts.googleapis.com/css2__qba979b498c" rel="stylesheet" />
     <link rel="stylesheet" href="/partials/trust.css" />
     <script type="application/ld+json" set:html={serializedPageGraph} />
   </head>
-  <body class:list={[{ 'layout-home': isHomepage }]}>
+  <body class:list={[{ 'layout-home': isHomepage, 'layout-designed-article': fullBleed }]}>
     <Fragment set:html={ribbon} />
     <div data-include="/partials/nav.html"></div>
 
-    <header class:list={['page-hero', { 'home-hero': isHomepage }]}>
-      <div class="page-hero-inner">
-        {breadcrumbs.length > 0 && (
+    {hideHero ? (
+      breadcrumbs.length > 0 && (
+        <div class="designed-article-crumbs">
           <nav class="breadcrumb" aria-label="Breadcrumb">
             {breadcrumbs.map((c, i) => (
               <>
@@ -138,15 +148,34 @@ const serializedPageGraph = serializeJsonLd(pageGraph);
               </>
             ))}
           </nav>
-        )}
-        <h1 set:html={heroTitle ?? title}></h1>
-        {heroSubtitle && <p class="page-hero-sub">{heroSubtitle}</p>}
-        <slot name="hero-extra" />
-      </div>
-    </header>
+        </div>
+      )
+    ) : (
+      <header class:list={['page-hero', { 'home-hero': isHomepage }]}>
+        <div class="page-hero-inner">
+          {breadcrumbs.length > 0 && (
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              {breadcrumbs.map((c, i) => (
+                <>
+                  {i > 0 && <span class="sep">&#8250;</span>}
+                  {i < breadcrumbs.length - 1 ? (
+                    <a href={c.path}>{c.name}</a>
+                  ) : (
+                    <span aria-current="page">{c.name}</span>
+                  )}
+                </>
+              ))}
+            </nav>
+          )}
+          <h1 set:html={heroTitle ?? title}></h1>
+          {heroSubtitle && <p class="page-hero-sub">{heroSubtitle}</p>}
+          <slot name="hero-extra" />
+        </div>
+      </header>
+    )}
 
-    <main class:list={['content-section', { 'home-main': isHomepage }]}>
-      <div class:list={['content-card', { 'home-card': isHomepage }]}>
+    <main class:list={['content-section', { 'home-main': isHomepage, 'designed-article': fullBleed }]}>
+      <div class:list={[{ 'content-card': !fullBleed, 'home-card': isHomepage && !fullBleed }]}>
         <slot />
       </div>
     </main>
@@ -154,3 +183,22 @@ const serializedPageGraph = serializeJsonLd(pageGraph);
     <div data-include="/partials/footer.html"></div>
   </body>
 </html>
+
+<style>
+  .designed-article-crumbs {
+    background: #0a1628;
+    padding: 10px 20px;
+  }
+  .designed-article-crumbs .breadcrumb {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin-inline: auto;
+  }
+  .content-section.designed-article {
+    max-width: none;
+    padding: 0;
+    background: #faf8f0;
+  }
+</style>
