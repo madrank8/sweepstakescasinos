@@ -144,6 +144,16 @@ const news = defineCollection({
     updated: isoDate.optional(),
     draft: z.boolean().default(false),
     faq: z.array(faqItem).default([]),
+    /** Social / NewsArticle image path under public/ (copied from images/). */
+    image: z.string().optional(),
+    imageWidth: z.number().int().positive().optional(),
+    imageHeight: z.number().int().positive().optional(),
+    /**
+     * When true, [slug].astro injects scoped HTML from
+     * src/content/news/html/{id}.html (designed article with its own h1/byline)
+     * and skips the layout hero so the page has one title and one date.
+     */
+    designedArticle: z.boolean().default(false),
     /** Primary source URL (statute, regulator, operator notice). */
     sourceUrl: z.string().url().optional(),
     citations: z.array(z.string().url()).default([]),

@@ -118,5 +118,6 @@ export const ROUTE_LASTMOD: Readonly<Record<string, string>> = {
   "/news/connecticut-sb1235-sweepstakes-ban/": "2026-07-16",
   "/news/montana-sb555-sweepstakes-ban/": "2026-07-16",
   "/news/new-jersey-a5447-sweepstakes-ban/": "2026-07-16",
-  "/news/new-york-s5935a-sweepstakes-ban/": "2026-07-16"
+  "/news/new-york-s5935a-sweepstakes-ban/": "2026-07-16",
+  "/news/shadow-ban-map-which-sweepstakes-casinos/": "2026-12-02"
 };

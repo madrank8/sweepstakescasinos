@@ -3,6 +3,8 @@
  * News article pages (MDX `news` collection -> /news/<slug>/).
  * NewsArticle JSON-LD + optional FAQPage + Legislation nodes for AEO/PAA.
  */
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { getCollection, render } from 'astro:content';
 import ContentLayout from '../../layouts/ContentLayout.astro';
 import { keyLegislationForNewsSlug } from '../../data/keyLegislation';
@@ -27,6 +29,16 @@ const { Content } = await render(entry);
 const ORIGIN = 'https://sweepstakeswiz.com';
 const canonicalPath = `/news/${entry.id}/`;
 const canonical = `${ORIGIN}${canonicalPath}`;
+const designed = Boolean(entry.data.designedArticle);
+const designedHtmlPath = join(
+  process.cwd(),
+  'src/content/news/html',
+  `${entry.id}.html`,
+);
+const designedHtml =
+  designed && existsSync(designedHtmlPath)
+    ? readFileSync(designedHtmlPath, 'utf8')
+    : null;
 
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -85,6 +97,16 @@ const legLd =
       })
     : null;
 
+const imagePath = entry.data.image;
+const imageLd = imagePath
+  ? {
+      '@type': 'ImageObject',
+      url: `${ORIGIN}${imagePath}`,
+      ...(entry.data.imageWidth ? { width: entry.data.imageWidth } : {}),
+      ...(entry.data.imageHeight ? { height: entry.data.imageHeight } : {}),
+    }
+  : undefined;
+
 const newsLd = {
   '@type': 'NewsArticle',
   '@id': `${canonical}#article`,
@@ -97,6 +119,7 @@ const newsLd = {
   dateModified: updatedIso,
   author: { '@id': AUTHOR_ID },
   publisher: { '@id': `${ORIGIN}/#organization` },
+  ...(imageLd ? { image: imageLd } : {}),
   ...(entry.data.sourceUrl ? { citation: entry.data.sourceUrl } : {}),
   ...(entry.data.citations.length > 0
     ? { mentions: entry.data.citations.map((u) => ({ '@type': 'WebPage', url: u })) }
@@ -118,40 +141,63 @@ const contextualLinks = contextualLinksForArticle(legStateCode, entry.body);
   dateModified={updatedIso}
   mainEntityId={`${canonical}#article`}
   jsonLd={jsonLd}
+  ogImage={imagePath}
+  hideHero={designed}
+  fullBleed={designed}
+  robots={designed ? 'index, follow, max-image-preview:large' : 'index, follow'}
+  authorId={AUTHOR_ID}
 >
-  <article class="news-article prose">
-    <p class="news-kicker">
-      {entry.data.category === 'legislation' && 'Legislation'}
-      {entry.data.category === 'shutdown' && 'Operator shutdown'}
-      {entry.data.category === 'enforcement' && 'Enforcement'}
-      {entry.data.category === 'industry' && 'Industry'}
-      {entry.data.stateCode ? ` · ${entry.data.stateCode}` : ''}
-      · Updated{' '}
-      <time datetime={updatedIso.slice(0, 10)}>
-        {new Date(updatedIso).toLocaleDateString('en-US', {
-          year: 'numeric',
-          month: 'long',
-          day: 'numeric',
-          timeZone: 'UTC',
-        })}
-      </time>
-    </p>
-    <Content />
-    <nav class="article-contextual-links" aria-label="Continue your research">
-      {contextualLinks.map((link) => <a href={link.href}>{link.label}</a>)}
-    </nav>
-    {faq.length > 0 && (
-      <section class="news-faq">
-        <h2>Frequently asked questions</h2>
-        {faq.map((f) => (
-          <details>
-            <summary>{f.q}</summary>
-            <p>{f.a}</p>
-          </details>
-        ))}
-      </section>
-    )}
-  </article>
+  {designed && (
+    <Fragment slot="head">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700&family=DM+Sans:wght@500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </Fragment>
+  )}
+  {designedHtml ? (
+    <>
+      <Fragment set:html={designedHtml} />
+      <nav class="article-contextual-links" aria-label="Continue your research">
+        {contextualLinks.map((link) => <a href={link.href}>{link.label}</a>)}
+      </nav>
+    </>
+  ) : (
+    <article class="news-article prose">
+      <p class="news-kicker">
+        {entry.data.category === 'legislation' && 'Legislation'}
+        {entry.data.category === 'shutdown' && 'Operator shutdown'}
+        {entry.data.category === 'enforcement' && 'Enforcement'}
+        {entry.data.category === 'industry' && 'Industry'}
+        {entry.data.stateCode ? ` · ${entry.data.stateCode}` : ''}
+        · Updated{' '}
+        <time datetime={updatedIso.slice(0, 10)}>
+          {new Date(updatedIso).toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+            timeZone: 'UTC',
+          })}
+        </time>
+      </p>
+      <Content />
+      <nav class="article-contextual-links" aria-label="Continue your research">
+        {contextualLinks.map((link) => <a href={link.href}>{link.label}</a>)}
+      </nav>
+      {faq.length > 0 && (
+        <section class="news-faq">
+          <h2>Frequently asked questions</h2>
+          {faq.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </section>
+      )}
+    </article>
+  )}
 </ContentLayout>
 
 <style>
@@ -194,6 +240,6 @@ const contextualLinks = contextualLinksForArticle(legStateCode, entry.body);
   }
   .news-faq summary { font-weight: 700; cursor: pointer; }
   .news-faq p { margin: 0.5rem 0 0; font-size: 0.92rem; line-height: 1.65; color: #475569; }
-  .article-contextual-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin:1.75rem 0;padding:14px 16px;border-left:4px solid #fbbf24;background:#fffbeb;border-radius:0 10px 10px 0;}
+  .article-contextual-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin:1.75rem auto 2.5rem;padding:14px 16px;border-left:4px solid #fbbf24;background:#fffbeb;border-radius:0 10px 10px 0;max-width:760px;}
   .article-contextual-links a{font-weight:700;color:#1d4ed8;}
 </style>
