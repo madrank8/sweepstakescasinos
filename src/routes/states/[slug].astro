@@ -4,8 +4,8 @@
  *
  * Now covers ALL 51 US jurisdictions, driven by the live legality tracker
  * dataset and correlated with the Wiz affiliate + geo model:
- *   - 8 states have rich hand-authored MDX guides (rendered via <Content/>).
- *   - The other 43 render a substantive data-driven template from the tracker.
+ *   - Hand-authored MDX guides (rendered via <Content/>) where we have a
+ *     sourced statute explainer. The rest render a data-driven tracker template.
  *
  * Authority split: the availability facade preserves geo.ts as site CTA policy,
  * affiliates.ts as commercial availability, and the tracker as the displayed
@@ -207,8 +207,8 @@ const stateImagePath = `/images/states/${code.toLowerCase()}.png`;
 const stateImageDims = pngDimensions(stateImagePath);
 
 // Second-wave state-hero dashboard SVG (data-driven per-state legality card).
-// Only exists for the 8 hand-authored MDX states — the 43 tracker-only
-// templates don't ship this hero yet, so we probe for it before wiring the
+// Only exists for hand-authored MDX states that ship a legality-status SVG.
+// Tracker-only templates don't include this hero, so we probe before wiring the
 // ImageObject to avoid emitting a broken URL in JSON-LD.
 const stateHeroSvgPath = `/images/states/${slug}-legality-status.svg`;
 const stateHeroSvgDims = svgDimensions(stateHeroSvgPath);

@@ -20,15 +20,15 @@ These briefs document differences among tracker legal display, site CTA policy, 
 
 - **Tracker status:** `legal_unregulated`.
 - **Site CTA policy:** `suppressed`.
-- **Enacted statute citation:** No enacted Indiana statute is recorded in `src/data/keyLegislation.ts`.
-- **Question for counsel:** What enacted Indiana authority, if any, supports sitewide CTA suppression while the tracker displays `legal_unregulated`, and should either authority be revised?
+- **Enacted statute citation:** Indiana House Enrolled Act 1052 (HB 1052), “internet sweepstakes game civil penalty”; signed March 12, 2026 and applicable July 1, 2026. [Official bill record](https://iga.in.gov/legislative/2026/bills/house/1052/).
+- **Question for counsel:** HB 1052 is civil and operators-only. Should Indiana remain CTA-suppressed while the tracker fallback displays `legal_unregulated`, or should either authority be revised, and on what precise legal basis?
 
 ## ME
 
 - **Tracker status:** `legal_unregulated`.
 - **Site CTA policy:** `suppressed`.
-- **Enacted statute citation:** No enacted Maine statute is recorded in `src/data/keyLegislation.ts`.
-- **Question for counsel:** What enacted Maine authority, if any, supports sitewide CTA suppression while the tracker displays `legal_unregulated`, and should either authority be revised?
+- **Enacted statute citation:** Maine LD 2007 / Public Law Chapter 645, “online sweepstakes games prohibition”; signed April 6, 2026 and applicable July 29, 2026 (8 M.R.S. ch. 38). [Official chapter](https://legislature.maine.gov/legis/statutes/8/title8ch38.pdf).
+- **Question for counsel:** LD 2007 is in force and reaches operators and promoters. Should Maine remain CTA-suppressed while the tracker fallback displays `legal_unregulated`, or should the tracker label be revised, and on what precise legal basis?
 
 ## MS
 
@@ -43,6 +43,13 @@ These briefs document differences among tracker legal display, site CTA policy, 
 - **Site CTA policy:** `suppressed`.
 - **Enacted statute citation:** No enacted Tennessee statute is recorded in `src/data/keyLegislation.ts`.
 - **Question for counsel:** What enacted Tennessee authority, if any, supports sitewide CTA suppression while the tracker displays `legal_unregulated`, and should either authority be revised?
+
+## OK
+
+- **Tracker status:** `legal_unregulated`.
+- **Site CTA policy:** `suppressed`.
+- **Enacted statute citation:** Oklahoma Senate Bill 1589, dual-currency online casino games felony; veto override May 14, 2026 and applicable November 1, 2026. [Official bill record](https://www.oklegislature.gov/BillInfo.aspx?Bill=SB1589); [enrolled PDF](https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1589%20ENR.PDF).
+- **Question for counsel:** SB 1589 is in force and names supporting businesses. Should Oklahoma remain CTA-suppressed while the tracker fallback displays `legal_unregulated`, or should the tracker label be revised, and on what precise legal basis?
 
 ## Card Crush commercial/site policy intersection
 

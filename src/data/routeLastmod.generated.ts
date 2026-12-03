@@ -89,7 +89,7 @@ export const ROUTE_LASTMOD: Readonly<Record<string, string>> = {
   "/states/north-carolina/": "2026-08-31",
   "/states/north-dakota/": "2026-08-31",
   "/states/ohio/": "2026-08-31",
-  "/states/oklahoma/": "2026-08-31",
+  "/states/oklahoma/": "2026-12-03",
   "/states/oregon/": "2026-08-31",
   "/states/pennsylvania/": "2026-08-31",
   "/states/rhode-island/": "2026-08-31",

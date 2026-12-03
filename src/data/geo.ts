@@ -31,16 +31,13 @@ import { isUsStateCode } from './usStates';
  *       (HB 1052, eff. Jul 1 2026) is civil + operators-only, but the product
  *       is prohibited, so we do not promote it.
  *
- * Verified 2026 bans folded in (source: state legislatures + industry press,
- * checked 2026-07-09):
+ * Verified 2026 bans folded in (source: state legislatures + official PDFs,
+ * checked 2026-12-03):
  *   - IN  HB 1052            eff. 2026-07-01  (civil, operators only)   [ground b]
- *   - ME  LD 2007            eff. 2026-07-14  (operator + promoter)     [ground a]
+ *   - ME  LD 2007            eff. 2026-07-29  (operator + promoter)     [ground a]
  *   - TN  SB 2136 / HB 1885  eff. immediately (TCPA, facilitators)      [ground a]
- *
- * SCHEDULED — not yet active:
- *   - OK  SB 1589 (veto override)  eff. 2026-11-01  (felony, incl. affiliates).
- *     Oklahoma offers remain LAWFUL until 2026-11-01. On/after that date, add
- *     'OK' to this array to switch Oklahoma to info-only site-wide.
+ *   - OK  SB 1589 (veto override 2026-05-14)  eff. 2026-11-01
+ *     (felony, incl. affiliates)                                     [ground a]
  */
 export const SITE_BANNED_STATES: readonly UsStateCode[] = [
   'CA',
@@ -56,14 +53,16 @@ export const SITE_BANNED_STATES: readonly UsStateCode[] = [
   'IN',
   'ME',
   'TN',
+  'OK',
 ];
 
 /**
  * ISO date (YYYY-MM-DD) when SITE_BANNED_STATES was last human-verified against
- * state legislatures + industry press (see comment block above: checked 2026-07-09).
- * Used for visible "Legal status last verified" badges — do not invent newer dates.
+ * state legislatures + official enrolled acts (see comment block above:
+ * checked 2026-12-03). Used for visible "Legal status last verified" badges —
+ * do not invent newer dates.
  */
-export const SITE_LEGAL_STATUS_VERIFIED_ON = '2026-07-09';
+export const SITE_LEGAL_STATUS_VERIFIED_ON = '2026-12-03';
 
 const SITE_BANNED_SET = new Set<UsStateCode>(SITE_BANNED_STATES);
 

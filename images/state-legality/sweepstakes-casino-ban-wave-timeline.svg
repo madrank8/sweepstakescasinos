@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="banWaveTitle banWaveDesc">
   <title id="banWaveTitle">US sweepstakes casino ban wave, 2025 through 2026</title>
-  <desc id="banWaveDesc">Chronological timeline of state bans on dual-currency online sweepstakes casinos from mid-2025 through late 2026. New Jersey A5447 signed and effective August 15 2025, Connecticut SB 1235 and Montana SB 555 effective October 1 2025, New York S5935A signed and effective December 5 2025, California AB-831 effective January 1 2026, Indiana HB 1052 effective July 1 2026, Maine LD 2007 effective July 14 2026, Tennessee SB 2136 in effect, and Oklahoma SB 1589 pending on November 1 2026. Louisiana, Michigan, Idaho, Washington and Nevada are info-only under enforcement or affiliate-liability grounds.</desc>
+  <desc id="banWaveDesc">Chronological timeline of state bans on dual-currency online sweepstakes casinos from mid-2025 through late 2026. New Jersey A5447 signed and effective August 15 2025, Connecticut SB 1235 and Montana SB 555 effective October 1 2025, New York S5935A signed and effective December 5 2025, California AB-831 effective January 1 2026, Indiana HB 1052 effective July 1 2026, Maine LD 2007 effective July 29 2026, Tennessee SB 2136 in effect, and Oklahoma SB 1589 effective November 1 2026. Louisiana, Michigan, Idaho, Washington and Nevada are info-only under enforcement or affiliate-liability grounds.</desc>
   <defs>
     <style>
       .bw-font-display { font-family: 'Sora', system-ui, sans-serif; }
@@ -115,16 +115,16 @@
     <line x1="0" y1="-8" x2="0" y2="-38" stroke="#94a3b8" stroke-width="1"/>
     <rect x="-52" y="-80" width="104" height="42" rx="6" fill="#fef2f2" stroke="#fecaca"/>
     <text x="0" y="-64" text-anchor="middle" class="bw-font-display" font-size="11" font-weight="800" fill="#0a1628">ME: LD 2007</text>
-    <text x="0" y="-50" text-anchor="middle" class="bw-font-body" font-size="9" fill="#7f1d1d">Effective Jul 14, 2026</text>
+    <text x="0" y="-50" text-anchor="middle" class="bw-font-body" font-size="9" fill="#7f1d1d">Effective Jul 29, 2026</text>
   </g>
 
   <!-- OK Nov 1 2026 (18 months) x = 880 -->
   <g transform="translate(858,270)">
-    <circle r="7" fill="#94a3b8" stroke="#ffffff" stroke-width="2"/>
+    <circle r="7" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
     <line x1="0" y1="8" x2="0" y2="38" stroke="#94a3b8" stroke-width="1"/>
-    <rect x="-52" y="38" width="104" height="42" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="-52" y="38" width="104" height="42" rx="6" fill="#fef2f2" stroke="#fecaca"/>
     <text x="0" y="54" text-anchor="middle" class="bw-font-display" font-size="11" font-weight="800" fill="#0a1628">OK: SB 1589</text>
-    <text x="0" y="68" text-anchor="middle" class="bw-font-body" font-size="9" fill="#475569">Effective Nov 1, 2026</text>
+    <text x="0" y="68" text-anchor="middle" class="bw-font-body" font-size="9" fill="#7f1d1d">Effective Nov 1, 2026</text>
   </g>
 
   <!-- TN summary marker (SB 2136 already in effect; place near NY without collision at x ~ 555 (10 months)) -->
