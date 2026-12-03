@@ -583,7 +583,7 @@ for (const warning of warnings) {
   );
 }
 assert.match(briefs, /## Card Crush commercial\/site policy intersection/i);
-assert.equal(legalBriefCoverage(root).requiredCount, 7);
+assert.equal(legalBriefCoverage(root).requiredCount, 8);
 const availabilityReport = renderAvailabilityConflictReport(availability);
 assert.equal(
   reports.get('state-legality-conflicts.md'),

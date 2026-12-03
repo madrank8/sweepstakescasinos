@@ -72,6 +72,36 @@ export const KEY_LEGISLATION: readonly KeyLegislation[] = [
     legalForce: 'InForce',
     newsSlug: 'new-jersey-a5447-sweepstakes-ban',
   },
+  {
+    fragmentId: 'hb1052',
+    stateCode: 'IN',
+    billNumber: 'HB 1052',
+    name: 'Indiana House Enrolled Act 1052 — internet sweepstakes game civil penalty',
+    legislationDate: '2026-03-12',
+    legislationDateOfApplicability: '2026-07-01',
+    legalForce: 'InForce',
+    url: 'https://iga.in.gov/legislative/2026/bills/house/1052/',
+  },
+  {
+    fragmentId: 'ld2007',
+    stateCode: 'ME',
+    billNumber: 'LD 2007',
+    name: 'Maine LD 2007 / Public Law Chapter 645 — online sweepstakes games prohibition',
+    legislationDate: '2026-04-06',
+    legislationDateOfApplicability: '2026-07-29',
+    legalForce: 'InForce',
+    url: 'https://legislature.maine.gov/legis/statutes/8/title8ch38.pdf',
+  },
+  {
+    fragmentId: 'sb1589',
+    stateCode: 'OK',
+    billNumber: 'SB 1589',
+    name: 'Oklahoma Senate Bill 1589 — dual-currency online casino games felony',
+    legislationDate: '2026-05-14',
+    legislationDateOfApplicability: '2026-11-01',
+    legalForce: 'InForce',
+    url: 'https://www.oklegislature.gov/BillInfo.aspx?Bill=SB1589',
+  },
 ];
 
 export function keyLegislationForState(stateCode: string): KeyLegislation[] {

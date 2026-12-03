@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { AFFILIATE_PARTNERS } from '../src/data/affiliates';
+import { SITE_BANNED_STATES, SITE_LEGAL_STATUS_VERIFIED_ON } from '../src/data/geo';
+import { keyLegislationForState } from '../src/data/keyLegislation';
 import { ALL_US_STATE_CODES } from '../src/data/usStates';
 import { fallbackStates } from '../src/lib/tracker/fallback';
 import {
@@ -63,6 +65,38 @@ assert.equal(unknown.affiliate.status, 'unknown-region');
 assert.deepEqual(unknown.cta, { eligible: false, reason: 'region-unknown' });
 assert.equal(unknown.legal, null);
 
+assert.ok(SITE_BANNED_STATES.includes('OK'), 'Oklahoma SB 1589 is in force; suppress sitewide CTAs');
+assert.equal(SITE_BANNED_STATES.length, 14);
+assert.equal(SITE_LEGAL_STATUS_VERIFIED_ON, '2026-12-03');
+assert.equal(
+  availabilityForPartner(mcluck, 'OK', byCode.get('OK')).cta.eligible,
+  false,
+  'Oklahoma CTAs must not render after SB 1589’s 1 Nov 2026 effective date',
+);
+assert.equal(availabilityForPartner(mcluck, 'OK', byCode.get('OK')).site.status, 'suppressed');
+assert.equal(
+  availabilityForPartner(mcluck, 'MN', byCode.get('MN')).site.status,
+  'eligible',
+  'do not flip Minnesota CTAs from noisy tracker pending-ban labels',
+);
+
+const okLaw = keyLegislationForState('OK')[0];
+assert.equal(okLaw?.billNumber, 'SB 1589');
+assert.equal(okLaw?.legislationDate, '2026-05-14');
+assert.equal(okLaw?.legislationDateOfApplicability, '2026-11-01');
+assert.equal(okLaw?.legalForce, 'InForce');
+assert.match(okLaw?.url ?? '', /oklegislature\.gov/i);
+
+const inLaw = keyLegislationForState('IN')[0];
+assert.equal(inLaw?.billNumber, 'HB 1052');
+assert.equal(inLaw?.legislationDateOfApplicability, '2026-07-01');
+assert.match(inLaw?.url ?? '', /iga\.in\.gov/i);
+
+const meLaw = keyLegislationForState('ME')[0];
+assert.equal(meLaw?.billNumber, 'LD 2007');
+assert.equal(meLaw?.legislationDateOfApplicability, '2026-07-29');
+assert.equal(keyLegislationForState('TN').length, 0, 'skip Tennessee until enrolled text is checked');
+
 const stateViews = fallbackStates.map((state) => availabilityForState(state.state_code, state));
 assert.equal(stateViews.length, 51);
 assert.deepEqual(
@@ -99,6 +133,12 @@ assert.ok(
   reconciliation.warnings.some(
     (warning) => warning.kind === 'tracker-policy-difference' && warning.state === 'CA',
   ),
+);
+assert.ok(
+  reconciliation.warnings.some(
+    (warning) => warning.kind === 'tracker-policy-difference' && warning.state === 'OK',
+  ),
+  'fallback tracker still shows Oklahoma as legal_unregulated; site policy is suppressed',
 );
 
 const malformed = reconcileAvailabilityAuthorities({

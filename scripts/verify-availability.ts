@@ -76,9 +76,11 @@ check('McLuck available in TX', isPartnerAvailableInState(mcluck, 'TX'), true);
 check('McLuck NOT available in CA', isPartnerAvailableInState(mcluck, 'CA'), false);
 check('McLuck dropped non-US "QC"', !(mcluck.restrictedStates as string[]).includes('QC'), true);
 
-console.log('\n=== 3. Site-level legal layer (13 banned states) ===');
-if (SITE_BANNED_STATES.length === 13) ok(`13 banned states: ${SITE_BANNED_STATES.join(', ')}`);
-else fail(`expected 13 banned states, got ${SITE_BANNED_STATES.length}`);
+console.log('\n=== 3. Site-level legal layer (14 banned states) ===');
+if (SITE_BANNED_STATES.length === 14) ok(`14 banned states: ${SITE_BANNED_STATES.join(', ')}`);
+else fail(`expected 14 banned states, got ${SITE_BANNED_STATES.length}`);
+if (SITE_BANNED_STATES.includes('OK')) ok('Oklahoma is site-banned (SB 1589 in force 2026-11-01)');
+else fail('Oklahoma missing from SITE_BANNED_STATES');
 
 // In a banned state, NO partner CTA may render regardless of availability.
 let bannedLeak = 0;
@@ -90,7 +92,7 @@ for (const state of SITE_BANNED_STATES) {
     }
   }
 }
-if (bannedLeak === 0) ok('no CTA renders in any of the 13 banned states');
+if (bannedLeak === 0) ok('no CTA renders in any of the 14 banned states');
 
 console.log('\n=== 4. Per-partner availability matrix (partner-level only) ===');
 console.log('   (count = jurisdictions out of 51 where the PARTNER is available)\n');
@@ -155,6 +157,9 @@ check(
 const caMcLuck = resolveBonusGateway('mcluck', 'CA', 'no-deposit');
 check('McLuck gateway blocked in CA (banned)', caMcLuck.status === 'blocked', true);
 check('blocked result carries no url', !('url' in caMcLuck), true);
+const okMcLuck = resolveBonusGateway('mcluck', 'OK', 'no-deposit');
+check('McLuck gateway blocked in OK (SB 1589)', okMcLuck.status === 'blocked', true);
+check('OK blocked result carries no url', !('url' in okMcLuck), true);
 // Unknown slug -> not-found.
 check('unknown slug -> not-found', resolveBonusGateway('not-a-brand', 'TX').status === 'not-found', true);
 // Card Crush -> blocked everywhere (only CA/NY, both banned).
@@ -213,7 +218,7 @@ check('Card Crush owns the impossible commercial intersection', impossible[0]?.o
 const policyDifferences = reconciliation.warnings.filter(
   (warning) => warning.kind === 'tracker-policy-difference',
 );
-check('six tracker/site-policy differences remain distinct', policyDifferences.length === 6, true);
+check('seven tracker/site-policy differences remain distinct', policyDifferences.length === 7, true);
 
 const reportPath = resolve('docs/seo/state-legality-conflicts.md');
 const report = renderAvailabilityConflictReport(reconciliation);

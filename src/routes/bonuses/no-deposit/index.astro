@@ -125,8 +125,7 @@ const offers = OFFERS.map((o) => {
 });
 
 // Suppressed-state list, bound to SITE_BANNED_STATES (the legal-suppression
-// source), rendered alphabetically by full name. Oklahoma is handled separately
-// as a scheduled (not-yet-active) ban so the visual never overstates the count.
+// source), rendered alphabetically by full name.
 const bannedStates = ALL_US_STATE_CODES
   .filter((code) => siteCtaEligibility(code).status === 'suppressed')
   .map((code) => ({ code, name: stateName(code) }))
@@ -155,7 +154,7 @@ const faq = [
   },
   {
     q: "Why can't I see some offers on this page?",
-    a: "We automatically suppress affiliate offers in the 13 states that ban or restrict sweepstakes casinos, and wherever a specific operator doesn't accept players. What remains is what's actually available to you. See our State Legality hub for the full picture.",
+    a: "We automatically suppress affiliate offers in the 14 states that ban or restrict sweepstakes casinos, and wherever a specific operator doesn't accept players. What remains is what's actually available to you. See our State Legality hub for the full picture.",
   },
 ];
 
@@ -371,10 +370,10 @@ const jsonLd = [itemListLd, faqLd];
 
   <h2>Where these offers aren't available</h2>
   <p>
-    Site CTA policy currently suppresses offers in {bannedStates.length} states, with Oklahoma scheduled
-    to join on November 1, 2026. In those states this page is informational only and no offers
-    render. The <a href="/state-legality/">state legality hub</a> tracks the current status and which
-    brands accept players in each remaining state.
+    Site CTA policy currently suppresses offers in {bannedStates.length} states, including
+    Oklahoma after SB 1589 took effect on November 1, 2026. In those states this page is
+    informational only and no offers render. The <a href="/state-legality/">state legality hub</a>
+    tracks the current status and which brands accept players in each remaining state.
   </p>
 
   <section class="nd-supp" aria-labelledby="nd-supp-cap">
@@ -388,12 +387,6 @@ const jsonLd = [itemListLd, faqLd];
           <span class="nd-supp-name">{s.name}</span>
         </li>
       ))}
-    </ul>
-    <ul class="nd-supp-grid nd-supp-grid-scheduled">
-      <li class="nd-supp-chip nd-supp-chip-scheduled">
-        <span class="nd-supp-code" aria-hidden="true">OK</span>
-        <span class="nd-supp-name">Oklahoma <span class="nd-supp-when">scheduled Nov 1, 2026</span></span>
-      </li>
     </ul>
     <p class="nd-supp-note">
       Wherever you sit in one of these states, the claim buttons above are replaced with an
@@ -466,14 +459,9 @@ const jsonLd = [itemListLd, faqLd];
     .nd-supp .nd-supp-cap { font-family:'Sora',sans-serif; font-size:1rem; font-weight:800; color:#0a1628; margin:0 0 12px; display:flex; align-items:center; gap:8px; }
     .nd-supp-count { display:inline-flex; align-items:center; justify-content:center; min-width:26px; height:24px; padding:0 8px; border-radius:100px; background:#fef2f2; color:#b91c1c; border:1px solid #fecaca; font-size:0.8rem; font-weight:800; }
     .nd-supp .nd-supp-grid { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:8px; }
-    .nd-supp .nd-supp-grid-scheduled { margin-top:8px; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); }
     .nd-supp .nd-supp-chip { display:flex; align-items:center; gap:10px; margin:0; padding:9px 12px; border-radius:10px; background:#fef2f2; border:1px solid #fecaca; }
     .nd-supp-code { display:inline-flex; align-items:center; justify-content:center; width:30px; height:24px; border-radius:6px; background:#fee2e2; color:#b91c1c; font-family:'Sora',sans-serif; font-weight:800; font-size:0.72rem; flex-shrink:0; }
     .nd-supp-name { color:#7f1d1d; font-weight:600; font-size:0.85rem; }
-    .nd-supp-chip-scheduled { background:#fffbeb; border-color:#fde68a; }
-    .nd-supp-chip-scheduled .nd-supp-code { background:#fef3c7; color:#92400e; }
-    .nd-supp-chip-scheduled .nd-supp-name { color:#78350f; }
-    .nd-supp-when { display:block; font-size:0.72rem; font-weight:700; color:#92400e; opacity:.85; }
     .nd-supp .nd-supp-note { font-size:0.8rem; color:#64748b; margin:14px 0 0; line-height:1.5; }
 
     @media(max-width:600px){

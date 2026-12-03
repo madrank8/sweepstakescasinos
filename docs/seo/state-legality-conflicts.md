@@ -4,7 +4,7 @@ Source snapshot: repository-authored tracker fallback, affiliate policy, and sit
 
 This report does not infer legality. Tracker legal display, partner commercial availability, and site CTA policy remain three distinct authorities.
 
-Coverage: 51 jurisdictions; 13 affiliate partners; 0 validation errors; 13 reconciliation warnings.
+Coverage: 51 jurisdictions; 13 affiliate partners; 0 validation errors; 15 reconciliation warnings.
 
 ## Reconciliation warnings
 
@@ -16,6 +16,7 @@ Coverage: 51 jurisdictions; 13 affiliate partners; 0 validation errors; 13 recon
 | IN | tracker / site policy | tracker = `legal_unregulated`<br>site CTA = `suppressed` | Neither authority overwrites the other. |
 | ME | tracker / site policy | tracker = `legal_unregulated`<br>site CTA = `suppressed` | Neither authority overwrites the other. |
 | MS | tracker / site policy | tracker = `restricted`<br>site CTA = `eligible` | Neither authority overwrites the other. |
+| OK | tracker / site policy | tracker = `legal_unregulated`<br>site CTA = `suppressed` | Neither authority overwrites the other. |
 | TN | tracker / site policy | tracker = `legal_unregulated`<br>site CTA = `suppressed` | Neither authority overwrites the other. |
 
 ## Tracker and site CTA inventory
@@ -58,7 +59,7 @@ Coverage: 51 jurisdictions; 13 affiliate partners; 0 validation errors; 13 recon
 | NC | gray | eligible | 12 |
 | ND | legal_unregulated | eligible | 11 |
 | OH | gray | eligible | 7 |
-| OK | legal_unregulated | eligible | 12 |
+| OK | legal_unregulated | suppressed | 0 |
 | OR | legal_unregulated | eligible | 12 |
 | PA | gray | eligible | 11 |
 | RI | legal_unregulated | eligible | 12 |
@@ -79,15 +80,15 @@ Coverage: 51 jurisdictions; 13 affiliate partners; 0 validation errors; 13 recon
 | Operator | Restricted states | Available only in | Commercial states | CTA states |
 |---|---|---|---:|---:|
 | card-crush | none | CA, NY | 2 | 0 |
-| casino-click | ID, KY, MI, MD, NV, WA, CA, CT, MT, NY | none | 41 | 36 |
-| crown-coins | ID, MI, NV, WA, MT, LA, CT, NY, NJ, CA, IN | none | 40 | 38 |
-| hello-millions | ID, KY, LA, MD, MI, MT, NV, NY, WA, WV, CA, TN, IN, DE, NJ, OH, CT | none | 34 | 33 |
-| legendz | WA, NV, NE, MD, MI, ID, ND, KY, WV, CT, NY, LA, NJ, CA, TN, IL, IN | none | 34 | 32 |
-| mcluck | ID, KY, MI, MT, NV, WA, LA, DE, NJ, NY, OH, MD, WV, CT, CA, TN, IN | none | 34 | 33 |
-| playfame | ID, KY, MI, MT, NV, WA, LA, DE, NJ, NY, OH, MD, WV, CT, CA, TN, IN | none | 34 | 33 |
-| pulsz | WA, ID, MI, MT, NV, AL, TN, CT, NY, LA, MS, WV, MD, AZ, CA, NJ, IN, ME | none | 33 | 33 |
-| roxymoxy | CT, DE, ID, LA, MI, MT, NV, NJ, NY, PA, WA, WV, CA, AZ, KY, UT, MN, TN, MD, IN | none | 31 | 30 |
-| spinblitz | ID, KY, MI, MT, NV, WA, LA, DE, NJ, NY, OH, MD, WV, CT, CA, TN, IN | none | 34 | 33 |
-| spree | MT, AL, WA, ID, NV, KY, GA, LA, DE, WV, MI, MD, CT, NJ, NY, CA, TN, IL | none | 33 | 31 |
-| thrillzz | AL, CT, GA, HI, ID, KY, LA, MI, MS, MT, NY, NV, OH, WA | none | 37 | 32 |
-| zula | ID, MI, WA | none | 48 | 38 |
+| casino-click | ID, KY, MI, MD, NV, WA, CA, CT, MT, NY | none | 41 | 35 |
+| crown-coins | ID, MI, NV, WA, MT, LA, CT, NY, NJ, CA, IN | none | 40 | 37 |
+| hello-millions | ID, KY, LA, MD, MI, MT, NV, NY, WA, WV, CA, TN, IN, DE, NJ, OH, CT | none | 34 | 32 |
+| legendz | WA, NV, NE, MD, MI, ID, ND, KY, WV, CT, NY, LA, NJ, CA, TN, IL, IN | none | 34 | 31 |
+| mcluck | ID, KY, MI, MT, NV, WA, LA, DE, NJ, NY, OH, MD, WV, CT, CA, TN, IN | none | 34 | 32 |
+| playfame | ID, KY, MI, MT, NV, WA, LA, DE, NJ, NY, OH, MD, WV, CT, CA, TN, IN | none | 34 | 32 |
+| pulsz | WA, ID, MI, MT, NV, AL, TN, CT, NY, LA, MS, WV, MD, AZ, CA, NJ, IN, ME | none | 33 | 32 |
+| roxymoxy | CT, DE, ID, LA, MI, MT, NV, NJ, NY, PA, WA, WV, CA, AZ, KY, UT, MN, TN, MD, IN | none | 31 | 29 |
+| spinblitz | ID, KY, MI, MT, NV, WA, LA, DE, NJ, NY, OH, MD, WV, CT, CA, TN, IN | none | 34 | 32 |
+| spree | MT, AL, WA, ID, NV, KY, GA, LA, DE, WV, MI, MD, CT, NJ, NY, CA, TN, IL | none | 33 | 30 |
+| thrillzz | AL, CT, GA, HI, ID, KY, LA, MI, MS, MT, NY, NV, OH, WA | none | 37 | 31 |
+| zula | ID, MI, WA | none | 48 | 37 |

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="newGeoTitle newGeoDesc">
   <title id="newGeoTitle">Two eligibility gates for new sweepstakes casinos</title>
-  <desc id="newGeoDesc">Flow diagram showing the two independent rules that decide whether a new sweepstakes casino is available to a US visitor: Sweepstakes Wiz first suppresses affiliate offers in 13 US states where the model is banned or affiliate marketing carries direct exposure, then each operator applies its own excluded-state list. Both gates must pass before offers are shown.</desc>
+  <desc id="newGeoDesc">Flow diagram showing the two independent rules that decide whether a new sweepstakes casino is available to a US visitor: Sweepstakes Wiz first suppresses affiliate offers in 14 US states where the model is banned or affiliate marketing carries direct exposure, then each operator applies its own excluded-state list. Both gates must pass before offers are shown.</desc>
   <defs>
     <style>
       .new-font-display { font-family: 'Sora', system-ui, sans-serif; }
@@ -30,10 +30,9 @@
 
   <rect x="186" y="112" width="212" height="112" rx="9" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
   <text x="292" y="136" text-anchor="middle" class="new-font-display" font-size="12" font-weight="800" fill="#1e3a8a">Gate 1: Wiz suppression</text>
-  <text x="292" y="156" text-anchor="middle" class="new-font-body" font-size="10.5" fill="#1a56db">13 US states, info only</text>
+  <text x="292" y="156" text-anchor="middle" class="new-font-body" font-size="10.5" fill="#1a56db">14 US states, info only</text>
   <text x="292" y="172" text-anchor="middle" class="new-font-body" font-size="9.5" fill="#475569">CA, NY, MT, CT, NV, NJ,</text>
-  <text x="292" y="186" text-anchor="middle" class="new-font-body" font-size="9.5" fill="#475569">LA, MI, ID, WA, IN, ME, TN</text>
-  <text x="292" y="206" text-anchor="middle" class="new-font-body" font-size="9" fill="#64748b">Oklahoma joins Nov 1, 2026</text>
+  <text x="292" y="186" text-anchor="middle" class="new-font-body" font-size="9.5" fill="#475569">LA, MI, ID, WA, IN, ME, TN, OK</text>
 
   <line x1="292" y1="224" x2="292" y2="256" stroke="#dc2626" stroke-width="2" marker-end="url(#newGeoBlock)"/>
   <rect x="186" y="260" width="212" height="40" rx="9" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
@@ -55,7 +54,7 @@
 
   <text x="415" y="88" text-anchor="middle" class="new-font-body" font-size="10" fill="#047857">Pass</text>
   <text x="415" y="104" text-anchor="middle" class="new-font-display" font-size="10" font-weight="700" fill="#047857">both gates</text>
-  <text x="360" y="70" text-anchor="middle" class="new-font-body" font-size="10" fill="#64748b">Info-only in 13 of 51 US jurisdictions (~25%); the rest see live offers where the operator allows</text>
+  <text x="360" y="70" text-anchor="middle" class="new-font-body" font-size="10" fill="#64748b">Info-only in 14 of 51 US jurisdictions (~27%); the rest see live offers where the operator allows</text>
 
   <text x="360" y="310" text-anchor="middle" class="new-font-body" font-size="10" fill="#64748b">Source: SweepstakesWiz /new/ hub eligibility layer, July 2026</text>
 </svg>
