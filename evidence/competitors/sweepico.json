@@ -1,0 +1,30 @@
+{
+  "slug": "sweepico",
+  "brandName": "Sweepico",
+  "scannedAt": "2026-12-07T12:28:39.275Z",
+  "sources": [
+    "https://sweepstakescasinoreviews.com/review/sweepico-sweeps-review-with-sign-up-bonus",
+    "https://deadspin.com/sweepstakes-casinos/reviews/sweepico",
+    "https://sweepico.com"
+  ],
+  "facts": [
+    {
+      "field": "payout_speed",
+      "value": "5 business days",
+      "quote": "After getting approved for my first cash prize, it was sent via bank transfer and arrived in my account within 5 business days. An honest review of the Sweepico games library",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/sweepico",
+      "fetchedAt": "2026-12-07T12:28:35.758Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "25 SC FREE and 250K GC Sign Up Bonus + 1 SC and 10K GC For Life Our Favorite",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/sweepico",
+      "fetchedAt": "2026-12-07T12:28:35.759Z",
+      "viaOperatorDomain": false
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "wow-vegas",
+  "brandName": "Wow Vegas",
+  "scannedAt": "2026-12-07T12:27:59.347Z",
+  "sources": [
+    "https://sweepstakescasinoreviews.com/review/wow-vegas",
+    "https://deadspin.com/sweepstakes-casinos/reviews/wow-vegas",
+    "https://wowvegas.com"
+  ],
+  "facts": [
+    {
+      "field": "method",
+      "value": "PayPal",
+      "quote": "WOW Star rewards program and fast e-wallet redemptions via PayPal make this a consistent top performer.",
+      "source": "sweepstakescasinoreviews.com",
+      "url": "https://sweepstakescasinoreviews.com/review/wow-vegas",
+      "fetchedAt": "2026-12-07T12:27:52.898Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "2.5 SC",
+      "quote": "The number of free Sweeps Coins that you can claim on sign-up is especially impressive, with most competitors only offering up to one or 2.5 SC for free.",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/wow-vegas",
+      "fetchedAt": "2026-12-07T12:27:55.776Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "0.3 SC",
+      "quote": "Daily Login Bonus : Claim 1,500 WOW Coins and 0.3 Sweeps Coins when you log into your account every day to get your",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/wow-vegas",
+      "fetchedAt": "2026-12-07T12:27:55.776Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "20 SC",
+      "quote": "Referral bonus : Claim up to 5,000 WC and 20 SC by referring your friends to join WOW Vegas",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/wow-vegas",
+      "fetchedAt": "2026-12-07T12:27:55.776Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "min_redemption",
+      "value": "100 SC",
+      "quote": "Note you must have a minimum balance of 100 SC.",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/wow-vegas",
+      "fetchedAt": "2026-12-07T12:27:55.777Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "400,000 GC + 10 SC",
+      "quote": "$9.99 – 400,000 GC + 10 SC",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/wow-vegas",
+      "fetchedAt": "2026-12-07T12:27:55.777Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,000,000 GC + 30 SC",
+      "quote": "$24.99 – 1,000,000 GC + 30 SC",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/wow-vegas",
+      "fetchedAt": "2026-12-07T12:27:55.777Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "2,000,000 GC + 75 SC",
+      "quote": "$49.99 – 2,000,000 GC + 75 SC",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/wow-vegas",
+      "fetchedAt": "2026-12-07T12:27:55.777Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "35 SC",
+      "quote": "Wow Vegas Sign Up Bonus: How to Claim 35 SC & 1.75M Gold Coins",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/wow-vegas",
+      "fetchedAt": "2026-12-07T12:27:55.777Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "25 SC FREE and 250K GC Sign Up Bonus + 1 SC and 10K GC For Life Our Favorite",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/wow-vegas",
+      "fetchedAt": "2026-12-07T12:27:55.777Z",
+      "viaOperatorDomain": false
+    }
+  ]
+}

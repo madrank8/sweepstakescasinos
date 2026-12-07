@@ -1,0 +1,93 @@
+{
+  "slug": "spree",
+  "brandName": "Spree",
+  "scannedAt": "2026-12-07T12:32:04.925Z",
+  "sources": [
+    "https://sweepstakescasinoreviews.com/review/spree",
+    "https://deadspin.com/sweepstakes-casinos/reviews/spree",
+    "https://spree.com"
+  ],
+  "facts": [
+    {
+      "field": "method",
+      "value": "gift card",
+      "quote": "At the same time, Spree Coins can be played with on a smaller selection of games to accumulate more coins, which can then be used to redeem real prizes, including cash and gift cards.",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/spree",
+      "fetchedAt": "2026-12-07T12:31:53.712Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "2.5 SC",
+      "quote": "No Deposit Bonus: 25K GC and 2.5 SC",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/spree",
+      "fetchedAt": "2026-12-07T12:31:53.713Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "30 SC",
+      "quote": "First Purchase Bonus: 200% Extra Coins: 30 SC Free + 30,000 Gold Coins",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/spree",
+      "fetchedAt": "2026-12-07T12:31:53.713Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "30,000 GC + 30 SC",
+      "quote": "30,000 Gold Coins and 30 free Sweeps Coins",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/spree",
+      "fetchedAt": "2026-12-07T12:31:53.713Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "40,000 GC + 40 SC",
+      "quote": "Spree Casino Promo Code: Get 40,000 Gold Coins, 40 Gift Spins & 40 Free SC",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/spree",
+      "fetchedAt": "2026-12-07T12:31:53.714Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "25 SC FREE and 250K GC Sign Up Bonus + 1 SC and 10K GC For Life Our Favorite",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/spree",
+      "fetchedAt": "2026-12-07T12:31:53.714Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25,000 GC + 2.5 SC",
+      "quote": "**Create your free account today** and hit the ground running with **25,000 GC** and **2.5 SC**!",
+      "source": "spree.com",
+      "url": "https://spree.com",
+      "fetchedAt": "2026-12-07T12:32:03.424Z",
+      "viaOperatorDomain": true
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "30,000 GC + 30 SC",
+      "quote": "Grab the **$9.99 Starter Pack** and stack up your balance with **30,000 GC** and **30 free SC** right away.",
+      "source": "spree.com",
+      "url": "https://spree.com",
+      "fetchedAt": "2026-12-07T12:32:03.424Z",
+      "viaOperatorDomain": true
+    },
+    {
+      "field": "method",
+      "value": "gift card",
+      "quote": "Current Spree casino redemption options include cash prizes or gift cards.",
+      "source": "spree.com",
+      "url": "https://spree.com",
+      "fetchedAt": "2026-12-07T12:32:03.424Z",
+      "viaOperatorDomain": true
+    }
+  ]
+}

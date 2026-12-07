@@ -20,7 +20,7 @@ if (!existsSync(dossierPath)) { console.error(`No dossier — run evidence:resea
 const d = JSON.parse(readFileSync(dossierPath, 'utf8'));
 
 const usable = d.items
-  .filter((i) => i.text && i.text.length > 110 && i.url && i.created)
+  .filter((i) => i.text && i.text.length > 110 && i.url)
   .filter((i) => /payout|redeem|redemption|withdraw|cash ?out|kyc|support|paid|delay|verif/i.test(i.text))
   // Prefer first-person completed experiences over open questions.
   .filter((i) => /\b(I|we)\b/i.test(i.text) && (i.hours.length || /received|paid|got|approved|cleared|denied|rejected|deposited/i.test(i.text)))
@@ -30,11 +30,18 @@ const usable = d.items
 if (usable.length < 2) { console.error(`Only ${usable.length} usable quotes for ${slug}.`); process.exit(2); }
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Redditors say "our test group", "we tested" — keep their voice but make
+// clear it is theirs, not the site's.
+const theirVoice = (s) => s
+  .replace(/our test/gi, 'their test')
+  .replace(/our hands-on tests?/gi, 'their tests')
+  .replace(/we tested/gi, 'they tested')
+  .replace(/we verified/gi, 'they verified');
 const median = d.reportedHoursToPayout?.median;
 const n = d.reportedHoursToPayout?.n ?? 0;
 
 const quotes = usable.map((i) => `    <blockquote style="margin:14px 0;padding:12px 16px;border-left:4px solid #d4af37;background:#faf7ef;">
-      <p style="margin:0 0 6px;">&ldquo;${esc(i.text.slice(0, 260))}${i.text.length > 260 ? '…' : ''}&rdquo;</p>
+      <p style="margin:0 0 6px;">&ldquo;${esc(theirVoice(i.text).slice(0, 260))}${i.text.length > 260 ? '…' : ''}&rdquo;</p>
       <footer style="font-size:.8rem;color:#6b7280;">&mdash; <a href="${esc(i.url)}" rel="nofollow noopener" target="_blank">${i.source === 'trustpilot' ? 'Trustpilot reviewer' : `r/${esc(i.subreddit || 'reddit')}`}</a>${i.created ? `, ${esc(i.created)}` : ''}</footer>
     </blockquote>`).join('\n');
 

@@ -1,0 +1,30 @@
+{
+  "slug": "legendz",
+  "brandName": "Legendz",
+  "scannedAt": "2026-12-07T12:31:32.968Z",
+  "sources": [
+    "https://sweepstakescasinoreviews.com/review/legendz-sweeps-casino-review-sign-up-bonus",
+    "https://deadspin.com/sweepstakes-casinos/reviews/legendz",
+    "https://legendz.com"
+  ],
+  "facts": [
+    {
+      "field": "method",
+      "value": "PayPal",
+      "quote": "Legendz offers a decent variety of payment methods for GC purchases, such as Visa, Mastercard, Amex, PayPal and traditional bank transfers.",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/legendz",
+      "fetchedAt": "2026-12-07T12:31:28.249Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "25 SC FREE and 250K GC Sign Up Bonus + 1 SC and 10K GC For Life Our Favorite",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/legendz",
+      "fetchedAt": "2026-12-07T12:31:28.250Z",
+      "viaOperatorDomain": false
+    }
+  ]
+}

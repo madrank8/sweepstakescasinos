@@ -16,6 +16,13 @@ if (!slug) { console.error('Usage: npm run evidence:facts-apply -- --slug <brand
 
 const ROOT = process.cwd();
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Competitor first-person language ("Our test ✓ 2 business days") must not read
+// as ours. Rewrap their voice before it enters our body copy.
+const theirVoice = (s) => s
+  .replace(/our test/gi, 'their test')
+  .replace(/our hands-on tests?/gi, 'their tests')
+  .replace(/we tested/gi, 'they tested')
+  .replace(/we verified/gi, 'they verified');
 
 const factsPath = join(ROOT, 'evidence', 'competitors', `${slug}.json`);
 const repPath = join(ROOT, 'evidence', 'reported', `${slug}.json`);
@@ -46,7 +53,7 @@ const FIELD_LABELS = {
 const rowFor = (field) => {
   const list = db.facts.filter((f) => f.field === field).slice(0, 4);
   if (!list.length) return '';
-  const cells = list.map((f) => `<li><a href="${esc(f.url)}" rel="nofollow noopener" target="_blank">${esc(f.source)}</a>: ${esc(f.value)}${f.quote ? ` <span class="cf-q">&ldquo;${esc(f.quote.slice(0, 110))}…&rdquo;</span>` : ''}</li>`).join('');
+  const cells = list.map((f) => `<li><a href="${esc(f.url)}" rel="nofollow noopener" target="_blank">${esc(f.source)}</a>: ${esc(f.value)}${f.quote ? ` <span class="cf-q">&ldquo;${esc(theirVoice(f.quote).slice(0, 110))}…&rdquo;</span>` : ''}</li>`).join('');
   return `<tr><th scope="row">${FIELD_LABELS[field]}</th><td><ul>${cells}</ul></td></tr>`;
 };
 

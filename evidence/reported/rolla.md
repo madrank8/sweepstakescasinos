@@ -1,0 +1,47 @@
+# Rolla — player-reported dossier
+
+Generated 2026-12-07T11:49:38.945Z. Reddit 13 · Trustpilot 25.
+Reported payout times parsed: 14 (median 120h).
+
+> Attribution rule: quote these as **player-reported**, never as our own test.
+
+| Date | Source | Reported hours | Excerpt |
+|--|--|--|--|
+| 2026-10-13 | [reddit-post](https://www.reddit.com/r/LeCoinIndeFR/comments/1x4pdg5/actu_indé_13102026_12_sorties_à_surveiller/) | — | Aujourd'hui dans les nouveautés : - Valor Mortis - Planet Zoo 2 - Deep Dish Dungeon - My Beautiful Faraway, Please Don't Be Cruel To Me - Legion Was Here - Allogloom - Poly Fighter |
+| 2026-10-11 | [reddit-post](https://www.reddit.com/r/SweepstakeSideHustle/comments/1x2v83e/featured_casino_new_daily_login_bonus/) | — | # 🎰 FEATURED CASINO: [**CoinsBack Casino**](https://sweepsgrail.com/go/coinsback) CoinsBack is the latest offering from MW Services - the same group that brought us WowVegas and R |
+| 2026-10-10 | [reddit-post](https://www.reddit.com/r/SweepstakesReviews_US/comments/1x2mv5g/sweepstakes_social_casinos_fall_2026_no_deposit/) | — | Fall update: every sweeps casino worth joining right now, plus how to turn free SC into actual redemptions. # Tips & tricks \* **Claim daily.** Bonuses reset every 24h and streaks  |
+| 2026-10-10 | [reddit-post](https://www.reddit.com/r/BonusBandit/comments/1x2i4c6/todays_free_sweeps_coin_drops_october_10_2026/) | 79.2, 52.8, 28, 132, 331.2, 465.6 | Ten sweepstakes casinos are showing a fresh no-purchase daily bonus on our tracker. Scores are today's database values, highest first; where the feed states no amount, we don't gue |
+| 2026-10-10 | [reddit-post](https://www.reddit.com/r/MidMissouri/comments/1x2htbv/weekends_getaway_recommendations/) | — | Looking for a fun place to visit over a long weekend with my husband. In a perfect world, this place would be an hour-ish from Rolla, have a great bed and breakfast or nice histori |
+| 2026-10-09 | [reddit-post](https://www.reddit.com/r/PortalExperiencer/comments/1x1hrv0/josé_c_paz_buenos_aires_province_argentina_23/) | — | This 30 second recording was published on 23 October 2025, under the Spanish title "Vecinos de José C. Paz reportaron extrañas luces en cielo", which translates to "Residents of Jo |
+| 2026-10-03 | [reddit-post](https://www.reddit.com/r/BonusBandit/comments/1wwq2gf/todays_free_sweeps_coin_drops_october_3_2026/) | 79.2, 72, 52.8, 28, 132, 331.2, 465.6 | Nine sweepstakes casinos are showing a fresh no-purchase daily bonus on our tracker. Scores are today's database values, highest first; where the feed states no amount, we don't gu |
+| 2026-10-03 | [reddit-post](https://www.reddit.com/r/Rolla/comments/1wwolav/car_audio/) | — | Any body in the rolla area, that knows there stuff I am having a issue with subs and a amp. And no I can't sound depot they are closed when I am off work. |
+| 2026-10-03 | [reddit-post](https://www.reddit.com/r/stakeus/comments/1wwnrur/weekly_stakeus_codes_10326_repost/) | — | **Weekly Bonus:** [Claim Weekly](https://stake.us/?bonus=BoostWeekly3OctUS) # Stream Drops **$6 — stakebonus6** [Claim Code](https://stake.us/settings/offers?type=drop&code=stakebo |
+| 2026-10-09 | [reddit-comment](https://www.reddit.com/r/judaspriest/comments/1x1hymz/ian_hill_announces_retirement_due_to_arthritis/peuwrx8/) | — | Priest aren't Quiet Riot. Quiet Riot did release studio albums with Rhoads and DuBrow. There's no 70s Priest album recorded without Rob Halford. What do people like about the Al At |
+| 2026-10-09 | [reddit-comment](https://www.reddit.com/r/judaspriest/comments/1x1hymz/ian_hill_announces_retirement_due_to_arthritis/peut12i/) | — | "Completely Replaced" As long as Rob's there, it'll always be Judas Priest. You can be a pedant and say because there was a few months at the start where he wasn't in the band he's |
+| 2026-10-09 | [reddit-comment](https://www.reddit.com/r/judaspriest/comments/1x1hymz/ian_hill_announces_retirement_due_to_arthritis/peudtg5/) | — | While this surely isn't a good looking situation for Priest, I'm surprised that people care so much about the whole founding member thing in this case. Rob didn't start the band, b |
+| 2026-10-08 | [reddit-comment](https://www.reddit.com/r/Sharjah/comments/1x0mgve/jilbabs_niqabs_khimars_in_sharjah/peqar0w/) | — | Rolla, bank street? Or get a cloth and get it stitched |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | I’ve redeemed with Rolla Casino multiple times and have always had a good experience. They’re one of my favorites because I feel they’re fair, the games actually hit, and I can cou |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | User friendly. Had weird redemption process of my linked debit showing a different 4 digit number which I did not own. So I managed to remove it and just redeemed through MassPay.  |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Ive won decent amounts off of my daily bonus multiple times. Never really tried to redeem. I hit 144 on Le cowboy a couple days ago with my daily. Put in my redemption request a da |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | I can never really purchase anything here because they don't accept any prepaid card likee chime or cash app or one pay or current or brinks but I finally have a real bank account  |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | ## [Super fast payout](https://www.trustpilot.com/reviews/6b15f89aaa93fe69d6163e6a) |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Thanks, James! We're thrilled to hear your redemption was fast and that you've found a favorite slot on Rolla. |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | This is a super awesome site to play online. The choice of games is massive. The fun you will have is everlasting and the winnings are fair and very fast redemptions. Try Rolla. Yo |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Thanks for the fantastic review! We’re glad you’re enjoying Rolla’s huge game selection and smooth redemption experience. Great to have you with us! |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Great platform. Fast payout. All my favorite games even ones not on other platforms. Awesome daily bonus |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Thanks, Chelsea! We’re thrilled you’re enjoying the game selection, daily bonus, and smooth redemption experience. Great to have you with us! |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | ## [Easy cash out](https://www.trustpilot.com/reviews/6b1454c832d6c65307685683) |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Thanks, Kimberly! We're glad your redemption experience was easy and that you're enjoying the variety of games on Rolla. We appreciate the five stars! |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Great to hear you enjoyed the variety and found the redemption process straightforward. Thanks for the four stars! |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Love the games easy to win on and super fast Redemption speeds |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Thanks, Diana! We’re glad you’re enjoying the game selection and have had a fast redemption experience. We appreciate the five stars! |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Ive won decent amounts off of my daily bonus multiple times. Never really tried to redeem. I hit 144 on Le cowboy a couple days ago with my daily. Put in my redemption request a da |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Thanks, Ronald! We’re glad your daily bonus led to a great win and that your redemption experience was smooth. It’s fantastic to hear you’re enjoying the game selection! |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | ## [So many won’t let you win or redeem…](https://www.trustpilot.com/reviews/6b120c97912157f6ce0d0bf0) |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | So many won’t let you win or redeem .But Rolla will . Wish you had a few more games I enjoy. But always feel good about playing Rolla |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Thanks, Carol! We’re glad you’ve had a smooth redemption experience with Rolla, and we appreciate your feedback about expanding the game selection. |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | ## [easy fast redemptions](https://www.trustpilot.com/reviews/6b11c51cf174318d25a0b353) |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Thanks, Caleb! Great to hear you’ve had an easy, fast redemption experience with Rolla. |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | 120 | User friendly. Had weird redemption process of my linked debit showing a different 4 digit number which I did not own. So I managed to remove it and just redeemed through MassPay.  |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | ## [Ease of redemption](https://www.trustpilot.com/reviews/6b11771f0334b1274dc17dab) |
+| — | [trustpilot](https://www.trustpilot.com/review/rolla.com) | — | Thanks, Michelle! We’re glad the redemption process was easy and straightforward for you. |

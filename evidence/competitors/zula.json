@@ -1,0 +1,102 @@
+{
+  "slug": "zula",
+  "brandName": "Zula",
+  "scannedAt": "2026-12-07T12:32:33.481Z",
+  "sources": [
+    "https://sweepstaker.com/reviews/zula-casino",
+    "https://deadspin.com/sweepstakes-casinos/reviews/zula",
+    "https://zulacasino.com"
+  ],
+  "facts": [
+    {
+      "field": "welcome_bonus",
+      "value": "100,000 GC + 10 SC",
+      "quote": "Zula Casino Bonus Offer – Get up to 100,000 GC and 10 SC on sign up with no deposit",
+      "source": "sweepstaker.com",
+      "url": "https://sweepstaker.com/reviews/zula-casino",
+      "fetchedAt": "2026-12-07T12:32:18.731Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "10 SC",
+      "quote": "Zula Casino Bonus Offer – Get up to 100,000 GC and 10 SC on sign up with no deposit",
+      "source": "sweepstaker.com",
+      "url": "https://sweepstaker.com/reviews/zula-casino",
+      "fetchedAt": "2026-12-07T12:32:18.732Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "min_redemption",
+      "value": "50 SC",
+      "quote": "Dollars is always set to 1:1, but you should actually keep in mind that you need at least a minimum of 50 SC to get any prize.",
+      "source": "sweepstaker.com",
+      "url": "https://sweepstaker.com/reviews/zula-casino",
+      "fetchedAt": "2026-12-07T12:32:18.733Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "120,000 GC + 10 SC",
+      "quote": "120,000 Gold Coins + 10 SC , with no strings attached.",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/zula",
+      "fetchedAt": "2026-12-07T12:32:21.047Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "10 SC",
+      "quote": "If you’re a New York player, however, the 10 SC bonus is not available for you.",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/zula",
+      "fetchedAt": "2026-12-07T12:32:21.047Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "250,000 GC + 10 SC",
+      "quote": "250,000 GC and 10 Free SC for a small deposit of $2.99 .",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/zula",
+      "fetchedAt": "2026-12-07T12:32:21.047Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "min_redemption",
+      "value": "50 SC",
+      "quote": "– Before proceeding with your redemption, you’ll need to have a minimum of 50 SC and play through your SC at least once.",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/zula",
+      "fetchedAt": "2026-12-07T12:32:21.048Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "25 SC FREE and 250K GC Sign Up Bonus + 1 SC and 10K GC For Life Our Favorite",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/zula",
+      "fetchedAt": "2026-12-07T12:32:21.048Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "120,000 GC + 10 SC",
+      "quote": "Eligible new players can claim up to 120,000 GC + 10 SC through qualifying registration and account activities.",
+      "source": "zulacasino.com",
+      "url": "https://zulacasino.com",
+      "fetchedAt": "2026-12-07T12:32:31.979Z",
+      "viaOperatorDomain": true
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "10 SC",
+      "quote": "New players can get up to **120,000 GC + 10 SC**, and the Daily Login Bonus gives you up to **10,000 GC + 1 SC** every 24 hours.",
+      "source": "zulacasino.com",
+      "url": "https://zulacasino.com",
+      "fetchedAt": "2026-12-07T12:32:31.979Z",
+      "viaOperatorDomain": true
+    }
+  ]
+}

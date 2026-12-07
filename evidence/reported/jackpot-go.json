@@ -1,0 +1,47 @@
+{
+  "slug": "jackpot-go",
+  "brandName": "Jackpot Go",
+  "domain": "jackpotgo.com",
+  "generatedAt": "2026-12-07T12:15:52.422Z",
+  "counts": {
+    "reddit": 0,
+    "trustpilot": 3
+  },
+  "reportedHoursToPayout": {
+    "median": null,
+    "n": 0,
+    "values": []
+  },
+  "items": [
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/jackpotgo.com",
+      "score": null,
+      "text": "This site is amazing! i have won plenty of times the redemption and verification process is so easy and get redemption in a fast time. I would recommend this to anyone who loves to win money!",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/jackpotgo.com",
+      "score": null,
+      "text": "JackpotGo is a premier social casino specializing in Sweepstakes-style games. Enjoy hundreds of free-to-play slots, table games, and jackpots using virtual currencies (Gold Coins for fun and Sweeps Coins for prizes). Experience secure, exciting gameplay with daily bonuses and real prize redemptions.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/jackpotgo.com",
+      "score": null,
+      "text": "I have been playing almost 2 years now. Never won anything over $100-200 I have been verified all this time with no problems the day I win $700 I can't cash out and need to be verified AGAIN!!! I verify myself it says successful still no cash out. Contact support and they all of a sudden says I have another account that needs to be verified. How is that possible when I have been cashing out and I have been taking my money! I have spent thousands on this platform get lucky and they don't want to pay!!!! DONT PLAY HERE",
+      "hours": []
+    }
+  ]
+}

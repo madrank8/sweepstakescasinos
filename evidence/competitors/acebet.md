@@ -1,0 +1,27 @@
+# Acebet — competitor & operator facts
+
+Scanned 2026-12-07T12:29:51.219Z · 3 source(s) · 17 fact(s).
+
+## method
+- **crypto** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “Outside the US, Acebet is also the name of a cryptocurrency casino – both are owned by the same parent company.”
+- **Crypto** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “Full Guide to Using Crypto At AceBet”
+- **ACH** — acebet.cc ([source](https://www.acebet.cc)): “Acebet.cc accepts Visa, Mastercard, and Google Pay for Gold Coin package purchases, along with ACH, instant bank transfer, and a range of cryptocurrencies.”
+- **crypto** — acebet.cc ([source](https://www.acebet.cc)): “Acebet Originals run on a provably fair system, where every round outcome is generated with a cryptographic hash that can be independently verified on the Fairness History page.”
+
+## welcome_bonus
+- **5,000 GC + 10 SC** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “If you can play their witty and edgy games without smiling, you’re a better person than me. Get 10 SC free at Acebet Casino – Use Our Exclusive Promo Code ‘DEADSPIN’ Immediately upon joining Acebet, y”
+- **10 SC** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “If you can play their witty and edgy games without smiling, you’re a better person than me. Get 10 SC free at Acebet Casino – Use Our Exclusive Promo Code ‘DEADSPIN’ Immediately upon joining Acebet, y”
+- **100,000 GC + 10 SC** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “$10 100,000 GC 10 free SC”
+- **150,000 GC + 15 SC** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “$15 150,000 GC 15 free SC”
+- **250,000 GC + 25 SC** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “$25 250,000 GC 25 free SC”
+- **500,000 GC + 50 SC** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “$50 500,000 GC 50 free SC”
+- **1,000,000 GC + 100 SC** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “$100 1,000,000 GC 100 free SC”
+- **2,500,000 GC + 250 SC** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “$250 2,500,000 GC 250 free SC”
+
+## min_redemption
+- **50 SC** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “Redeeming prizes You’ll need a minimum of 50 SC in order to trade them for a prize.”
+- **50 SC** — acebet.cc ([source](https://www.acebet.cc)): “The minimum is 50 SC per redemption, and the daily cap is 9,500 SC.”
+
+## payout_speed
+- **24 hours** — acebet.cc ([source](https://www.acebet.cc)): “Self-exclusion requests are processed within 24 hours. Is Acebet.cc legit? Acebet.cc is operated by Trey Mark Services Limited, publishes its Terms of Service and Promotional Play Rules, and verifies ”
+

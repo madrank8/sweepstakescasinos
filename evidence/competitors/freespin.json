@@ -1,0 +1,39 @@
+{
+  "slug": "freespin",
+  "brandName": "Freespin",
+  "scannedAt": "2026-12-07T12:29:23.073Z",
+  "sources": [
+    "https://sweepstakescasinoreviews.com/review/freespin",
+    "https://deadspin.com/sweepstakes-casinos/reviews/freespin",
+    "https://freespin.com"
+  ],
+  "facts": [
+    {
+      "field": "welcome_bonus",
+      "value": "200,000 GC + 20 SC",
+      "quote": "200,000 GC + 20 FREE SC Spins on the monthly slot!",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/freespin",
+      "fetchedAt": "2026-12-07T12:29:16.694Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "min_redemption",
+      "value": "100 SC",
+      "quote": "These let you play in a sweepstakes mode, and if you win back a minimum of 100 Sweeps Coins to your verified account, you can then redeem them for cash prizes and gift cards.",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/freespin",
+      "fetchedAt": "2026-12-07T12:29:16.696Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "25 SC FREE and 250K GC Sign Up Bonus + 1 SC and 10K GC For Life Our Favorite",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/freespin",
+      "fetchedAt": "2026-12-07T12:29:16.696Z",
+      "viaOperatorDomain": false
+    }
+  ]
+}
