@@ -1,0 +1,6 @@
+wy
+es Email Verification
+Success!
+Your email was verified
+successfully
+2026-12-07710:19:192 | age-gate

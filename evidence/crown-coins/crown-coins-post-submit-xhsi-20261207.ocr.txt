@@ -1,0 +1,10 @@
+x
+Confirmation Email
+Verify your email and get your
+Welcome Bonus!
+We've sent a confirmation email to
+you+@yourdomain.com
+If you don't see the email, please check your spam
+folder.
+Did not get anemail? Resend email in 58s
+2026-12-07T10:07:59Z | signup

@@ -1,0 +1,4 @@
+@6 Email Verification
+Success!
+Your email was verified
+successfully

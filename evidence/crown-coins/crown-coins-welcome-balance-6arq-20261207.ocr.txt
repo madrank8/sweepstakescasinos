@@ -1,0 +1,6 @@
+wt ; -_ .
+cs Email Verification
+Success!
+Your email was verified
+successfully
+2026-12-07T10:42:55Z | welcome

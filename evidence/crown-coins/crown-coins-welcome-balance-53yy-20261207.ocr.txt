@@ -1,0 +1,5 @@
+ee Email Verification
+Success!
+Your email was verified
+successfully
+2026-12-07710:14:002 | wetcone
