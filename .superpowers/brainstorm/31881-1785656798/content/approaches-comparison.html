@@ -1,0 +1,181 @@
+<style>
+  .locks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+  .lock{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;background:#eef6ea;border:1px solid #c8e0bf;color:#214a28;font-size:12px;font-weight:700}
+  .rec-banner{margin:14px 0 6px;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#0b2b54,#163d6e);color:#fff;font-size:13px;line-height:1.45}
+  .rec-banner strong{color:#f6bd3d}
+  .approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+  .approach{border:1px solid #d7e1ee;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 12px 32px rgba(8,31,63,.07);cursor:pointer;transition:transform .15s ease, box-shadow .15s ease;display:flex;flex-direction:column}
+  .approach:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(8,31,63,.12)}
+  .approach.selected{outline:3px solid #0b2b54;outline-offset:2px}
+  .approach.recommended{border-color:#f6bd3d;box-shadow:0 14px 36px rgba(246,189,61,.22)}
+  .preview{height:220px;position:relative;overflow:hidden;background:#071a36;color:#fff}
+  .preview-burst{position:absolute;inset:0;background:
+    radial-gradient(circle at 80% 20%,rgba(246,189,61,.22),transparent 30%),
+    radial-gradient(circle at 20% 90%,rgba(80,140,255,.12),transparent 35%)}
+  .body{padding:16px 16px 18px;flex:1;display:flex;flex-direction:column}
+  .letter-row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .letter-chip{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:8px;background:#0b2b54;color:#fff;font-weight:800;font-size:13px}
+  .rec-pill{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:#f6bd3d;color:#0b1f3a}
+  .body h3{margin:0 0 6px;color:#0b2b54;font-size:17px}
+  .body p{margin:0 0 10px;color:#5c7088;font-size:13px;line-height:1.45}
+  .trade{margin-top:auto;padding-top:10px;border-top:1px solid #e8eef5;font-size:12px;color:#4a6078;line-height:1.4}
+  .trade b{color:#0b2b54}
+  .hint{margin-top:20px;padding:14px 16px;border-radius:14px;background:#f5f8fc;border:1px solid #e0e8f1;color:#4a6078;font-size:13px}
+  .note{margin-top:10px;font-size:12px;color:#6a7f96}
+
+  /* Shared chrome bits */
+  .chrome{position:relative;z-index:1;height:100%;padding:10px;display:flex;flex-direction:column;gap:6px;font-family:system-ui,sans-serif}
+  .brand{font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#f6bd3d}
+  .tiny{font-size:8px;color:rgba(255,255,255,.55);line-height:1.2}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:5px 8px;border-radius:999px;background:#f6bd3d;color:#0b1f3a;font-size:9px;font-weight:900}
+  .field{height:14px;border-radius:5px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.12)}
+  .bill{padding:8px;border-radius:10px;background:rgba(0,0,0,.28);border:1px solid rgba(246,189,61,.35)}
+  .bill-k{font-size:8px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.5)}
+  .bill-n{font-size:28px;font-weight:900;letter-spacing:-.04em;line-height:1;margin-top:2px}
+  .bill-n span{color:#f6bd3d}
+  .charge{height:5px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:4px}
+  .charge > i{display:block;height:100%;width:70%;background:linear-gradient(90deg,#f6bd3d,#ff8a3d);animation:chg 2s ease-in-out infinite}
+  @keyframes chg{0%{width:12%}55%{width:100%}100%{width:100%}}
+  .casino-row{display:flex;gap:4px;margin-top:4px}
+  .casino{flex:1;height:22px;border-radius:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1)}
+  .sticky{position:absolute;left:8px;right:8px;bottom:8px;z-index:2;display:flex;gap:4px;padding:6px;border-radius:10px;background:rgba(11,43,84,.92);border:1px solid rgba(246,189,61,.4);backdrop-filter:blur(4px)}
+
+  /* A — Split panel */
+  .a-split{display:grid;grid-template-columns:1fr 1.05fr;gap:6px;flex:1;min-height:0}
+  .a-form{display:flex;flex-direction:column;gap:4px;padding:6px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+  .a-right{display:flex;flex-direction:column;gap:4px;min-height:0}
+  .a-bill-live .bill-n{animation:snap 2s ease-in-out infinite}
+  @keyframes snap{0%,40%{opacity:.35;transform:scale(.94)}52%{opacity:1;transform:scale(1.06)}65%,100%{opacity:1;transform:scale(1)}}
+
+  /* B — Full-bleed launch pad */
+  .b-hero{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px;position:relative}
+  .b-headline{font-size:15px;font-weight:900;letter-spacing:-.03em;line-height:1.1}
+  .b-form-inline{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:4px;width:100%;max-width:100%}
+  .b-result-band{width:100%;padding:8px 10px;border-radius:12px;background:linear-gradient(90deg,rgba(246,189,61,.18),rgba(0,0,0,.25));border:1px solid rgba(246,189,61,.4);display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .b-result-band .bill-n{font-size:22px;margin:0}
+
+  /* C — Mobile stacked + sticky */
+  .c-stack{display:flex;flex-direction:column;gap:5px;flex:1;padding-bottom:36px}
+  .c-phone{margin:0 auto;width:72%;height:100%;border:2px solid rgba(255,255,255,.15);border-radius:16px;padding:8px 8px 0;background:rgba(0,0,0,.2);display:flex;flex-direction:column;gap:5px;position:relative;overflow:hidden}
+  .c-bill .bill-n{font-size:24px}
+
+  @media(max-width:960px){.approach-grid{grid-template-columns:1fr}}
+</style>
+
+<div class="locks">
+  <div class="lock">✓ Premium &amp; exciting</div>
+  <div class="lock">✓ High-energy promo (B)</div>
+  <div class="lock">✓ Result = charge → billboard → CTA (B+C)</div>
+  <div class="lock">✓ Compact ATF form</div>
+</div>
+
+<h2>Pick a redesign approach</h2>
+<p class="subtitle">All three keep navy/gold, short charge → bold odds billboard → editorial casino CTAs. No fake urgency. Layout &amp; conversion geometry differ.</p>
+
+<div class="rec-banner">Recommended: <strong>A — Split-panel workstation</strong> — best match for audit layout A + kinetic billboard + clear downward CTA without burying the form in a hero.</div>
+
+<div class="approach-grid options">
+  <!-- A -->
+  <div class="approach option recommended" data-choice="a" onclick="toggleSelect(this)">
+    <div class="preview">
+      <div class="preview-burst"></div>
+      <div class="chrome">
+        <div class="brand">SweepstakesWiz · Odds</div>
+        <div class="a-split">
+          <div class="a-form">
+            <div class="tiny">Your entries</div>
+            <div class="field"></div>
+            <div class="field"></div>
+            <div class="field"></div>
+            <div class="btn" style="margin-top:2px">Calculate</div>
+          </div>
+          <div class="a-right">
+            <div class="bill a-bill-live">
+              <div class="bill-k">Your estimated odds</div>
+              <div class="bill-n">1:<span>847</span></div>
+              <div class="charge"><i></i></div>
+            </div>
+            <div class="tiny">Editorial picks ↓</div>
+            <div class="casino-row"><div class="casino"></div><div class="casino"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="letter-row">
+        <div class="letter-chip">A</div>
+        <span class="rec-pill">Recommended</span>
+      </div>
+      <h3>Split-panel workstation</h3>
+      <p>Form left / kinetic billboard right. Short charge on submit → snaps to loud odds. Casino rail sits under the result — conversion without leaving the tool.</p>
+      <div class="trade"><b>Tradeoff:</b> Strongest desktop clarity; needs a deliberate stacked mobile adaptation (form → billboard → casinos).</div>
+    </div>
+  </div>
+
+  <!-- B -->
+  <div class="approach option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="preview">
+      <div class="preview-burst"></div>
+      <div class="chrome">
+        <div class="brand">SweepstakesWiz</div>
+        <div class="b-hero">
+          <div class="b-headline">Beat the odds.<br>See yours now.</div>
+          <div class="b-form-inline">
+            <div class="field"></div><div class="field"></div><div class="field"></div>
+            <div class="btn">Go</div>
+          </div>
+          <div class="b-result-band">
+            <div>
+              <div class="bill-k">Locked in</div>
+              <div class="bill-n">1:<span>847</span></div>
+            </div>
+            <div class="btn">Compare casinos →</div>
+          </div>
+          <div class="charge" style="width:100%"><i></i></div>
+        </div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="letter-row"><div class="letter-chip">B</div></div>
+      <h3>Full-bleed launch-pad</h3>
+      <p>Hero merges into the tool. Countdown/charge band becomes the result strip; primary CTA rides beside the odds. Maximum promo energy.</p>
+      <div class="trade"><b>Tradeoff:</b> Highest drama; risk of form feeling secondary and educational content getting pushed far below the fold.</div>
+    </div>
+  </div>
+
+  <!-- C -->
+  <div class="approach option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="preview">
+      <div class="preview-burst"></div>
+      <div class="chrome">
+        <div class="c-phone">
+          <div class="brand">Odds calc</div>
+          <div class="c-stack">
+            <div class="field"></div>
+            <div class="field"></div>
+            <div class="btn" style="align-self:stretch">Calculate</div>
+            <div class="bill c-bill">
+              <div class="bill-k">Your odds</div>
+              <div class="bill-n">1:<span>847</span></div>
+              <div class="charge"><i></i></div>
+            </div>
+            <div class="casino-row"><div class="casino"></div><div class="casino"></div></div>
+          </div>
+          <div class="sticky">
+            <div class="tiny" style="flex:1;align-self:center">1:847 · estimate</div>
+            <div class="btn">Casinos →</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="letter-row"><div class="letter-chip">C</div></div>
+      <h3>Mobile-first stacked + sticky CTA</h3>
+      <p>Single column: compact form → billboard → casinos. Sticky bottom rail keeps odds + casino CTA always reachable while scrolling.</p>
+      <div class="trade"><b>Tradeoff:</b> Best thumb UX; desktop can feel underpowered unless you widen into a richer two-column at large breakpoints.</div>
+    </div>
+  </div>
+</div>
+
+<p class="note">Shared invariants: navy/gold, existing math, privacy (no PII), a11y, compliance copy — excitement via motion &amp; hierarchy only.</p>
+<div class="hint">Click A, B, or C above, then reply here with your pick (or a blend). Recommended default if you agree: <strong>A</strong>.</div>

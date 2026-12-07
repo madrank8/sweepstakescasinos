@@ -19,7 +19,7 @@ import { getCollection, render } from 'astro:content';
 import ContentLayout from '../../layouts/ContentLayout.astro';
 import { AFFILIATE_PARTNERS } from '../../data/affiliates';
 import { isPartnerAvailableInState, isStateBannedSitewide } from '../../data/geo';
-import { stateName, isUsStateCode, type UsStateCode } from '../../data/usStates';
+import { stateName, isUsStateCode, stateWikidataIri, assertTrackerWikidata, type UsStateCode } from '../../data/usStates';
 import { ORG_ID, AUTHOR_ID, faqPageNode, legislationNode } from '../../lib/schema';
 import { pngDimensions } from '../../lib/pngDimensions';
 import { svgDimensions } from '../../lib/svgDimensions';
@@ -62,6 +62,7 @@ interface Props {
 const { entry, code: rawCode, trackerState, bills } = Astro.props as Props;
 const code = (isUsStateCode(rawCode) ? rawCode : 'AL') as UsStateCode;
 const name = stateName(code);
+assertTrackerWikidata(code, trackerState.wikidata_id);
 const meta = SWEEPS_STATUS_META[trackerState.sweeps_casino_status];
 
 const ORIGIN = 'https://sweepstakeswiz.com';
@@ -210,6 +211,7 @@ const articleLd = {
   datePublished: updatedIso,
   dateModified: updatedIso,
   about: [
+    { '@type': 'Place', name, sameAs: stateWikidataIri(code) },
     { '@type': 'Thing', name: `Sweepstakes casino legality in ${name}` },
     { '@type': 'Thing', name: 'Sweepstake', sameAs: 'https://en.wikipedia.org/wiki/Sweepstake' },
     ...legislationLd.map((n) => ({ '@id': n['@id'] as string })),

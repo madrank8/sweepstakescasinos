@@ -1,0 +1,387 @@
+<style>
+  .locks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+  .lock{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;background:#eef6ea;border:1px solid #c8e0bf;color:#214a28;font-size:12px;font-weight:700}
+  .sec-banner{margin:12px 0 8px;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#0b2b54,#163d6e);color:#fff;font-size:13px;line-height:1.45}
+  .sec-banner strong{color:#f6bd3d}
+  .logo-lock{margin:10px 0 14px;padding:12px 14px;border-radius:14px;background:#fff8e8;border:1px solid #f0d78a;font-size:13px;color:#5a4718;line-height:1.45}
+  .logo-lock b{color:#3d2f0f}
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 18px}
+  .flow-step{padding:10px;border-radius:12px;background:#f5f8fc;border:1px solid #e0e8f1;text-align:center}
+  .flow-step .k{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0b2b54;margin-bottom:4px}
+  .flow-step p{margin:0;font-size:11px;color:#5c7088;line-height:1.35}
+  .flow-arrow{display:flex;align-items:center;justify-content:center;color:#9bb0c6;font-weight:900}
+  .states{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+  .stage{border:1px solid #d7e1ee;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 10px 28px rgba(8,31,63,.07)}
+  .stage-label{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;background:#f5f8fc;border-bottom:1px solid #e0e8f1;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#0b2b54}
+  .stage-label span{font-weight:600;letter-spacing:0;text-transform:none;color:#5c7088;font-size:11px}
+  .desk{background:#071a36;color:#fff;padding:12px;font-family:system-ui,sans-serif}
+  .mini-work{display:grid;grid-template-columns:.85fr 1.15fr;gap:8px}
+  .mini-form{border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);padding:8px}
+  .mini-form .fk{font-size:8px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:6px}
+  .fld{height:22px;border-radius:7px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:space-between;padding:0 8px;font-size:9px;color:rgba(255,255,255,.7);margin-bottom:5px}
+  .fld em{font-style:normal;color:rgba(255,255,255,.35);font-size:8px}
+  .fld.dirty{border-color:rgba(246,189,61,.55);box-shadow:0 0 0 1px rgba(246,189,61,.2)}
+  .fld.err{border-color:rgba(248,113,113,.7);box-shadow:0 0 0 1px rgba(248,113,113,.25)}
+  .btn{display:flex;align-items:center;justify-content:center;margin-top:7px;width:100%;padding:7px;border-radius:999px;background:linear-gradient(135deg,#f6bd3d,#e8a820);color:#0b1f3a;font-size:10px;font-weight:900}
+  .btn.dim{opacity:.55}
+
+  .bill{min-height:148px;padding:14px;border-radius:12px;display:flex;flex-direction:column;justify-content:center;
+    background:linear-gradient(160deg,rgba(0,0,0,.42),rgba(11,43,84,.62)),radial-gradient(circle at 90% 10%,rgba(246,189,61,.18),transparent 40%);
+    border:1px solid rgba(246,189,61,.5);box-shadow:0 0 0 1px rgba(246,189,61,.1),0 16px 36px rgba(0,0,0,.28)}
+  .bill.empty{border-style:dashed;border-color:rgba(255,255,255,.22);box-shadow:none;background:rgba(255,255,255,.04)}
+  .bill.error{border-color:rgba(248,113,113,.55);background:linear-gradient(160deg,rgba(40,10,14,.55),rgba(11,43,84,.5))}
+  .bill-k{font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5)}
+  .bill-n{font-size:36px;font-weight:900;letter-spacing:-.05em;line-height:.95;margin:6px 0 5px}
+  .bill-n span{color:#f6bd3d}
+  .bill-n.muted{font-size:22px;color:rgba(255,255,255,.35);font-weight:800;letter-spacing:-.02em}
+  .bill-sub{font-size:9px;color:rgba(255,255,255,.58);line-height:1.35}
+  .bill-placeholder{margin-top:8px;font-size:10px;color:rgba(255,255,255,.4);line-height:1.4}
+  .charge{height:6px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin:10px 0 6px}
+  .charge > i{display:block;height:100%;width:72%;background:linear-gradient(90deg,#f6bd3d,#ff8a3d,#f6bd3d);background-size:200% 100%;animation:chg 1.8s ease-in-out infinite}
+  .charge.done > i{width:100%;animation:none}
+  @keyframes chg{0%{width:8%;background-position:0% 50%}55%{width:100%;background-position:100% 50%}100%{width:100%;background-position:100% 50%}}
+  @keyframes snap{0%{opacity:.35;transform:scale(.9)}55%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
+  .snap{animation:snap .55s ease-out both}
+  @media (prefers-reduced-motion: reduce){.charge > i,.snap{animation:none !important}.charge > i{width:100%}.snap{opacity:1;transform:none}}
+
+  .range{display:flex;align-items:baseline;gap:6px;margin:6px 0 4px;flex-wrap:wrap}
+  .range .big{font-size:26px;font-weight:900;letter-spacing:-.04em;color:#f6bd3d}
+  .range .to{font-size:11px;color:rgba(255,255,255,.4);font-weight:700}
+  .range .base{width:100%;font-size:9px;color:rgba(255,255,255,.55)}
+  .est-tag{display:inline-block;margin-top:6px;padding:3px 8px;border-radius:999px;background:rgba(246,189,61,.15);border:1px solid rgba(246,189,61,.35);color:#f6bd3d;font-size:8px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+
+  .adv{margin-top:8px;padding:8px;border-radius:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+  .adv .ah{font-size:8px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:5px}
+  .adv-row{display:flex;justify-content:space-between;gap:8px;font-size:9px;color:rgba(255,255,255,.62);padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .adv-row:last-child{border-bottom:0}
+  .adv-row b{color:rgba(255,255,255,.85);font-weight:700}
+  .err-box{margin-top:6px;padding:8px;border-radius:8px;background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.35);font-size:9px;color:#fecaca;line-height:1.35}
+  .err-box strong{color:#fff}
+
+  .casinos{margin-top:10px;padding-top:8px;border-top:1px solid rgba(255,255,255,.08)}
+  .casino-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:7px}
+  .casino-h strong{font-size:10px;font-weight:800;color:#fff}
+  .casino-h span{font-size:8px;color:rgba(255,255,255,.5)}
+  .hp-cards{display:flex;flex-direction:column;gap:6px}
+  .hp-card{position:relative;display:grid;grid-template-columns:88px 1fr 96px;min-height:70px;border-radius:11px;overflow:hidden;background:#1e1040;border:1px solid rgba(255,255,255,.1)}
+  .hp-line{position:absolute;top:0;left:0;right:0;height:3px}
+  .hp-line.p{background:linear-gradient(90deg,#ce93d8,#8e24aa)}
+  .hp-line.c{background:linear-gradient(90deg,#00e5ff,#00b8d4)}
+  .hp-line.g{background:linear-gradient(90deg,#f9e000,#ffb300)}
+  .hp-rank{position:absolute;top:0;left:0;z-index:2;font-size:7px;font-weight:900;padding:4px 8px;border-bottom-right-radius:9px;background:linear-gradient(135deg,#12062a,#1a0d38);color:#f9e000}
+  .hp-logo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:16px 6px 6px;background:linear-gradient(170deg,#261550,#1e1040);border-right:1px solid rgba(255,255,255,.06)}
+  .hp-logo img{width:56px;height:34px;object-fit:contain;border-radius:4px;background:rgba(255,255,255,.06)}
+  .hp-name{font-size:7px;font-weight:900;letter-spacing:.04em;color:#fff}
+  .hp-stars{font-size:7px;color:#f9e000;letter-spacing:1px}
+  .hp-body{padding:14px 8px 6px;display:flex;flex-direction:column;justify-content:center;gap:2px}
+  .hp-offer-lbl{font-size:7px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#ff4fa3}
+  .hp-offer{font-size:10px;font-weight:900;color:#fff;line-height:1.15}
+  .hp-offer span{color:#f9e000}
+  .hp-cta{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:8px 6px;background:linear-gradient(180deg,#1a0d38,#0e0520);border-left:1px solid rgba(255,255,255,.06)}
+  .hp-claim{display:flex;align-items:center;justify-content:center;padding:6px;border-radius:7px;background:linear-gradient(135deg,#f9e000,#ffb300);color:#12062a;font-size:7px;font-weight:900;text-transform:uppercase}
+  .hp-review{display:block;text-align:center;font-size:7px;font-weight:700;color:rgba(255,255,255,.45);padding:3px;border:1px solid rgba(255,255,255,.1);border-radius:6px}
+
+  .callouts{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .call{padding:12px 13px;border-radius:14px;background:#f5f8fc;border:1px solid #e0e8f1}
+  .call .n{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:6px;background:#0b2b54;color:#fff;font-size:11px;font-weight:800;margin-right:6px}
+  .call h3{margin:0 0 4px;font-size:14px;color:#0b2b54}
+  .call p{margin:0;font-size:12px;color:#5c7088;line-height:1.45}
+  .call code{font-size:11px;background:#e8eef6;padding:1px 5px;border-radius:4px}
+  .full{grid-column:1/-1}
+  .approve{margin-top:20px;padding-top:8px;border-top:1px solid #e0e8f1}
+  .approve h3{margin:0 0 6px;color:#0b2b54;font-size:16px}
+  .approve .subtitle{margin-top:0}
+  .options{margin-top:12px}
+  .option{border-radius:16px}
+  .note{margin-top:12px;font-size:12px;color:#6a7f96;line-height:1.45}
+  .data-note{margin-top:12px;padding:10px 12px;border-radius:12px;background:#eef6ea;border:1px solid #c8e0bf;font-size:12px;color:#214a28;line-height:1.45}
+  @media(max-width:960px){
+    .states,.callouts,.flow{grid-template-columns:1fr}
+    .flow-arrow{display:none}
+  }
+</style>
+
+<div class="locks">
+  <div class="lock">✓ Section 1 architecture</div>
+  <div class="lock">✓ Section 2 visual + logos mandatory</div>
+  <div class="lock">✓ Homepage top-3 ranking</div>
+  <div class="lock">✓ Charge → billboard snap</div>
+</div>
+
+<h2>Section 3 — Interaction &amp; result states</h2>
+<p class="subtitle">How the billboard behaves from empty → charge → known/estimated result, plus advanced secondary results, edit-clear, and errors.</p>
+
+<div class="sec-banner">
+  Preserve existing behavior: <strong>any field edit / mode change / advanced toggle hides the prior result</strong> via <code>hideResult()</code>. Billboard is the hero; entry-mix &amp; drawings stay secondary.
+</div>
+
+<div class="logo-lock">
+  <b>Logo hard requirement (from Section 2 approval):</b> each editorial pick shows that brand’s real homepage logo asset — not initials, not placeholders. Paths match homepage <code>img.card-logo</code> for the same slug (e.g. McLuck <code>/sweepstakeslogo/mcluck.webp</code>, Pulsz <code>/sweepstakeslogo/pulsz.webp</code>, Crown Coins <code>/sweepstakeslogo/crowncoinslogo.webp</code>).
+</div>
+
+<div class="flow">
+  <div class="flow-step"><div class="k">1 · Empty</div><p>Placeholder billboard before first successful calc</p></div>
+  <div class="flow-step"><div class="k">2 · Charge</div><p>~0.4–0.7s bar on submit (reduced-motion = skip)</p></div>
+  <div class="flow-step"><div class="k">3 · Snap</div><p>Known % or estimated range fills billboard</p></div>
+  <div class="flow-step"><div class="k">4 · Edit</div><p>Any input change clears billboard back toward empty</p></div>
+</div>
+
+<div class="states">
+  <!-- A: Empty -->
+  <div class="stage">
+    <div class="stage-label">A · Empty / placeholder <span>before first calc</span></div>
+    <div class="desk">
+      <div class="mini-work">
+        <div class="mini-form">
+          <div class="fk">Inputs ready</div>
+          <div class="fld">Your entries <em>25</em></div>
+          <div class="fld">Total entries <em>5000</em></div>
+          <div class="fld">Prizes <em>10</em></div>
+          <div class="btn">Calculate odds</div>
+        </div>
+        <div class="bill empty">
+          <div class="bill-k">Your odds of at least one win</div>
+          <div class="bill-n muted">— —</div>
+          <p class="bill-placeholder">Enter your numbers and hit Calculate. No fabricated starter result.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- B: Charge -->
+  <div class="stage">
+    <div class="stage-label">B · Submit charge <span>short → then snap</span></div>
+    <div class="desk">
+      <div class="mini-work">
+        <div class="mini-form">
+          <div class="fk">Submitting…</div>
+          <div class="fld">Your entries <em>25</em></div>
+          <div class="fld">Total entries <em>5000</em></div>
+          <div class="fld">Prizes <em>10</em></div>
+          <div class="btn dim">Calculating…</div>
+        </div>
+        <div class="bill">
+          <div class="bill-k">Calculating your odds</div>
+          <div class="charge" aria-hidden="true"><i></i></div>
+          <div class="bill-sub">Short charge pulse, then the number snaps into the billboard. Reduced-motion users see the final result immediately.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- C: Known result -->
+  <div class="stage">
+    <div class="stage-label">C · Known-pool result <span>hero billboard</span></div>
+    <div class="desk">
+      <div class="mini-work">
+        <div class="mini-form">
+          <div class="fk">I know the total</div>
+          <div class="fld">Your entries <em>25</em></div>
+          <div class="fld">Total entries <em>5000</em></div>
+          <div class="fld">Prizes <em>10</em></div>
+          <div class="btn">Calculate odds</div>
+        </div>
+        <div class="bill">
+          <div class="bill-k">Your odds of at least one win</div>
+          <div class="bill-n snap"><span>4.9%</span></div>
+          <div class="bill-sub">Your calculated chance is 1 in 20.4 · Without replacement · known pool</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- D: Estimated result -->
+  <div class="stage">
+    <div class="stage-label">D · Estimated result <span>range, not a single fake %</span></div>
+    <div class="desk">
+      <div class="mini-work">
+        <div class="mini-form">
+          <div class="fk">I don’t know the total</div>
+          <div class="fld">Your entries <em>25</em></div>
+          <div class="fld">Best estimate <em>5000</em></div>
+          <div class="fld">Prizes <em>10</em></div>
+          <div class="btn">Calculate odds</div>
+        </div>
+        <div class="bill">
+          <div class="bill-k">Estimated chance range</div>
+          <div class="range">
+            <span class="big">6.1%</span>
+            <span class="to">→</span>
+            <span class="big" style="font-size:22px;opacity:.85">3.9%</span>
+            <span class="base">Base estimate ~4.9% · 0.8× / 1.0× / 1.25× assumptions</span>
+          </div>
+          <span class="est-tag">Estimated · not operator odds</span>
+          <div class="bill-sub" style="margin-top:6px">Headline stays the labeled range copy (best → worst + base). Never present as a single “real” number.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- E: Advanced secondary -->
+  <div class="stage">
+    <div class="stage-label">E · Advanced secondary <span>under billboard, never competing</span></div>
+    <div class="desk">
+      <div class="bill" style="min-height:auto;margin-bottom:0">
+        <div class="bill-k">Your odds of at least one win</div>
+        <div class="bill-n" style="font-size:28px"><span>4.9%</span></div>
+        <div class="bill-sub">Primary result stays in the gold-rimmed billboard</div>
+      </div>
+      <div class="adv">
+        <div class="ah">Entry mix · secondary</div>
+        <div class="adv-row"><span>Combined (current mix)</span><b>1 in 20.4</b></div>
+        <div class="adv-row"><span>Free entries only</span><b>1 in 51.0</b></div>
+        <div class="adv-row"><span>No-purchase path</span><b>1 in 51.0</b></div>
+      </div>
+      <div class="adv">
+        <div class="ah">Multiple drawings · secondary</div>
+        <div class="adv-row"><span>Across 3 independent drawings</span><b>1 in 7.1 (14%)</b></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- F: Edit clears + Error -->
+  <div class="stage">
+    <div class="stage-label">F · Edit clears · Error vs billboard</div>
+    <div class="desk">
+      <div class="mini-work">
+        <div class="mini-form">
+          <div class="fk">After edit / invalid submit</div>
+          <div class="fld dirty">Your entries <em>25 → 40</em></div>
+          <div class="fld err">Total entries <em>—</em></div>
+          <div class="fld">Prizes <em>10</em></div>
+          <div class="btn">Calculate odds</div>
+          <div class="err-box"><strong>Fix inputs</strong> — Enter total entries. Result region stays hidden until a valid calc.</div>
+        </div>
+        <div class="bill error">
+          <div class="bill-k">No active result</div>
+          <div class="bill-n muted">— —</div>
+          <p class="bill-placeholder">Editing any field, toggling mode, or opening advanced options calls <b>hideResult()</b>. Errors live on the form (summary + inline); billboard returns to empty — it does not show stale odds beside an error.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Full-width: logos in conversion block -->
+<div class="stage" style="margin-top:14px">
+  <div class="stage-label">Conversion-adjacent editorial · real logos required <span>homepage paths per slug</span></div>
+  <div class="desk">
+    <div class="casinos">
+      <div class="casino-h">
+        <strong>Editorially ranked — homepage top 3</strong>
+        <span>Same order · same logo files as homepage cards · not driven by odds result</span>
+      </div>
+      <div class="hp-cards">
+        <article class="hp-card">
+          <div class="hp-line p"></div>
+          <div class="hp-rank">🥇 #1</div>
+          <div class="hp-logo">
+            <img src="https://sweepstakescasinoslist.com/sweepstakeslogo/mcluck.webp" alt="McLuck logo" width="56" height="34">
+            <div class="hp-name">MCLUCK</div>
+            <div class="hp-stars">★★★★★</div>
+          </div>
+          <div class="hp-body">
+            <div class="hp-offer-lbl">Welcome Bonus</div>
+            <div class="hp-offer">7,500 GC + <span>2.5 SC</span></div>
+          </div>
+          <div class="hp-cta">
+            <div class="hp-claim">Claim Bonus →</div>
+            <div class="hp-review">Read Full Review ↗</div>
+          </div>
+        </article>
+        <article class="hp-card">
+          <div class="hp-line c"></div>
+          <div class="hp-rank">🥈 #2</div>
+          <div class="hp-logo">
+            <img src="https://sweepstakescasinoslist.com/sweepstakeslogo/pulsz.webp" alt="Pulsz logo" width="56" height="34">
+            <div class="hp-name">PULSZ</div>
+            <div class="hp-stars">★★★★★</div>
+          </div>
+          <div class="hp-body">
+            <div class="hp-offer-lbl">Welcome Bonus</div>
+            <div class="hp-offer">5,000 GC + <span>2.3 SC</span></div>
+          </div>
+          <div class="hp-cta">
+            <div class="hp-claim">Claim Bonus →</div>
+            <div class="hp-review">Read Full Review ↗</div>
+          </div>
+        </article>
+        <article class="hp-card">
+          <div class="hp-line g"></div>
+          <div class="hp-rank">🥉 #3</div>
+          <div class="hp-logo">
+            <img src="https://sweepstakescasinoslist.com/sweepstakeslogo/crowncoinslogo.webp" alt="Crown Coins logo" width="56" height="34">
+            <div class="hp-name">CROWN COINS</div>
+            <div class="hp-stars">★★★★★</div>
+          </div>
+          <div class="hp-body">
+            <div class="hp-offer-lbl">Welcome Bonus</div>
+            <div class="hp-offer">100k Coins + <span>2 SC</span></div>
+          </div>
+          <div class="hp-cta">
+            <div class="hp-claim">Claim Bonus →</div>
+            <div class="hp-review">Read Full Review ↗</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="callouts">
+  <div class="call">
+    <h3><span class="n">1</span>Empty billboard</h3>
+    <p>Dashed / muted chrome with “— —” and a one-line prompt. No pre-filled odds. Matches current “no fabricated initial result” contract.</p>
+  </div>
+  <div class="call">
+    <h3><span class="n">2</span>Charge → snap</h3>
+    <p>On valid submit: brief charge in the billboard, then number (or range) snaps in. <code>prefers-reduced-motion</code>: skip charge, show final state immediately.</p>
+  </div>
+  <div class="call">
+    <h3><span class="n">3</span>Known vs estimated</h3>
+    <p><b>Known:</b> single big % + reciprocal headline. <b>Estimated:</b> best→worst range + base line + “Estimated · not operator odds” chip. Same copy contracts as today; new chrome only.</p>
+  </div>
+  <div class="call">
+    <h3><span class="n">4</span>Advanced secondary</h3>
+    <p>Entry mix rows and drawings line sit in quieter panels under the billboard. They must not share the gold-rim hero treatment or compete with the primary %.</p>
+  </div>
+  <div class="call">
+    <h3><span class="n">5</span>Edit clears result</h3>
+    <p>Preserve <code>hideResult()</code> on every invalidating input, mode toggle, and advanced toggle. Billboard returns to empty/placeholder; no stale %. </p>
+  </div>
+  <div class="call">
+    <h3><span class="n">6</span>Errors vs billboard</h3>
+    <p>Validation errors stay on the form (summary + inline + focus). Billboard empties — never shows previous odds next to an error state.</p>
+  </div>
+  <div class="call full">
+    <h3><span class="n">7</span>Logos in editorial block</h3>
+    <p>Conversion-adjacent top-3 cards always render real <code>&lt;img class="card-logo"&gt;</code> assets from the same <code>/sweepstakeslogo/…</code> paths homepage uses for that partner slug. Initials-only marks are rejected for shipping.</p>
+  </div>
+</div>
+
+<div class="data-note">
+  <b>Logo sourcing:</b> Ranking still comes from <code>comparisons/sweepstakes-casinos</code> → <code>partnerSlugs.slice(0,3)</code>. Logo files are the homepage card paths for those slugs (not on <code>AffiliatePartner</code> today — implementation will resolve slug → same <code>/sweepstakeslogo/…</code> src homepage already uses). Current top 3: McLuck, Pulsz, Crown Coins.
+</div>
+
+<div class="approve">
+  <h3>Does Section 3 (interaction &amp; result states) look right?</h3>
+  <p class="subtitle">Yes = lock Section 3 and continue. Revise = tell me what to change.</p>
+  <div class="options">
+    <div class="option" data-choice="yes" onclick="toggleSelect(this)">
+      <div class="letter">Y</div>
+      <div class="content">
+        <h3>Yes</h3>
+        <p>Empty → charge → known/estimated billboard, secondary advanced, edit-clear, error relationship, and real logos look right.</p>
+      </div>
+    </div>
+    <div class="option" data-choice="revise" onclick="toggleSelect(this)">
+      <div class="letter">R</div>
+      <div class="content">
+        <h3>Revise</h3>
+        <p>Something feels off — I’ll reply with what to change.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<p class="note">Section 3 only. No design doc yet. Section 4+ waits for approval.</p>

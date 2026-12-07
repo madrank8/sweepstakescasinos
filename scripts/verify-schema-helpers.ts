@@ -84,4 +84,188 @@ const ribbon = complianceRibbonMarkup();
 assert.match(ribbon, /https:\/\/www\.ncpgambling\.org\//);
 assert.match(ribbon, /1-800-GAMBLER/);
 
+// --- JSON-LD serializer + logo PNG fallback ---
+import { serializeJsonLd } from '../src/lib/schema';
+import { pngDimensions } from '../src/lib/pngDimensions';
+
+const serialized = serializeJsonLd({
+  '@context': 'https://schema.org',
+  name: 'a < b and </script> probe',
+});
+assert.equal(serialized.includes('<'), false, 'serializeJsonLd must escape <');
+assert.match(serialized, /\\u003c/);
+assert.doesNotMatch(serialized, /<\/script>/i);
+
+const logoDims = pngDimensions('/sweepstakeslogo/sweepstakeswiz.png');
+assert.ok(logoDims, 'logo PNG must resolve via public/ or repo-root fallback');
+assert.equal(typeof logoDims.width, 'number');
+assert.equal(typeof logoDims.height, 'number');
+assert.ok(logoDims.width > 0 && logoDims.height > 0);
+
+// --- Foundation entities, always-on Person, breadcrumb last item ---
+import {
+  organizationNode,
+  webSiteNode,
+  breadcrumbNode,
+  buildPageGraph,
+  ORG_ID,
+  AUTHOR_ID,
+} from '../src/lib/schema';
+
+const org = organizationNode();
+assert.equal(org['@type'], 'OnlineBusiness');
+assert.equal(org['@id'], ORG_ID);
+assert.ok(Array.isArray(org.alternateName));
+assert.ok((org.alternateName as string[]).includes('SweepstakesWiz'));
+assert.ok((org.alternateName as string[]).includes('sweepstakeswiz.com'));
+assert.equal(org.actionableFeedbackPolicy, 'https://sweepstakeswiz.com/contact/');
+assert.ok(!('founder' in org), 'founder is not stated on-page');
+assert.match(String(org.description), /not a casino/i);
+const logo = org.logo as { width: number; height: number; url: string };
+assert.equal(typeof logo.width, 'number');
+assert.equal(typeof logo.height, 'number');
+assert.ok(logo.width > 0 && logo.height > 0);
+
+const site = webSiteNode();
+assert.equal(site.alternateName, 'SweepstakesWiz');
+assert.ok(!('potentialAction' in site));
+
+const crumbs = breadcrumbNode('https://sweepstakeswiz.com/reviews/mcluck/', [
+  { name: 'Home', path: '/' },
+  { name: 'Reviews', path: '/reviews/' },
+  { name: 'McLuck Review', path: '/reviews/mcluck/' },
+]);
+const items = crumbs.itemListElement as Array<{ item?: string; name: string; position: number }>;
+assert.equal(items.length, 3);
+assert.equal(items[0].item, 'https://sweepstakeswiz.com/');
+assert.equal(items[1].item, 'https://sweepstakeswiz.com/reviews/');
+assert.ok(!('item' in items[2]), 'last breadcrumb omits item URL');
+
+const graph = buildPageGraph({
+  url: 'https://sweepstakeswiz.com/guides/example/',
+  title: 'Example',
+  description: 'Desc',
+});
+const nodes = graph['@graph'] as Array<{ '@id'?: string; '@type'?: string }>;
+assert.ok(nodes.some((n) => n['@id'] === AUTHOR_ID && n['@type'] === 'Person'));
+assert.equal(nodes.filter((n) => n['@id'] === AUTHOR_ID).length, 1, 'Person must not duplicate');
+
+// --- Wikidata Place map ---
+import {
+  ALL_US_STATE_CODES,
+  STATE_WIKIDATA,
+  stateWikidataIri,
+  assertTrackerWikidata,
+} from '../src/data/usStates';
+
+assert.equal(Object.keys(STATE_WIKIDATA).length, 51);
+for (const code of ALL_US_STATE_CODES) {
+  assert.match(STATE_WIKIDATA[code], /^Q\d+$/, `${code} must have a Wikidata Q-id`);
+}
+assert.equal(STATE_WIKIDATA.CA, 'Q99');
+assert.equal(STATE_WIKIDATA.NY, 'Q1384');
+assert.equal(STATE_WIKIDATA.TX, 'Q1439');
+assert.equal(STATE_WIKIDATA.DC, 'Q61');
+assert.equal(stateWikidataIri('CA'), 'https://www.wikidata.org/wiki/Q99');
+assertTrackerWikidata('CA', null);
+assertTrackerWikidata('CA', 'Q99');
+assert.throws(() => assertTrackerWikidata('CA', 'Q1'), /wikidata/i);
+
+// --- Editorial /100 score parser ---
+import { parseEditorialScore } from '../src/lib/schema';
+
+assert.equal(
+  parseEditorialScore('<div class="v-score"><span class="num">88</span><span class="den">/100</span></div>'),
+  88,
+);
+assert.equal(
+  parseEditorialScore('<div class="vb-num"><span class="big">72</span><span class="den">/100</span></div>'),
+  72,
+);
+assert.equal(
+  parseEditorialScore('<div class="sbar-val">96/100</div>'),
+  null,
+  'criterion bars are not the overall score',
+);
+assert.equal(parseEditorialScore('<p>No score</p>'), null);
+
+// --- Gated AggregateRating hook ---
+import { aggregateRatingNode, attachBrandAggregateRating } from '../src/lib/brandAggregateRating';
+import { brandEntityId } from '../src/data/brandEntities';
+
+assert.equal(aggregateRatingNode(4.2, 3), null);
+assert.deepEqual(aggregateRatingNode(4.2, 10), {
+  '@type': 'AggregateRating',
+  ratingValue: 4.2,
+  bestRating: 5,
+  worstRating: 1,
+  ratingCount: 10,
+});
+
+const brandId = brandEntityId('mcluck');
+const g = { '@graph': [{ '@type': 'Organization', '@id': brandId, name: 'McLuck' }] };
+attachBrandAggregateRating(g, 'mcluck');
+assert.ok(!('aggregateRating' in (g['@graph'][0] as object)), 'empty aggregates → no AggregateRating');
+
+// --- Static page type inference + one-graph consolidator ---
+import { inferStaticPageType } from '../src/lib/schema';
+import { decorateChrome } from '../src/lib/pageChrome';
+
+assert.deepEqual(inferStaticPageType('https://sweepstakeswiz.com/'), {
+  pageType: 'CollectionPage',
+  mainEntityId: 'https://sweepstakeswiz.com/#toplist',
+});
+assert.deepEqual(inferStaticPageType('https://sweepstakeswiz.com/reviews/mcluck/'), {
+  pageType: 'ItemPage',
+  mainEntityId: 'https://sweepstakeswiz.com/reviews/mcluck/#review',
+});
+assert.deepEqual(inferStaticPageType('https://sweepstakeswiz.com/about/'), {
+  pageType: 'AboutPage',
+  mainEntityId: ORG_ID,
+});
+assert.deepEqual(inferStaticPageType('https://sweepstakeswiz.com/contact/'), {
+  pageType: 'ContactPage',
+});
+assert.deepEqual(inferStaticPageType('https://sweepstakeswiz.com/author/ilija-milosevic/'), {
+  pageType: 'ProfilePage',
+  mainEntityId: AUTHOR_ID,
+});
+
+const reviewHtml = `<!doctype html><html><head>
+<link rel="canonical" href="https://sweepstakeswiz.com/reviews/mcluck/">
+<title>McLuck Review</title>
+<meta name="description" content="McLuck review">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Review","@id":"https://sweepstakeswiz.com/reviews/mcluck/#review","author":{"@id":"https://sweepstakeswiz.com/author/ilija-milosevic/#person"},"publisher":{"@id":"https://sweepstakeswiz.com/#organization"},"reviewRating":{"@type":"Rating","ratingValue":"4.5","bestRating":"5","worstRating":"1"},"itemReviewed":{"@id":"https://sweepstakeswiz.com/reviews/mcluck/#brand"}},{"@type":"Organization","@id":"https://sweepstakeswiz.com/reviews/mcluck/#brand","name":"McLuck","url":"https://www.mcluck.com/"}]}</script>
+</head><body>
+<div class="v-score"><span class="num">88</span><span class="den">/100</span></div>
+</body></html>`;
+
+const out = decorateChrome(reviewHtml);
+const blocks = [...out.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+assert.equal(blocks.length, 1, 'exactly one JSON-LD script after decorateChrome');
+const parsed = JSON.parse(blocks[0][1]) as { '@context'?: string; '@graph': Array<Record<string, unknown>> };
+assert.equal(parsed['@context'], 'https://schema.org');
+const types = parsed['@graph'].map((n) => n['@type']);
+assert.ok(types.includes('OnlineBusiness'));
+assert.ok(types.includes('WebSite'));
+assert.ok(types.includes('Person'));
+assert.ok(types.includes('ItemPage'));
+assert.ok(types.includes('Review'));
+const review = parsed['@graph'].find((n) => n['@type'] === 'Review') as {
+  reviewRating: { ratingValue: number; bestRating: number; worstRating: number };
+};
+assert.equal(review.reviewRating.ratingValue, 88);
+assert.equal(review.reviewRating.bestRating, 100);
+assert.equal(review.reviewRating.worstRating, 0);
+assert.equal(parsed['@graph'].filter((n) => n['@type'] === 'Person').length, 1);
+assert.ok(!JSON.stringify(parsed).includes('gemified'), 'no tracker hosts');
+assert.ok(!parsed['@graph'].some((n) => 'aggregateRating' in n));
+
+const again = decorateChrome(out);
+assert.equal(
+  [...again.matchAll(/<script type="application\/ld\+json">/g)].length,
+  1,
+  'consolidator is idempotent',
+);
+
 console.log('verify-schema-helpers: OK');

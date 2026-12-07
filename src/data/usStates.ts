@@ -69,3 +69,74 @@ export function isUsStateCode(value: string | null | undefined): value is UsStat
 export function stateName(code: UsStateCode): string {
   return US_STATES[code];
 }
+
+/** Public Wikidata Q-ids for the 50 states + DC. Never invent; this map is the allow-list. */
+export const STATE_WIKIDATA: Record<UsStateCode, `Q${string}`> = {
+  AL: 'Q173',
+  AK: 'Q797',
+  AZ: 'Q816',
+  AR: 'Q1612',
+  CA: 'Q99',
+  CO: 'Q1261',
+  CT: 'Q779',
+  DE: 'Q1393',
+  DC: 'Q61',
+  FL: 'Q812',
+  GA: 'Q1428',
+  HI: 'Q782',
+  ID: 'Q1221',
+  IL: 'Q1204',
+  IN: 'Q1415',
+  IA: 'Q1546',
+  KS: 'Q1558',
+  KY: 'Q1603',
+  LA: 'Q1588',
+  ME: 'Q724',
+  MD: 'Q1391',
+  MA: 'Q771',
+  MI: 'Q1166',
+  MN: 'Q1527',
+  MS: 'Q1494',
+  MO: 'Q1581',
+  MT: 'Q1212',
+  NE: 'Q1553',
+  NV: 'Q1227',
+  NH: 'Q759',
+  NJ: 'Q1408',
+  NM: 'Q1522',
+  NY: 'Q1384',
+  NC: 'Q1454',
+  ND: 'Q1207',
+  OH: 'Q1397',
+  OK: 'Q1649',
+  OR: 'Q824',
+  PA: 'Q1400',
+  RI: 'Q1387',
+  SC: 'Q1456',
+  SD: 'Q1211',
+  TN: 'Q1509',
+  TX: 'Q1439',
+  UT: 'Q829',
+  VT: 'Q16551',
+  VA: 'Q1370',
+  WA: 'Q1223',
+  WV: 'Q1371',
+  WI: 'Q1537',
+  WY: 'Q1214',
+};
+
+export function stateWikidataIri(code: UsStateCode): string {
+  return `https://www.wikidata.org/wiki/${STATE_WIKIDATA[code]}`;
+}
+
+export function assertTrackerWikidata(
+  code: UsStateCode,
+  trackerId: string | null | undefined,
+): void {
+  if (!trackerId) return;
+  if (trackerId !== STATE_WIKIDATA[code]) {
+    throw new Error(
+      `[schema] tracker wikidata_id ${trackerId} != ${STATE_WIKIDATA[code]} for ${code}`,
+    );
+  }
+}

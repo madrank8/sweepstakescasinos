@@ -1,0 +1,95 @@
+<style>
+  .lock{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:#eef6ea;border:1px solid #c8e0bf;color:#214a28;font-size:13px;font-weight:700;margin-bottom:10px}
+  .mood-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+  .mood{border:1px solid #d7e1ee;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 12px 32px rgba(8,31,63,.07);cursor:pointer;transition:transform .15s ease, box-shadow .15s ease}
+  .mood:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(8,31,63,.12)}
+  .mood.selected{outline:3px solid #0b2b54;outline-offset:2px}
+  .mood-preview{height:168px;position:relative;padding:16px}
+  .mood-body{padding:16px 16px 18px}
+  .mood-body h3{margin:0 0 6px;color:#0b2b54;font-size:18px}
+  .mood-body p{margin:0;color:#5c7088;font-size:13px;line-height:1.45}
+  .letter-chip{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:8px;background:#0b2b54;color:#fff;font-weight:800;font-size:13px;margin-bottom:10px}
+  /* A — restrained editorial luxury */
+  .a-preview{background:linear-gradient(160deg,#f7f4ee 0%,#ebe4d6 55%,#ddd2bf 100%)}
+  .a-rule{height:1px;background:#c9b89a;margin:18px 0 14px}
+  .a-brand{font-family:Georgia,serif;font-size:15px;letter-spacing:.04em;color:#1a2740;font-weight:700}
+  .a-line{height:8px;width:72%;background:#1a2740;border-radius:2px;margin-top:10px}
+  .a-sub{height:6px;width:48%;background:#a89478;border-radius:2px;margin-top:8px;opacity:.7}
+  .a-gold{position:absolute;right:16px;bottom:16px;width:54px;height:54px;border:2px solid #c4a46a;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#8a6d38;font-family:Georgia,serif;font-size:11px;font-weight:700}
+  /* B — high-energy promo */
+  .b-preview{background:radial-gradient(circle at 20% 20%,#1a4a8a 0%,#071a36 55%,#040e1c 100%);color:#fff}
+  .b-burst{position:absolute;inset:0;background:
+    radial-gradient(circle at 80% 30%,rgba(246,189,61,.35),transparent 28%),
+    radial-gradient(circle at 30% 80%,rgba(255,90,60,.18),transparent 32%)}
+  .b-content{position:relative;z-index:1}
+  .b-brand{font-size:13px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:#f6bd3d}
+  .b-hero{margin-top:14px;font-size:22px;font-weight:900;letter-spacing:-.03em;line-height:1.05}
+  .b-cta{margin-top:16px;display:inline-block;padding:8px 14px;border-radius:999px;background:#f6bd3d;color:#0b1f3a;font-size:11px;font-weight:900;text-transform:uppercase}
+  .b-spark{position:absolute;top:18px;right:18px;width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,255,255,.12), 24px 28px 0 0 #f6bd3d, 40px 8px 0 -2px #fff}
+  /* C — hybrid */
+  .c-preview{background:linear-gradient(145deg,#0a2447 0%,#123560 60%,#0a2447 100%);color:#fff}
+  .c-frame{height:100%;border:1px solid rgba(246,189,61,.35);border-radius:14px;padding:14px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02))}
+  .c-brand{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#f6bd3d}
+  .c-title{margin-top:10px;font-size:18px;font-weight:800;letter-spacing:-.02em}
+  .c-bar{margin-top:14px;height:8px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
+  .c-bar > i{display:block;height:100%;width:62%;background:linear-gradient(90deg,#f6bd3d,#f0d48a)}
+  .c-note{margin-top:10px;font-size:11px;color:rgba(255,255,255,.65)}
+  .hint{margin-top:22px;padding:14px 16px;border-radius:14px;background:#f5f8fc;border:1px solid #e0e8f1;color:#4a6078;font-size:13px}
+  @media(max-width:860px){.mood-grid{grid-template-columns:1fr}}
+</style>
+
+<div class="lock">✓ Locked: memorable feel = premium and exciting</div>
+<h2>How far should “premium &amp; exciting” go?</h2>
+<p class="subtitle">Same SweepstakesWiz navy/gold — different energy. Pick the ceiling that still feels like an editorial tool, not casino hype.</p>
+
+<div class="mood-grid options">
+  <div class="mood option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="mood-preview a-preview">
+      <div class="a-brand">SweepstakesWiz</div>
+      <div class="a-rule"></div>
+      <div class="a-line"></div>
+      <div class="a-sub"></div>
+      <div class="a-gold">1:500</div>
+    </div>
+    <div class="mood-body">
+      <div class="letter-chip">A</div>
+      <h3>Restrained editorial luxury</h3>
+      <p>Quiet confidence. Rich materials, sharp type, gold as accent only. Excitement from craft — not motion or promo noise.</p>
+    </div>
+  </div>
+
+  <div class="mood option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="mood-preview b-preview">
+      <div class="b-burst"></div>
+      <div class="b-spark"></div>
+      <div class="b-content">
+        <div class="b-brand">SweepstakesWiz</div>
+        <div class="b-hero">Beat the odds.<br>See yours now.</div>
+        <div class="b-cta">Calculate</div>
+      </div>
+    </div>
+    <div class="mood-body">
+      <div class="letter-chip">B</div>
+      <h3>High-energy promo</h3>
+      <p>Bold headlines, kinetic contrast, CTA-forward. Feels like a launch moment — closer to marketing than magazine.</p>
+    </div>
+  </div>
+
+  <div class="mood option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="mood-preview c-preview">
+      <div class="c-frame">
+        <div class="c-brand">SweepstakesWiz</div>
+        <div class="c-title">Your odds, revealed</div>
+        <div class="c-bar"><i></i></div>
+        <div class="c-note">Premium frame · one dramatic beat</div>
+      </div>
+    </div>
+    <div class="mood-body">
+      <div class="letter-chip">C</div>
+      <h3>Hybrid: polished + one spark</h3>
+      <p>Editorial structure and navy/gold restraint — with one intentional surge (reveal, progress, or CTA). Recommended if unsure.</p>
+    </div>
+  </div>
+</div>
+
+<div class="hint">Click a mood above, then reply here with A, B, or C (or say what to blend).</div>

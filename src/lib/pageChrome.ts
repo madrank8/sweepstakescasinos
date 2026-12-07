@@ -47,26 +47,174 @@ export function injectComplianceRibbon(html: string): string {
 }
 
 import { SITE } from '../data/site';
-import { organizationNode, webSiteNode, authorPersonNode } from './schema';
+import {
+  buildPageGraph,
+  inferStaticPageType,
+  parseEditorialScore,
+  serializeJsonLd,
+  type Crumb,
+} from './schema';
+import { attachBrandAggregateRating } from './brandAggregateRating';
 
-const ORG_MARKER = '<!--sc-org-graph-->';
+type SchemaNode = Record<string, unknown>;
+
+const GRAPH_MARKER = '<!--sc-jsonld-graph-->';
+const JSON_LD_SCRIPT =
+  /<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi;
+const FOUNDATION_TYPES = new Set([
+  'Organization',
+  'OnlineBusiness',
+  'WebSite',
+  'Person',
+  'WebPage',
+  'CollectionPage',
+  'ItemPage',
+  'AboutPage',
+  'ContactPage',
+  'ProfilePage',
+]);
+
+function flattenJsonLd(raw: unknown): SchemaNode[] {
+  if (Array.isArray(raw)) return raw.filter((n) => n && typeof n === 'object') as SchemaNode[];
+  if (!raw || typeof raw !== 'object') return [];
+  const obj = raw as SchemaNode;
+  if (Array.isArray(obj['@graph'])) {
+    return obj['@graph'].filter((n) => n && typeof n === 'object') as SchemaNode[];
+  }
+  return [obj];
+}
+
+function stripContext(node: SchemaNode): SchemaNode {
+  const { ['@context']: _ctx, ...rest } = node;
+  return rest;
+}
+
+function isFoundationNode(node: SchemaNode): boolean {
+  const id = typeof node['@id'] === 'string' ? node['@id'] : '';
+  if (id.includes('#brand')) return false;
+  if (
+    id.endsWith('#organization') ||
+    id.endsWith('#website') ||
+    id.endsWith('#person') ||
+    id.endsWith('#logo') ||
+    id.endsWith('#webpage')
+  ) {
+    return true;
+  }
+  const type = node['@type'];
+  return typeof type === 'string' && FOUNDATION_TYPES.has(type);
+}
+
+function pathFromUrl(url: string): string {
+  const pathname = new URL(url).pathname;
+  if (pathname === '/') return '/';
+  return pathname.endsWith('/') ? pathname : `${pathname}/`;
+}
+
+function crumbsFromBreadcrumb(node: SchemaNode, canonical: string): Crumb[] {
+  const elements = node.itemListElement;
+  if (!Array.isArray(elements)) return [];
+  const sorted = [...elements]
+    .filter((el) => el && typeof el === 'object')
+    .sort(
+      (a, b) =>
+        Number((a as SchemaNode).position ?? 0) - Number((b as SchemaNode).position ?? 0),
+    ) as SchemaNode[];
+  return sorted.map((el, i) => {
+    const name = String(el.name ?? '');
+    const item = typeof el.item === 'string' ? el.item : null;
+    const path =
+      item && item.startsWith(SITE.origin)
+        ? pathFromUrl(item)
+        : i === sorted.length - 1
+          ? pathFromUrl(canonical)
+          : '/';
+    return { name, path };
+  });
+}
+
+function applyEditorialRating(nodes: SchemaNode[], html: string): void {
+  const score = parseEditorialScore(html);
+  for (const node of nodes) {
+    if (node['@type'] !== 'Review') continue;
+    if (score == null) {
+      delete node.reviewRating;
+    } else {
+      node.reviewRating = {
+        '@type': 'Rating',
+        ratingValue: score,
+        bestRating: 100,
+        worstRating: 0,
+      };
+    }
+  }
+}
 
 /**
- * Canonical publisher entity graph (Organization + WebSite + author Person,
- * all with stable @id), referenced by other page schema. The Person ships
- * site-wide because the compliance ribbon credits the author on every page
- * and Organization.founder references his @id. Node definitions live in
- * src/lib/schema.ts (single source of truth for the entity graph).
- * No SearchAction (no site search).
+ * Collapse every JSON-LD script on a static HTML page into one @graph via
+ * buildPageGraph(). Idempotent; no-op without </head> or a same-origin canonical.
  */
-const ORG_GRAPH = {
-  '@context': 'https://schema.org',
-  '@graph': [organizationNode(), webSiteNode(), authorPersonNode()],
-};
+export function consolidateStaticJsonLd(html: string): string {
+  if (html.includes(GRAPH_MARKER)) return html;
+  if (!/<\/head>/i.test(html)) return html;
+  const canonical = html.match(/<link rel="canonical" href="([^"]+)"/i)?.[1];
+  if (!canonical || !canonical.startsWith(SITE.origin)) return html;
 
-const ORG_SCRIPT = `${ORG_MARKER}\n<script type="application/ld+json">${JSON.stringify(
-  ORG_GRAPH,
-)}</script>`;
+  const contentNodes: SchemaNode[] = [];
+  let breadcrumbs: Crumb[] = [];
+  JSON_LD_SCRIPT.lastIndex = 0;
+  for (const m of html.matchAll(JSON_LD_SCRIPT)) {
+    let json: unknown;
+    try {
+      json = JSON.parse(m[1]);
+    } catch (e) {
+      throw new Error(`[schema] JSON-LD does not parse: ${(e as Error).message}`);
+    }
+    for (const raw of flattenJsonLd(json)) {
+      const node = stripContext(raw);
+      if (node['@type'] === 'BreadcrumbList') {
+        breadcrumbs = crumbsFromBreadcrumb(node, canonical);
+        continue;
+      }
+      if (isFoundationNode(node)) continue;
+      contentNodes.push(node);
+    }
+  }
+
+  const reviewMatch = new URL(canonical).pathname.match(/^\/reviews\/([a-z0-9-]+)\/$/);
+  if (reviewMatch) {
+    applyEditorialRating(contentNodes, html);
+    const hasReview = contentNodes.some(
+      (n) => n['@type'] === 'Review' && n['@id'] === `${canonical}#review`,
+    );
+    if (!hasReview) {
+      throw new Error(`[schema] Review node missing on ${canonical}`);
+    }
+  }
+
+  if (breadcrumbs.length <= 1) breadcrumbs = [];
+
+  const title = html.match(/<title>([^<]*)<\/title>/i)?.[1]?.trim();
+  const description = html.match(/<meta name="description" content="([^"]*)"/i)?.[1];
+  const inferred = inferStaticPageType(canonical);
+  const graph = buildPageGraph({
+    url: canonical,
+    pageType: inferred.pageType,
+    title: title || canonical,
+    description: description || '',
+    breadcrumbs,
+    mainEntityId: inferred.mainEntityId,
+    nodes: contentNodes,
+  });
+  if (reviewMatch) attachBrandAggregateRating(graph, reviewMatch[1]);
+
+  JSON_LD_SCRIPT.lastIndex = 0;
+  let next = html.replace(JSON_LD_SCRIPT, '');
+  next = next.replace(/<!--sc-org-graph-->\s*/g, '');
+  next = next.replace(/<!--sc-webpage-node-->\s*/g, '');
+  const script = `${GRAPH_MARKER}\n<script type="application/ld+json">${serializeJsonLd(graph)}</script>`;
+  return next.replace(/<\/head>/i, `${script}\n</head>`);
+}
 
 const HEAD_CLOSE = /<\/head>/i;
 
@@ -93,43 +241,6 @@ export function injectGoogleAnalytics(html: string): string {
   return withoutLegacyTags.replace(HEAD_CLOSE, (match) => `${GOOGLE_ANALYTICS}\n${match}`);
 }
 
-/**
- * Inject the publisher Organization + WebSite JSON-LD before </head>.
- * Idempotent; no-op for documents without a </head>.
- */
-export function injectOrgSchema(html: string): string {
-  if (html.includes(ORG_MARKER)) return html;
-  return html.replace(HEAD_CLOSE, (match) => `${ORG_SCRIPT}\n${match}`);
-}
-
-const WEBPAGE_MARKER = '<!--sc-webpage-node-->';
-
-/**
- * Inject a per-page WebPage node for static HTML pages, derived from the
- * page's own canonical URL, <title> and meta description. Completes the
- * entity chain Organization -> WebSite -> WebPage on every page
- * (docs/schema-markup-plan.md gap #1). Idempotent; no-op without a canonical.
- */
-export function injectWebPageSchema(html: string): string {
-  if (html.includes(WEBPAGE_MARKER)) return html;
-  const canonical = html.match(/<link rel="canonical" href="([^"]+)"/i)?.[1];
-  if (!canonical || !canonical.startsWith(SITE.origin)) return html;
-  const title = html.match(/<title>([^<]*)<\/title>/i)?.[1]?.trim();
-  const description = html.match(/<meta name="description" content="([^"]*)"/i)?.[1];
-  const node = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    '@id': `${canonical}#webpage`,
-    url: canonical,
-    ...(title ? { name: title } : {}),
-    ...(description ? { description } : {}),
-    isPartOf: { '@id': `${SITE.origin}/#website` },
-    inLanguage: 'en-US',
-  };
-  const script = `${WEBPAGE_MARKER}\n<script type="application/ld+json">${JSON.stringify(node)}</script>`;
-  return html.replace(HEAD_CLOSE, (match) => `${script}\n${match}`);
-}
-
 const FAVICON_MARKER = '<!--sc-favicons-->';
 
 const FAVICONS = `${FAVICON_MARKER}
@@ -146,10 +257,10 @@ export function injectFavicon(html: string): string {
   return html.replace(HEAD_CLOSE, (match) => `${FAVICONS}\n${match}`);
 }
 
-/** Apply all global page chrome (favicons + compliance ribbon + publisher/WebPage schema + GA4). */
+/** Apply all global page chrome (favicons + compliance ribbon + one JSON-LD graph + GA4). */
 export function decorateChrome(html: string): string {
   return injectGoogleAnalytics(
-    injectFavicon(injectWebPageSchema(injectOrgSchema(injectComplianceRibbon(html)))),
+    injectFavicon(consolidateStaticJsonLd(injectComplianceRibbon(html))),
   );
 }
 

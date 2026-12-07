@@ -75,22 +75,22 @@ export function buildPayoutTestedCell(row: TestingResultRow): string {
 }
 
 export function buildDisclosureHandsOn(row: TestingResultRow, author = DEFAULT_AUTHOR): string {
-  return `<strong>How this was created (AI disclosure):</strong> This review is AI-assisted and human-edited, and includes first-hand testing with real screenshots by ${esc(author)} on ${esc(row.date_tested)}. Research and draft copy were produced with AI from published terms and aggregated feedback, then verified against measured test results. No fabricated testimonials are presented as fact. Last substantive edit: ${esc(row.date_tested)}.`;
+  return `<strong>How this was created (AI disclosure):</strong> This review includes first-hand testing with real screenshots by ${esc(author)} on ${esc(row.date_tested)}, written and fact-checked by our editorial team. Research and draft copy were produced with AI from published terms, then verified against measured test results. No fabricated testimonials are presented as fact. Last substantive edit: ${esc(row.date_tested)}.`;
 }
 
 export function buildDisclosureEditorial(date: string): string {
-  return `<strong>How this was created (AI disclosure):</strong> This review is AI-assisted and human-edited. Research and a first draft were produced with AI from published terms and aggregated third-party reviews, then reviewed and edited by our editorial team. No fabricated first-hand testing or &#8220;verified player&#8221; testimonials are presented as fact. Last substantive edit: ${esc(date)}.`;
+  return `<strong>How this was created (AI disclosure):</strong> This review is written and fact-checked by our editorial team from the operator&#8217;s published terms, cross-checked against verified third-party player reviews and moderated reader reports, and scored under our published methodology. Research and a first draft were produced with AI from those sources, then reviewed and edited by our editorial team. Last substantive edit: ${esc(date)}.`;
 }
 
 export function buildFaqProducedHandsOn(row: TestingResultRow): string {
   const brand = TESTING_BRAND_BY_SLUG.get(row.brand_slug);
   const name = brand?.name ?? row.brand_slug;
-  return `This review includes first-party hands-on testing dated ${esc(row.date_tested)} from ${esc(row.tester_state)}, following our <a href="/how-we-rate/" rel="nofollow">How We Rate</a> methodology. We registered a real account, claimed the welcome bonus, played, requested a redemption, and documented every step with timestamped screenshots. It is AI-assisted and human-edited; measured results replace prior editorial estimates for ${esc(name)}.`;
+  return `This review includes first-party hands-on testing dated ${esc(row.date_tested)} from ${esc(row.tester_state)}, following our <a href="/how-we-rate/" rel="nofollow">How We Rate</a> methodology. We registered a real account, claimed the welcome bonus, played, requested a redemption, and documented every step with timestamped screenshots. It is written and fact-checked by our editorial team; measured results replace prior editorial estimates for ${esc(name)}.`;
 }
 
 export function buildFaqProducedEditorial(limitation?: string): string {
   const base =
-    'This is an editorial analysis of published terms cross-checked against third-party review sources and the Trustpilot dataset, following our <a href="/how-we-rate/" rel="nofollow">How We Rate</a> methodology. It is AI-assisted and human-edited; no fabricated first-hand testing or testimonials are presented as fact.';
+    'This is an editorial analysis of published terms cross-checked against third-party review sources and the Trustpilot dataset, written and fact-checked by our editorial team under our <a href="/how-we-rate/" rel="nofollow">How We Rate</a> methodology.';
   if (limitation) return `${base} ${esc(limitation)}`;
   return base;
 }

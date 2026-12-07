@@ -1,0 +1,77 @@
+<style>
+  .audit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+  .audit-panel{border:1px solid #d9e2ef;border-radius:22px;padding:22px;background:#fff;box-shadow:0 14px 40px rgba(8,31,63,.08)}
+  .audit-panel.target{background:linear-gradient(145deg,#071f3f,#0d315f);color:#fff;border-color:#173f71}
+  .eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#56708e}
+  .target .eyebrow{color:#f8c85c}
+  .mini-browser{margin-top:16px;border-radius:15px;overflow:hidden;border:1px solid #dbe4ee;background:#f7f9fc}
+  .mini-top{height:24px;background:#0a2447}
+  .mini-hero{height:76px;background:#eaf0f7;border-bottom:1px solid #dbe4ee;display:flex;align-items:center;justify-content:center;color:#71839a;font-weight:700}
+  .mini-body{padding:18px}
+  .waste{height:34px;border:2px dashed #f1a9a9;border-radius:9px;margin-bottom:10px;background:#fff0f0}
+  .field-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .field{height:40px;border:1px solid #cdd9e6;border-radius:8px;background:#fff}
+  .below-fold{margin-top:12px;border-top:2px dashed #df6a6a;padding-top:10px;color:#bd3a3a;font-size:12px;font-weight:800;text-align:center}
+  .target-shell{margin-top:16px;border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:14px;background:rgba(255,255,255,.06)}
+  .target-title{height:24px;width:58%;border-radius:6px;background:#fff;margin-bottom:14px}
+  .target-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:12px}
+  .target-form,.target-result{border-radius:12px;padding:12px;background:#fff}
+  .target-mode{height:28px;border-radius:8px;background:#e9f2ff;margin-bottom:9px}
+  .target-input{height:31px;border:1px solid #cbd8e6;border-radius:7px;margin-top:7px}
+  .target-button{height:34px;border-radius:8px;background:#f6bd3d;margin-top:10px}
+  .target-result{background:#eafaf1;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#09284c}
+  .target-result strong{font-size:27px;letter-spacing:-.04em}
+  .target-result span{font-size:11px;color:#4f6b5c;margin-top:4px}
+  .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+  .metric{padding:16px;border-radius:14px;background:#f5f8fc;border:1px solid #e0e8f1}
+  .metric strong{display:block;color:#0b2b54;font-size:22px}
+  .metric span{color:#60738a;font-size:13px}
+  @media(max-width:760px){.audit-grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}.target-grid{grid-template-columns:1fr}.field-row{grid-template-columns:1fr}}
+</style>
+
+<div class="eyebrow">SweepstakesWiz calculator redesign</div>
+<h2>Make the answer feel immediate</h2>
+<p class="subtitle">The mathematics are strong. The interface currently makes users work too hard before they see the payoff.</p>
+
+<div class="audit-grid">
+  <section class="audit-panel">
+    <div class="eyebrow">Current experience</div>
+    <h3>Too much runway before the action</h3>
+    <div class="mini-browser">
+      <div class="mini-top"></div>
+      <div class="mini-hero">Large repeated introduction</div>
+      <div class="mini-body">
+        <div class="waste"></div>
+        <div class="field-row"><div class="field"></div><div class="field"></div><div class="field"></div></div>
+        <div class="below-fold">Calculate button below the fold</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="audit-panel target">
+    <div class="eyebrow">Recommended experience</div>
+    <h3>Compact form, visible result, one clear path</h3>
+    <div class="target-shell">
+      <div class="target-title"></div>
+      <div class="target-grid">
+        <div class="target-form">
+          <div class="target-mode"></div>
+          <div class="target-input"></div>
+          <div class="target-input"></div>
+          <div class="target-input"></div>
+          <div class="target-button"></div>
+        </div>
+        <div class="target-result">
+          <strong>1 in 500</strong>
+          <span>Your exact chance under these inputs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="metrics">
+  <div class="metric"><strong>1 screen</strong><span>Basic form and action visible on desktop</span></div>
+  <div class="metric"><strong>Full width</strong><span>Mobile removes wasteful nested card padding</span></div>
+  <div class="metric"><strong>1 answer</strong><span>Primary odds dominate; assumptions stay secondary</span></div>
+</div>

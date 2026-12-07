@@ -17,8 +17,23 @@
  */
 import { SITE } from '../data/site';
 import { getBrandEntity, brandEntityId } from '../data/brandEntities';
+import { pngDimensions } from './pngDimensions';
 
 const ORIGIN = SITE.origin;
+
+export function serializeJsonLd(graph: object): string {
+  return JSON.stringify(graph).replace(/</g, '\\u003c');
+}
+
+export function parseEditorialScore(html: string): number | null {
+  const vScore = html.match(/<div class="v-score"[^>]*>[\s\S]*?<span class="num">(\d{1,3})<\/span>/i);
+  const vb = html.match(/<div class="vb-num"[^>]*>[\s\S]*?<span class="big">(\d{1,3})<\/span>/i);
+  const raw = vScore?.[1] ?? vb?.[1];
+  if (raw == null) return null;
+  const n = Number(raw);
+  if (!Number.isInteger(n) || n < 0 || n > 100) return null;
+  return n;
+}
 
 export const ORG_ID = `${ORIGIN}/#organization`;
 export const WEBSITE_ID = `${ORIGIN}/#website`;
@@ -33,26 +48,30 @@ type Node = Record<string, unknown>;
  * until they exist (plan §6 open items 2-4).
  */
 export function organizationNode(): Node {
+  const logoDims = pngDimensions(SITE.logo);
+  if (!logoDims) {
+    throw new Error(`[schema] logo PNG dimensions unresolved: ${SITE.logo}`);
+  }
   return {
-    '@type': 'Organization',
+    '@type': 'OnlineBusiness',
     '@id': ORG_ID,
     name: SITE.name,
-    alternateName: SITE.altName,
+    alternateName: ['SweepstakesWiz', SITE.altName, 'sweepstakeswiz.com'],
     url: `${ORIGIN}/`,
     logo: {
       '@type': 'ImageObject',
       '@id': LOGO_ID,
       url: `${ORIGIN}${SITE.logo}`,
-      width: 621,
-      height: 410,
+      width: logoDims.width,
+      height: logoDims.height,
       caption: SITE.name,
     },
     image: { '@id': LOGO_ID },
     description:
-      'Independent review site comparing US sweepstakes (social) casinos, bonuses, and redemption policies.',
-    founder: { '@id': AUTHOR_ID },
+      'Sweepstakes Wiz is an independent editorial review site that ranks and reviews US sweepstakes casinos. It is not a casino, does not run sweepstakes, and does not hold player money.',
     areaServed: { '@type': 'Country', name: 'United States' },
     publishingPrinciples: `${ORIGIN}/editorial-policy/`,
+    actionableFeedbackPolicy: `${ORIGIN}/contact/`,
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'editorial inquiries',
@@ -60,7 +79,6 @@ export function organizationNode(): Node {
       url: `${ORIGIN}/contact/`,
     },
     sameAs: ['https://www.youtube.com/@SweepstakesWiz'],
-    // Mirrors the topical map's core + outer clusters (docs/topical-map.md).
     knowsAbout: [
       'Sweepstakes casinos',
       'Gold Coins and Sweeps Coins mechanics',
@@ -69,6 +87,8 @@ export function organizationNode(): Node {
       'Sweepstakes casino bonuses and promo codes',
       'Responsible gaming',
       'Social casino game providers',
+      'California AB-831',
+      'New York S5935',
     ],
   };
 }
@@ -79,6 +99,7 @@ export function webSiteNode(): Node {
     '@id': WEBSITE_ID,
     url: `${ORIGIN}/`,
     name: SITE.name,
+    alternateName: 'SweepstakesWiz',
     publisher: { '@id': ORG_ID },
     inLanguage: 'en-US',
   };
@@ -279,12 +300,15 @@ export function breadcrumbNode(pageUrl: string, crumbs: Crumb[]): Node {
   return {
     '@type': 'BreadcrumbList',
     '@id': `${pageUrl}#breadcrumb`,
-    itemListElement: crumbs.map((c, i) => ({
-      '@type': 'ListItem',
-      position: i + 1,
-      name: c.name,
-      item: `${ORIGIN}${c.path}`,
-    })),
+    itemListElement: crumbs.map((c, i) => {
+      const item: Node = {
+        '@type': 'ListItem',
+        position: i + 1,
+        name: c.name,
+      };
+      if (i < crumbs.length - 1) item.item = `${ORIGIN}${c.path}`;
+      return item;
+    }),
   };
 }
 
@@ -296,6 +320,25 @@ export type WebPageType =
   | 'ContactPage'
   | 'ProfilePage'
   | 'FAQPage';
+
+export function inferStaticPageType(canonical: string): {
+  pageType: WebPageType;
+  mainEntityId?: string;
+} {
+  const path = new URL(canonical).pathname;
+  if (path === '/') {
+    return { pageType: 'CollectionPage', mainEntityId: `${canonical}#toplist` };
+  }
+  if (/^\/reviews\/[a-z0-9-]+\/$/.test(path)) {
+    return { pageType: 'ItemPage', mainEntityId: `${canonical}#review` };
+  }
+  if (path === '/about/') return { pageType: 'AboutPage', mainEntityId: ORG_ID };
+  if (path === '/contact/') return { pageType: 'ContactPage' };
+  if (/^\/author\/[a-z0-9-]+\/$/.test(path)) {
+    return { pageType: 'ProfilePage', mainEntityId: AUTHOR_ID };
+  }
+  return { pageType: 'WebPage' };
+}
 
 export interface PageGraphOptions {
   /** Absolute canonical URL of the page (with trailing slash). */
@@ -382,7 +425,7 @@ export function buildPageGraph(opts: PageGraphOptions): Node {
     ...(primaryImageId ? { primaryImageOfPage: { '@id': primaryImageId } } : {}),
   };
 
-  const graph: Node[] = [organizationNode(), webSiteNode(), webPage];
+  const graph: Node[] = [organizationNode(), webSiteNode(), authorPersonNode(), webPage];
   if (breadcrumbs.length > 0) graph.push(breadcrumbNode(url, breadcrumbs));
 
   for (const node of nodes) {

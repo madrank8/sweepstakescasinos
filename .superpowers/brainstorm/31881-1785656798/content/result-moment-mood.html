@@ -1,0 +1,153 @@
+<style>
+  .lock{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:#eef6ea;border:1px solid #c8e0bf;color:#214a28;font-size:13px;font-weight:700;margin-bottom:10px}
+  .lock + .lock{margin-left:8px}
+  .locks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:4px}
+  .mood-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+  .mood{border:1px solid #d7e1ee;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 12px 32px rgba(8,31,63,.07);cursor:pointer;transition:transform .15s ease, box-shadow .15s ease}
+  .mood:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(8,31,63,.12)}
+  .mood.selected{outline:3px solid #0b2b54;outline-offset:2px}
+  .mood-preview{height:188px;position:relative;padding:16px;overflow:hidden}
+  .mood-body{padding:16px 16px 18px}
+  .mood-body h3{margin:0 0 6px;color:#0b2b54;font-size:18px}
+  .mood-body p{margin:0;color:#5c7088;font-size:13px;line-height:1.45}
+  .letter-chip{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:8px;background:#0b2b54;color:#fff;font-weight:800;font-size:13px;margin-bottom:10px}
+  .hint{margin-top:22px;padding:14px 16px;border-radius:14px;background:#f5f8fc;border:1px solid #e0e8f1;color:#4a6078;font-size:13px}
+  .note{margin-top:10px;font-size:12px;color:#6a7f96}
+
+  /* Shared high-energy base (locked B) */
+  .stage{background:radial-gradient(circle at 20% 20%,#1a4a8a 0%,#071a36 55%,#040e1c 100%);color:#fff}
+  .stage-burst{position:absolute;inset:0;background:
+    radial-gradient(circle at 80% 30%,rgba(246,189,61,.28),transparent 28%),
+    radial-gradient(circle at 30% 80%,rgba(255,90,60,.14),transparent 32%)}
+  .label{position:relative;z-index:1;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#f6bd3d}
+
+  /* A — Dramatic reveal */
+  .a-num{
+    position:absolute;left:50%;top:54%;transform:translate(-50%,-50%) scale(.55);
+    font-size:42px;font-weight:900;letter-spacing:-.04em;color:#fff;
+    text-shadow:0 0 24px rgba(246,189,61,.55);
+    animation:revealPop 1.8s ease-in-out infinite;
+  }
+  .a-ring{
+    position:absolute;left:50%;top:54%;width:92px;height:92px;margin:-46px 0 0 -46px;
+    border-radius:50%;border:2px solid rgba(246,189,61,.55);
+    animation:ringPulse 1.8s ease-in-out infinite;
+  }
+  .a-sublabel{position:absolute;left:16px;bottom:14px;z-index:1;font-size:11px;color:rgba(255,255,255,.7)}
+  @keyframes revealPop{
+    0%,18%{opacity:0;transform:translate(-50%,-50%) scale(.35)}
+    38%{opacity:1;transform:translate(-50%,-50%) scale(1.12)}
+    55%,100%{opacity:1;transform:translate(-50%,-50%) scale(1)}
+  }
+  @keyframes ringPulse{
+    0%,18%{opacity:0;transform:scale(.4)}
+    38%{opacity:1;transform:scale(1.08)}
+    55%,100%{opacity:.75;transform:scale(1)}
+  }
+
+  /* B — Instant billboard */
+  .b-billboard{position:relative;z-index:1;margin-top:18px}
+  .b-kicker{font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+  .b-num{margin-top:6px;font-size:48px;font-weight:900;letter-spacing:-.05em;line-height:1;color:#fff}
+  .b-num span{color:#f6bd3d}
+  .b-meta{margin-top:8px;font-size:11px;color:rgba(255,255,255,.65)}
+  .b-bar{margin-top:14px;height:4px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
+  .b-bar > i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#f6bd3d,#f0d48a)}
+
+  /* C — Launch countdown */
+  .c-wrap{position:relative;z-index:1;margin-top:14px}
+  .c-charge{height:10px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
+  .c-charge > i{
+    display:block;height:100%;width:18%;
+    background:linear-gradient(90deg,#f6bd3d,#ff8a3d);
+    animation:chargeUp 2.2s ease-in-out infinite;
+  }
+  .c-count{
+    margin-top:18px;font-size:36px;font-weight:900;letter-spacing:-.04em;
+    animation:countFlash 2.2s ease-in-out infinite;
+  }
+  .c-cta{
+    margin-top:12px;display:inline-block;padding:8px 14px;border-radius:999px;
+    background:#f6bd3d;color:#0b1f3a;font-size:11px;font-weight:900;text-transform:uppercase;
+    opacity:0;animation:ctaIn 2.2s ease-in-out infinite;
+  }
+  @keyframes chargeUp{
+    0%{width:8%}
+    55%{width:100%}
+    70%,100%{width:100%}
+  }
+  @keyframes countFlash{
+    0%,45%{opacity:.35;transform:scale(.92);color:#fff}
+    58%{opacity:1;transform:scale(1.08);color:#f6bd3d}
+    72%,100%{opacity:1;transform:scale(1);color:#fff}
+  }
+  @keyframes ctaIn{
+    0%,62%{opacity:0;transform:translateY(6px)}
+    75%,100%{opacity:1;transform:translateY(0)}
+  }
+
+  @media(max-width:860px){.mood-grid{grid-template-columns:1fr}}
+</style>
+
+<div class="locks">
+  <div class="lock">✓ Premium &amp; exciting</div>
+  <div class="lock">✓ High-energy promo (B)</div>
+</div>
+
+<h2>When odds appear — what’s the moment?</h2>
+<p class="subtitle">Same navy/gold launch energy. Different result beat. Excitement via motion &amp; hierarchy — not fake urgency or “guaranteed win.”</p>
+
+<div class="mood-grid options">
+  <div class="mood option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="mood-preview stage">
+      <div class="stage-burst"></div>
+      <div class="label">Your odds</div>
+      <div class="a-ring"></div>
+      <div class="a-num">1:847</div>
+      <div class="a-sublabel">Big pop → settle</div>
+    </div>
+    <div class="mood-body">
+      <div class="letter-chip">A</div>
+      <h3>Dramatic reveal</h3>
+      <p>Short kinetic beat: number scales in with a gold pulse, then settles. One memorable “aha,” then calm enough to read.</p>
+    </div>
+  </div>
+
+  <div class="mood option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="mood-preview stage">
+      <div class="stage-burst"></div>
+      <div class="label">Live result</div>
+      <div class="b-billboard">
+        <div class="b-kicker">Estimated odds</div>
+        <div class="b-num">1:<span>847</span></div>
+        <div class="b-meta">Always on · loud type · zero delay</div>
+        <div class="b-bar"><i></i></div>
+      </div>
+    </div>
+    <div class="mood-body">
+      <div class="letter-chip">B</div>
+      <h3>Instant confident billboard</h3>
+      <p>Result panel always-on / immediate. Billboard typography, minimal animation. Feels fast, sure, and promo-loud.</p>
+    </div>
+  </div>
+
+  <div class="mood option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="mood-preview stage">
+      <div class="stage-burst"></div>
+      <div class="label">Calculating</div>
+      <div class="c-wrap">
+        <div class="c-charge"><i></i></div>
+        <div class="c-count">1:847</div>
+        <div class="c-cta">Compare casinos →</div>
+      </div>
+    </div>
+    <div class="mood-body">
+      <div class="letter-chip">C</div>
+      <h3>Launch countdown energy</h3>
+      <p>Progress/charge into the number, then a clear CTA path toward editorial casino picks. Launch-day rhythm, not a ticking clock of doom.</p>
+    </div>
+  </div>
+</div>
+
+<p class="note">Compliance guardrail: no countdown-to-miss-out, no “you’re about to win,” no real-money gambling hype — just kinetic hierarchy.</p>
+<div class="hint">Click a mood above, then reply here with A, B, or C (or say what to blend).</div>
