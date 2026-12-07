@@ -7,7 +7,7 @@ export const ROUTE_LASTMOD: Readonly<Record<string, string>> = {
   "/": "2026-09-03",
   "/reviews/": "2026-08-31",
   "/reviews/acebet/": "2026-12-07",
-  "/reviews/american-luck/": "2026-12-03",
+  "/reviews/american-luck/": "2026-12-07",
   "/reviews/big-pirate/": "2026-12-07",
   "/reviews/card-crush/": "2026-12-07",
   "/reviews/casino-click/": "2026-12-07",

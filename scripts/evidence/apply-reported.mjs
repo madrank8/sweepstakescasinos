@@ -34,9 +34,13 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 // clear it is theirs, not the site's.
 const theirVoice = (s) => s
   .replace(/our test/gi, 'their test')
+  .replace(/our tracker/gi, 'their tracker')
   .replace(/our hands-on tests?/gi, 'their tests')
   .replace(/we tested/gi, 'they tested')
-  .replace(/we verified/gi, 'they verified');
+  .replace(/we verified/gi, 'they verified')
+  // A bare score inside a quote would read as our rating to the score detector.
+  .replace(/\b\d{1,3}\s*\/\s*100\b/g, 'their 100-scale score')
+  .replace(/\b[0-5](?:\.\d+)?\s*\/\s*5\b/g, 'their 5-scale score');
 const median = d.reportedHoursToPayout?.median;
 const n = d.reportedHoursToPayout?.n ?? 0;
 
