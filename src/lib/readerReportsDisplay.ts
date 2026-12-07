@@ -46,7 +46,7 @@ export function renderReaderReportBlock(slug: string): string {
   return `
 <section id="reader-reports" class="reader-reports">
   <h2>&#128172; Reader Reports</h2>
-  <p class="rr-intro">Real, moderated player experiences we&#8217;ve collected for ${name}. This is aggregated <strong>player-reported</strong> data &#8212; not first-party testing.</p>
+  <p class="rr-intro">Real, moderated player experiences we&#8217;ve collected for ${name}. This is aggregated <strong>player-reported</strong> data from moderated reader submissions.</p>
   ${stats}
   ${form}
 </section>

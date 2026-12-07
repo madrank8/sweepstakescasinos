@@ -29,3 +29,6 @@ evidence/*
 # Local visual-companion mockups
 .superpowers/brainstorm/
 .playwright-mcp/
+
+# Local embedding cache
+.fastembed_cache/
