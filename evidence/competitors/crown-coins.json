@@ -1,0 +1,48 @@
+{
+  "slug": "crown-coins",
+  "brandName": "Crown Coins",
+  "scannedAt": "2026-12-07T11:41:13.136Z",
+  "sources": [
+    "https://sweepstakescasinoreviews.com/review/crown-coins",
+    "https://deadspin.com/sweepstakes-casinos/reviews/crown-coins",
+    "https://crowncoins.com"
+  ],
+  "facts": [
+    {
+      "field": "welcome_bonus",
+      "value": "0.5 SC",
+      "quote": "Daily Bonus Up to 100K CC + 0.5 SC FREE!",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/crown-coins",
+      "fetchedAt": "2026-12-07T11:41:09.695Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "min_redemption",
+      "value": "50 SC",
+      "quote": "Once you have reached the minimum prize threshold of 50 Sweeps Coins, which is equivalent to $50, you can go ahead and request a",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/crown-coins",
+      "fetchedAt": "2026-12-07T11:41:09.697Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "method",
+      "value": "ACH",
+      "quote": "Currently, you can receive your Crown Coins winnings via instant bank transfer, ACH, prepaid card, and Skrill.",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/crown-coins",
+      "fetchedAt": "2026-12-07T11:41:09.697Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "25 SC FREE and 250K GC Sign Up Bonus + 1 SC and 10K GC For Life Our Favorite",
+      "source": "deadspin.com",
+      "url": "https://deadspin.com/sweepstakes-casinos/reviews/crown-coins",
+      "fetchedAt": "2026-12-07T11:41:09.697Z",
+      "viaOperatorDomain": false
+    }
+  ]
+}

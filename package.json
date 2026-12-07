@@ -52,7 +52,10 @@
     "evidence:chrome": "node scripts/evidence/chrome.mjs",
     "evidence:research": "node scripts/evidence/reddit-research.mjs",
     "evidence:reports-apply": "node scripts/evidence/apply-reported.mjs",
-    "evidence:research-all": "node scripts/evidence/research-all.mjs"
+    "evidence:research-all": "node scripts/evidence/research-all.mjs",
+    "evidence:scan": "node scripts/evidence/competitor-scan.mjs",
+    "evidence:facts-apply": "node scripts/evidence/apply-facts.mjs",
+    "evidence:scan-all": "node scripts/evidence/scan-all.mjs"
   },
   "devDependencies": {
     "astro": "^7.0.0",

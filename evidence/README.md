@@ -67,6 +67,26 @@ Both upstreams block plain fetches, so the harvester uses the PullPush Reddit
 mirror and the Jina reader proxy. Quotes keep `rel="nofollow noopener"` and an
 explicit "player-reported, not our test" disclaimer.
 
+## Competitor & operator fact database
+
+Scrapes the third-party review pages our reviews already cite (plus the
+operator's own domain), distils them into **fact rows** — `{field, value,
+quote, source, url, fetchedAt}` — per brand, and renders a cross-checked
+"At a glance" table on the review. Where sources disagree, the disagreement is
+the content: every cell links to where it was found.
+
+```bash
+npm run evidence:scan -- --slug crown-coins        # sources → facts
+npm run evidence:facts-apply -- --slug crown-coins # facts → page block
+npm run evidence:scan-all                          # all brands
+```
+
+Fields: welcome bonus, minimum redemption, payout-speed claims, redemption
+methods. The block also shows the player-reported median and our own measured
+row when one exists. Third-party pages that cover several brands only count
+sentences that actually name the brand; bonus/minimum boxes may rely on the
+page header naming it.
+
 ## What gets captured
 
 `evidence/<slug>/<slug>-<step>-<id>-<YYYYMMDD>.png` — viewport **and** full page,
