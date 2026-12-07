@@ -94,8 +94,9 @@ let html = readFileSync(reviewPath, 'utf8');
 if (html.includes('<!-- facts:start -->')) {
   html = html.replace(/<!-- facts:start -->[\s\S]*?<!-- facts:end -->\n?/, block);
 } else {
-  const anchor = html.indexOf('<!-- reported:start -->');
-  if (anchor === -1) { console.error('No reported block to insert after.'); process.exit(3); }
+  let anchor = html.indexOf('<!-- reported:start -->');
+  if (anchor === -1) anchor = html.indexOf('<h2 id="faq"');
+  if (anchor === -1) { console.error('No anchor (reported block or FAQ) to insert before.'); process.exit(3); }
   html = html.slice(0, anchor) + block + html.slice(anchor);
 }
 if (!dry) { const { writeFileSync } = await import('node:fs'); writeFileSync(reviewPath, html); }
