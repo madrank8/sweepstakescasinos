@@ -10,5 +10,5 @@ for (const slug of brands) {
   if (existsSync(out) && !force) { console.log(`${slug}: have dossier, skip`); continue; }
   const r = spawnSync('node', ['scripts/evidence/reddit-research.mjs', '--slug', slug], { stdio: 'inherit' });
   if (r.status !== 0) console.log(`${slug}: failed (${r.status})`);
-  await new Promise((res) => setTimeout(res, 4000));
+  await new Promise((res) => setTimeout(res, 9000));
 }

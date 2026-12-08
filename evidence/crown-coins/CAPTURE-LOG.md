@@ -136,3 +136,9 @@
 | welcome-balance | 2026-12-07T10:44:32Z | crown-coins-welcome-balance-8a8g-20261207.png |  |
 | lobby | 2026-12-07T10:44:33Z | crown-coins-lobby-8axq-20261207.png |  |
 | cashier | 2026-12-07T10:44:38Z | crown-coins-cashier-8emd-20261207.png |  |
+| resume-verify-link | 2026-12-07T14:43:24Z | crown-coins-resume-verify-link-rgmr-20261207.png | resumed existing account |
+| post-gate | 2026-12-07T14:43:27Z | crown-coins-post-gate-rj74-20261207.png |  |
+| post-login | 2026-12-07T14:44:15Z | crown-coins-post-login-sji7-20261207.png |  |
+| welcome-balance | 2026-12-07T14:44:19Z | crown-coins-welcome-balance-snbs-20261207.png |  |
+| lobby | 2026-12-07T14:44:20Z | crown-coins-lobby-snzo-20261207.png |  |
+| cashier | 2026-12-07T14:44:37Z | crown-coins-cashier-t15o-20261207.png |  |

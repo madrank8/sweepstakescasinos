@@ -1,6 +1,6 @@
 # Crown Coins — player-reported dossier
 
-Generated 2026-12-07T10:53:23.086Z. Reddit 55 · Trustpilot 5.
+Generated 2026-12-07T13:08:17.354Z. Reddit 55 · Trustpilot 5.
 Reported payout times parsed: 2 (median 48h).
 
 > Attribution rule: quote these as **player-reported**, never as our own test.

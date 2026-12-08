@@ -1,6 +1,6 @@
 # Spinblitz — player-reported dossier
 
-Generated 2026-12-07T12:16:39.638Z. Reddit 0 · Trustpilot 23.
+Generated 2026-12-07T15:46:34.925Z. Reddit 0 · Trustpilot 23.
 Reported payout times parsed: 3 (median 24h).
 
 > Attribution rule: quote these as **player-reported**, never as our own test.

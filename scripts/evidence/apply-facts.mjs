@@ -44,6 +44,41 @@ if (existsSync(csvPath)) {
   }
 }
 
+// Turn a claim like "24–72 hrs" / "3–5 business days" / "15 minutes" into hours.
+function claimHours(v) {
+  const m = String(v).match(/(\d+(?:\.\d+)?)\s*(?:[–\-]|to)?\s*(\d+(?:\.\d+)?)?\s*(minutes?|hours?|days?|business\s*days?|weeks?)/i);
+  if (!m) return null;
+  const a = parseFloat(m[1]), b = m[2] ? parseFloat(m[2]) : a;
+  const unit = m[3].toLowerCase();
+  const mult = unit.startsWith('minute') ? 1 / 60 : unit.startsWith('hour') ? 1 : unit.startsWith('week') ? 168 : unit.startsWith('business day') || unit.startsWith('day') ? 24 : null;
+  if (mult == null) return null;
+  return { min: a * mult, max: b * mult };
+}
+
+/** The part competitors don't publish: computed agreement across sources. */
+function ourRead(db, rep) {
+  const mins = [...new Set(db.facts.filter((f) => f.field === 'min_redemption').map((f) => f.value))];
+  const bonuses = [...new Set(db.facts.filter((f) => f.field === 'welcome_bonus').map((f) => f.value))];
+  const speeds = db.facts.filter((f) => f.field === 'payout_speed')
+    .map((f) => ({ v: f.value, h: claimHours(f.value) })).filter((x) => x.h);
+  const lines = [];
+  if (mins.length === 1) lines.push(`every source we checked puts the minimum redemption at <strong>${esc(mins[0])}</strong>`);
+  else if (mins.length > 1) lines.push(`minimum-redemption claims split between <strong>${esc(mins.join('</strong>, <strong>'))}</strong> — that split itself is why you should check the cashier yourself`);
+  if (bonuses.length > 1) lines.push(`welcome-bonus figures differ across sources (${esc(bonuses.slice(0, 3).join('; '))})`);
+  if (speeds.length) {
+    const lo = Math.min(...speeds.map((x) => x.h.min));
+    const hi = Math.max(...speeds.map((x) => x.h.max));
+    lines.push(`published payout-speed claims range from <strong>${esc(speeds[0].v)}</strong> to <strong>${esc(speeds.at(-1).v)}</strong>`);
+    const pm = rep?.reportedHoursToPayout;
+    if (pm?.median && pm.n >= 3) {
+      const ratio = pm.median / Math.max(lo, 0.25);
+      lines.push(`dated player reports median <strong>${pm.median}h</strong> across ${pm.n} accounts${ratio >= 1.5 ? ` — roughly <strong>${ratio.toFixed(1)}×</strong> the fastest published claim` : ' — in line with the fastest published claim'}`);
+    }
+  }
+  if (!lines.length) return '';
+  return `  <p class="our-read" style="background:#eef4ff;border-left:4px solid #1e3a8a;padding:10px 14px;margin:12px 0;"><strong>Our read:</strong> ${lines.map((l) => l[0].toUpperCase() + l.slice(1)).join('. ')}.${speeds.length && rep?.reportedHoursToPayout?.n ? ' Claims are marketing; the median is what people actually waited.' : ''}</p>\n`;
+}
+
 const FIELD_LABELS = {
   welcome_bonus: 'Welcome bonus (as reported)',
   min_redemption: 'Minimum redemption',
@@ -75,6 +110,7 @@ const block = `<!-- facts:start -->
 <section id="data-at-a-glance">
   <h2>&#128202; ${esc(db.brandName)} at a glance — cross-checked sources</h2>
   <p>Compiled ${esc(db.scannedAt.slice(0, 10))} from ${db.sources.length} public source(s): ${sources}. Each value links to where it was found; where sources disagree, that is the point — verify on the operator's own site before you play.</p>
+${ourRead(db, rep)}
   <div class="facts-table" style="overflow-x:auto;">
   <table style="width:100%;border-collapse:collapse;font-size:.9rem;">
     <tbody>

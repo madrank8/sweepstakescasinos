@@ -1,12 +1,15 @@
 # Acebet — competitor & operator facts
 
-Scanned 2026-12-07T12:29:51.219Z · 3 source(s) · 17 fact(s).
+Scanned 2026-12-08T12:18:07.775Z · 6 source(s) · 23 fact(s).
 
 ## method
 - **crypto** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “Outside the US, Acebet is also the name of a cryptocurrency casino – both are owned by the same parent company.”
 - **Crypto** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “Full Guide to Using Crypto At AceBet”
 - **ACH** — acebet.cc ([source](https://www.acebet.cc)): “Acebet.cc accepts Visa, Mastercard, and Google Pay for Gold Coin package purchases, along with ACH, instant bank transfer, and a range of cryptocurrencies.”
 - **crypto** — acebet.cc ([source](https://www.acebet.cc)): “Acebet Originals run on a provably fair system, where every round outcome is generated with a cryptographic hash that can be independently verified on the Fairness History page.”
+- **crypto** — gamingtoday.com ([source](https://www.gamingtoday.com/sweepstakes-casinos/acebet-casino)): “"text": "While you cannot win real money at Acebet Casino, you can redeem your Sweeps Coins for cash or cryptocurrency.”
+- **Crypto** — covers.com ([source](https://www.covers.com/casino/reviews/acebet)): “Acebet's minimum purchase is $5, and six payment methods are available: Mastercard, Visa, Apple Pay, Google Pay, Online Banking, and Cryptocurrency.”
+- **crypto** — covers.com ([source](https://www.covers.com/casino/reviews/acebet)): “"text": "Acebet processes redemptions via bank transfer or cryptocurrency.”
 
 ## welcome_bonus
 - **5,000 GC + 10 SC** — deadspin.com ([source](https://deadspin.com/sweepstakes-casinos/reviews/acebet)): “If you can play their witty and edgy games without smiling, you’re a better person than me. Get 10 SC free at Acebet Casino – Use Our Exclusive Promo Code ‘DEADSPIN’ Immediately upon joining Acebet, y”

@@ -1,6 +1,6 @@
 # Wow Vegas — player-reported dossier
 
-Generated 2026-12-07T11:57:17.977Z. Reddit 25 · Trustpilot 20.
+Generated 2026-12-07T13:01:15.136Z. Reddit 25 · Trustpilot 20.
 Reported payout times parsed: 3 (median 96h).
 
 > Attribution rule: quote these as **player-reported**, never as our own test.

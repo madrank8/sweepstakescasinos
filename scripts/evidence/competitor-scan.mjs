@@ -39,7 +39,9 @@ function competitorUrls() {
     if (/deadspin\.com\/sweepstakes-casinos|sweepstakescasinoreviews\.com|casino\.us|sweeps\w*\.com|promo\w*\.com|play\w*\.com\/review/i.test(u)) urls.add(u);
   }
   if (cfg.entry) urls.add(cfg.entry.replace(/\/$/, ''));
-  return [...urls].slice(0, 6);
+  // Editorial additions: hand-picked competitor reviews + official rules pages.
+  for (const u of cfg.extraSources || []) urls.add(u.replace(/\/$/, ''));
+  return [...urls].slice(0, 10);
 }
 
 const JINA = (u) => `https://r.jina.ai/${u}`;

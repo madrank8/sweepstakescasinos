@@ -1,11 +1,15 @@
 {
   "slug": "spinfinite",
   "brandName": "Spinfinite",
-  "scannedAt": "2026-12-07T12:33:27.214Z",
+  "scannedAt": "2026-12-08T12:19:46.272Z",
   "sources": [
     "https://sweepstakescasinoreviews.com/review/spinfinite",
     "https://deadspin.com/sweepstakes-casinos/reviews/spinfinite",
-    "https://spinfinite.com"
+    "https://spinfinite.com",
+    "https://www.spinfinite.com/help/play-rules",
+    "https://next.io/sweepstakes-casinos-us/spinfinite/redemptions",
+    "https://www.lineups.com/sweepstakes-casinos/spinfinite",
+    "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino"
   ],
   "facts": [
     {
@@ -14,7 +18,7 @@
       "quote": "That includes a first-time GC purchase bonus offering 60,000 Gold Coins, 40 free Sweeps Coins, and a spin on the Infinity Wheel.",
       "source": "deadspin.com",
       "url": "https://deadspin.com/sweepstakes-casinos/reviews/spinfinite",
-      "fetchedAt": "2026-12-07T12:33:18.813Z",
+      "fetchedAt": "2026-12-08T12:19:12.636Z",
       "viaOperatorDomain": false
     },
     {
@@ -23,7 +27,7 @@
       "quote": "Can you redeem Sweeps Coins for real prizes at Spinfinite? Spinfinite gives players the opportunity to exchange free Sweeps Coins for real prizes, like cash prizes and gift cards.",
       "source": "deadspin.com",
       "url": "https://deadspin.com/sweepstakes-casinos/reviews/spinfinite",
-      "fetchedAt": "2026-12-07T12:33:18.814Z",
+      "fetchedAt": "2026-12-08T12:19:12.637Z",
       "viaOperatorDomain": false
     },
     {
@@ -32,7 +36,7 @@
       "quote": "There are seven levels to complete in total, with the uppermost “Diamond” level requiring you to collect 1,250,000 Stars to achieve. My experience at Spinfinite sweepstakes casino",
       "source": "deadspin.com",
       "url": "https://deadspin.com/sweepstakes-casinos/reviews/spinfinite",
-      "fetchedAt": "2026-12-07T12:33:18.814Z",
+      "fetchedAt": "2026-12-08T12:19:12.637Z",
       "viaOperatorDomain": false
     },
     {
@@ -41,7 +45,169 @@
       "quote": "25 SC FREE and 250K GC Sign Up Bonus + 1 SC and 10K GC For Life Our Favorite",
       "source": "deadspin.com",
       "url": "https://deadspin.com/sweepstakes-casinos/reviews/spinfinite",
-      "fetchedAt": "2026-12-07T12:33:18.814Z",
+      "fetchedAt": "2026-12-08T12:19:12.637Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "min_redemption",
+      "value": "100 SC",
+      "quote": "Minimum SC redemption 100 SC",
+      "source": "next.io",
+      "url": "https://next.io/sweepstakes-casinos-us/spinfinite/redemptions",
+      "fetchedAt": "2026-12-08T12:19:28.244Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "112,000 GC + 65 SC",
+      "quote": "The first-GC purchase offer you make will give 112,000 GC + 65 free SC when you make your first $20 GC purchase, plus a spin of the Welcome Wheel for additional free SC rewards.",
+      "source": "next.io",
+      "url": "https://next.io/sweepstakes-casinos-us/spinfinite/redemptions",
+      "fetchedAt": "2026-12-08T12:19:28.245Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "40 SC",
+      "quote": "Spinfinite Promo Code: Claim 60K GC + 40 SC Bonus",
+      "source": "next.io",
+      "url": "https://next.io/sweepstakes-casinos-us/spinfinite/redemptions",
+      "fetchedAt": "2026-12-08T12:19:28.246Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "60,000 GC + 40 SC",
+      "quote": "On top of that, Spinfinite runs a first-purchase deal adding 60,000 Gold Coins and 40 Sweeps Coins for $20, plus a guaranteed spin on the Infinity Wheel.",
+      "source": "lineups.com",
+      "url": "https://www.lineups.com/sweepstakes-casinos/spinfinite",
+      "fetchedAt": "2026-12-08T12:19:39.631Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "10,000 GC + 10 SC",
+      "quote": "* $10 – 10,000 GC + 10 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "15,000 GC + 15 SC",
+      "quote": "* $15 – 15,000 GC + 15 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "20,000 GC + 20 SC",
+      "quote": "* $20 – 20,000 GC + 20 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25,000 GC + 25 SC",
+      "quote": "* $25 – 25,000 GC + 25 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "55,000 GC + 50 SC",
+      "quote": "* $50 – 55,000 GC + 50 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "120,000 GC + 100 SC",
+      "quote": "* $100 – 120,000 GC + 100 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "650,000 GC + 500 SC",
+      "quote": "* $500 – 650,000 GC + 500 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,500,000 GC + 1,000 SC",
+      "quote": "* $1,000 – 1,500,000 GC + 1,000 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "4,000,000 GC + 2,000 SC",
+      "quote": "* $2,000 – 4,000,000 GC + 2,000 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "10,000 GC + 20 SC",
+      "quote": "* $10 – 10,000 GC + 20 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "60,000 GC + 40 SC",
+      "quote": "* $20 – 60,000 GC + 40 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "90,000 GC + 50 SC",
+      "quote": "* $30 – 90,000 GC + 50 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "60,000 GC + 60 SC",
+      "quote": "* $50 – 60,000 GC + 60 free SC",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "method",
+      "value": "gift card",
+      "quote": "Spinfinite doesn’t offer gift card redemptions, unlike casinos like McLuck or Chumba Casino.",
+      "source": "casinomeister.com",
+      "url": "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino",
+      "fetchedAt": "2026-12-08T12:19:44.771Z",
       "viaOperatorDomain": false
     }
   ]

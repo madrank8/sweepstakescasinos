@@ -1,12 +1,19 @@
 # Legendz — player-reported dossier
 
-Generated 2026-12-07T12:19:49.729Z. Reddit 0 · Trustpilot 25.
-Reported payout times parsed: 1 (median 2h).
+Generated 2026-12-07T16:46:45.715Z. Reddit 0 · Trustpilot 25.
+Reported payout times parsed: 2 (median 72h).
 
 > Attribution rule: quote these as **player-reported**, never as our own test.
 
 | Date | Source | Reported hours | Excerpt |
 |--|--|--|--|
+| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | It used to be decent but going downhill very quickly. Customer service never responds to issues. I loved the fact they paid out quickly if using skrill, but now they change your sp |
+| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Legendz has a good selection of games the payouts are fair and frequent and my deposit comes the same day . It's one the best social casinos out there. I've won the grand jackpot m |
+| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Deposited 25 for my first time playing won 4k was a lil shaky getting it redeemed but after emailing support they were patient and helped me see it through everything came as it sh |
+| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Legendz.com is a social sweeps sports book and casino. We have your favorite live dealer table games, hundreds of slots, and a full sports book offering. Legendz is always free to  |
+| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Hands down the best sweepstakes casino out there. Bar none! And I’ve played them all. Literally all of them legendz is the best. Best promos, best bonuses and by far the best custo |
+| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | ## [I have not received my redemption yet…](https://www.trustpilot.com/reviews/6b169cb4dbf475c7c7bbd92e) |
+| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | 72 | I have not received my redemption yet it's been almost 3 days I see a lot of post saying they pay out quickly but has yet to pay me my winnings. |
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Fred from the customer support was extremely helpful and very kind when I contacted support. Not only that but he absolutely handled my issue as soon as possible as he said he woul |
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Awesome casino. Excellent games. Excellent customer service. Crazy fast payouts. Legendz is my go to. |
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Love it. Got my redemption and everything worked out! Thank you legendz… |
@@ -15,9 +22,6 @@ Reported payout times parsed: 1 (median 2h).
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Thank you for sharing your honest feedback! We're pleased to hear you've enjoyed our fast redemption process. We understand your concerns regarding gameplay outcomes and always enc |
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Legendz has a good selection of games the payouts are fair and frequent and my deposit comes the same day . It's one the best social casinos out there. I've won the grand jackpot m |
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Thank you for your fantastic review! We're delighted to hear you're enjoying our game selection and speedy redemptions. It means a lot to be considered one of your favorite social  |
-| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | If I could rate 0 starts I would. I was referred by a friend and made some sports bets, got the SC up to $101.57. I have been trying to redeem my winnings for the past WEEK. I have |
-| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Thank you for sharing your feedback, and we're sorry for the frustration you experienced during the redemption process. |
-| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | We're pleased to confirm that the device-related issue has now been resolved and that you've successfully completed your redemption. Our team has also reached out to you directly,  |
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | We can confirm that your redemption has already been approved. Please note that approval and receipt of funds are separate stages, and processing times may vary depending on your p |
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | It used to be decent but going downhill very quickly. Customer service never responds to issues. I loved the fact they paid out quickly if using skrill, but now they change your sp |
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | I love legendz and especially Tara and Simon the most amazing. vip hosts. Legendz has the fast payout same day the best games and the highest paying bonuses! |
@@ -28,7 +32,3 @@ Reported payout times parsed: 1 (median 2h).
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | I love legendz. Straight up one of the best if not the best casino online with the nicest support team |
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | ## [Lots of offers, games, and support](https://www.trustpilot.com/reviews/6b120b722a90036f9f2f695f) |
 | — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | I've only been on the site for a short time, but am impressed with the welcome offers, game variety and sports options. I needed to get ahold of support for a verification mistake  |
-| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | ## [Fast redemption](https://www.trustpilot.com/reviews/6b118ef8bdfab1c84ba93035) |
-| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Thank you for the 5 Star review and feedback over our redemption process. |
-| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | I've been dealing with legends.com for a long time.And I've never had a bad experience.Their withdrawal process is easy, straightforward.Once you're verified, I usually very quick. |
-| — | [trustpilot](https://www.trustpilot.com/review/legendz.com) | — | Thank you so much for your wonderful review and continued support! We're delighted to hear that our straightforward redemption process and dedicated Guest Services team have consis |

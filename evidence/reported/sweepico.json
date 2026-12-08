@@ -2,15 +2,437 @@
   "slug": "sweepico",
   "brandName": "Sweepico",
   "domain": "sweepico.com",
-  "generatedAt": "2026-12-07T12:11:16.165Z",
+  "generatedAt": "2026-12-07T13:47:51.454Z",
   "counts": {
-    "reddit": 0,
-    "trustpilot": 0
+    "reddit": 22,
+    "trustpilot": 18
   },
   "reportedHoursToPayout": {
-    "median": null,
-    "n": 0,
-    "values": []
+    "median": 12,
+    "n": 7,
+    "values": [
+      12,
+      24,
+      24,
+      3,
+      3,
+      6,
+      48
+    ]
   },
-  "items": []
+  "items": [
+    {
+      "source": "reddit-comment",
+      "subreddit": "CasinoFreebies",
+      "title": "comment by u/Troon_Infested",
+      "created": "2026-04-21",
+      "url": "https://www.reddit.com/r/CasinoFreebies/comments/1srt4tv/limited_free_play_winnings_frustrations/ohh2cjq/",
+      "score": 3,
+      "text": "The only silver lining is that APPARENTLY if you ONLY have sc from a bought gold coins package and you then win, you can redeem your winnings without issue (provided your account has been verified ofc). Do your own research please! Does anyone know if Vegasway/scarlet sand/playtana and the rest of their sister sites (which I can't think of right off the top of my head) operate on the same rules? They are not associated with funrise and sweepico and their ilk as far as I know but are the only others that I've seen that have limits on free spins winnings so I'm reticent about playing on them.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "CasinoFreebies",
+      "title": "comment by u/Troon_Infested",
+      "created": "2026-04-21",
+      "url": "https://www.reddit.com/r/CasinoFreebies/comments/1srt4tv/limited_free_play_winnings_frustrations/ohh1iox/",
+      "score": 3,
+      "text": "Yeah, that's why I don't bother w fun rise/Mr. Gooodwin/sweepico/sweep sharks/ tao fortune/jackpot rabbit (all sister sites) bc they all do the same thing, limit your winnings off free spins. And have fun trying to redeem any winnings if you have even 1 PENNY in your winnings that was gotten from a daily login or any other bonus/promotion, bc you'll be limited to $25 going on a gift card and the entire remainder will be forfeited.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "SweepstakesChurning",
+      "title": "comment by u/Working_Chair_9616",
+      "created": "2026-05-14",
+      "url": "https://www.reddit.com/r/SweepstakesChurning/comments/1tc231k/a_warning_on_storm_rush_online_casino/olud5nt/",
+      "score": 2,
+      "text": "My experience: for these sites I login to collect the daily bonus and keep track of winnings. Once I reach $25 in winnings I purchase the cheapest package and redeem the $25 limit in gift cards. There are several times I've had a bit more than $25 redeemable from the free play activities but they've always reduced it to $25 and sited the clause with the limit. They usually also refund me the package purchase as well, though I never ask for this. I then stop collecting anything free from these sites. I have occasionally seen generous promotions and I have gone back to a few of the sites after the free play redemption to make a purchase and have redeemed the full amount of winnings without any problems, but I make sure to never mix the free play SC with the purchased SC so they don't pull anything funny on me. It would be nice if they provided a breakdown of what was obtained and won from free play activities and from purchases but they certainly prefer it that way to deny winnings. Also",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/LonelyTraffic5186",
+      "created": "2026-09-30",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1wu50k8/todays_freebies_093026/pd365au/",
+      "score": 1,
+      "text": "I know I ran into that at Sweepico and they escalated and made cash redemption ACH TRANSFER temporarily $25 I thought that was super cool. Don’t know if they’ll do that there though.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/LonelyTraffic5186",
+      "created": "2026-08-26",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1vxzxjt/todays_free_sc_bonuses_082526/p5y9i9s/",
+      "score": 1,
+      "text": "Question for ya’ll, at those casinos like no limit fire storm and all of them do you have to hit the hundred dollar minimum even when gonna get 25 because you started with free spins? I know playtana did to me way back and this is when I didn’t know about the rule. They laid it out that I could do 100 a day cause I grinded up and down5 hrs to take 10 to 500 redemption said $100 customer service was telling me it was gonna be $100 on my first one and I just was supposed to come the next redeem another blah blah blah and then $25 shows up in my account I get back on all my SC gone. I quit messing with those places but have dipped toe in since the code list is here, but if gotta grind a Benjiman to get a Jackson & a Lincoln. Probably ta ke them ut my rotation completely. ![gif](giphy|l1J9y89h46am9skSI) However, this weekend, I ran into something I hadn’t seen yet. I was playing at Sweepico where I never play cuz I got 15fs from an email they hit for like 13sc and they showed a lil pop up ",
+      "hours": [
+        12
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "EarnExtraIncome",
+      "title": "comment by u/Trick_Web_7527",
+      "created": "2026-07-31",
+      "url": "https://www.reddit.com/r/EarnExtraIncome/comments/1v3trnx/sweepico_says_you_can_actually_win_real_money/p0voves/",
+      "score": 1,
+      "text": "Sweepico does pay and within 48 hrs in my experience although if you use any of their sc then you can only redeem 25 out of the 100..yes you have to earn 100 just to receive25",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/ksmith0223",
+      "created": "2026-07-06",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1unqahb/so_disgusted/ovuyl22/",
+      "score": 1,
+      "text": "Play through all your freeplay money before you buy anything or it will be capped at $25. Funrize, fortunewheelz, Sweepshark, Sweepico, Taofortune, Stormrush, vegasway, jackpotrabbit, Mrgoodwin, scarletsands, dexyplay, playtana, firesevens, NoLimitCoins and funzcity all have some type of rule that caps you at $25 if you have any free play money in your balance when you redeem prizes.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "EarnExtraIncome",
+      "title": "comment by u/Wins-Redemption",
+      "created": "2026-06-24",
+      "url": "https://www.reddit.com/r/EarnExtraIncome/comments/1udjmmr/if_someone_gave_you_a_phone_and_wifi_and_said/otm58vs/",
+      "score": 1,
+      "text": "**I would do what I’ve been doing and playing with free bonuses and a pure heart 😂 ** **A** [Ace Casino](https://www.ace.com/?r=fb80b295%2F62307441) | [acebet](https://acebet.cc/welcome/r/luckiest-1) | [acorn fun](https://wap.acornfun.com/#/dashboard/welcome?channel=Refer&campaign=Refer&invite_code=X4KN445C) | [American Luck](https://americanluck.com/signup/5f6f3e24-1d66-4bef-b4b8-83f9daf1454d) **B** [Bang Coins](https://bangcoins.com/?ref=r_luckiest1) | [Blitz Mania](https://blitzmania.com/r/6E2ED4BBF7) | [blitzmania](https://blitzmania.com/r/6E2ED4BBF7) | [Bracco](https://game.playbracco.com/join?referredBy=TGWDPJPC&utmsource=invite&utmterm=TGWDPJPC) **C** [Card Crush](https://www.cardcrush.com/lp/raf?r=949ded5a%2F55901055) | [Chip n Win](https://chipnwin.com/?earn=j7aAfAD7) | [Clash5](https://www.clash5.com/?referralcode=1a193267-62ee-4612-9955-86039f864aa9) | [Coin Wizard](https://www.coinwizardgames.com/referral/BFG0S0JMUZ) | [Coinz](https://coinz.us/?referralcode=15546f38ad07052",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "EarnExtraIncome",
+      "title": "comment by u/Wins-Redemption",
+      "created": "2026-06-24",
+      "url": "https://www.reddit.com/r/EarnExtraIncome/comments/1udthwi/fast_cash/otm2m99/",
+      "score": 1,
+      "text": "My lucky list & newbie lessons Online sweeps casinos that I’ve had luck with & have withdrawn from! I do have some favorites (jackpot daily for sure) but I don’t need to go on a tangent😂 \\*\\*NEWBIES: Just be strategic.\\*\\* \\*\\*1)\\*\\* Get verified before you play- it always takes longer to get approved if you’ve already won (have ID, utility bill, bank statement for most). \\*\\*2)\\*\\* Use the free bonuses on a ton of different sites if you don’t have money to start \\*\\*3)\\*\\* Only buy heavily discounted packages/offers, there are always welcome offers like buy $10 get $30 to play \\*\\*4)\\*\\* Be aware of the redemption minimums for the site you’re on, some are $20, others are $100. \\*\\*5)\\*\\* Different sites have different redemption speeds, some are instant! (Especially if you use crypto). \\*\\*6)\\*\\* Read the terms on the bonus offers, some have play through requirements. (These sites I only play on the free bonuses for the legit free $25 they approve if I beat the house lol). Play throu",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "EarnExtraIncome",
+      "title": "comment by u/Wins-Redemption",
+      "created": "2026-06-24",
+      "url": "https://www.reddit.com/r/EarnExtraIncome/comments/1uctrmu/moneyyyy/otlmjps/",
+      "score": 1,
+      "text": "Jackpot Daily [http://www.jackpotdaily.com/?affiliateCode=referral&referralCode=gha1706](http://www.jackpotdaily.com/?affiliateCode=referral&referralCode=gha1706) Ace Casino [https://www.ace.com/?r=fb80b295%2F62307441](https://www.ace.com/?r=fb80b295%2F62307441) acebet [https://acebet.cc/welcome/r/luckiest-1](https://acebet.cc/welcome/r/luckiest-1) acorn fun [https://wap.acornfun.com/#/dashboard/welcome?channel=Refer&campaign=Refer&invite\\_code=X4KN445C](https://wap.acornfun.com/#/dashboard/welcome?channel=Refer&campaign=Refer&invite_code=X4KN445C) American Luck [https://americanluck.com/signup/5f6f3e24-1d66-4bef-b4b8-83f9daf1454d](https://americanluck.com/signup/5f6f3e24-1d66-4bef-b4b8-83f9daf1454d) Bang Coins [https://bangcoins.com/?ref=r\\_luckiest1](https://bangcoins.com/?ref=r_luckiest1) Blitz Mania [https://blitzmania.com/r/6E2ED4BBF7](https://blitzmania.com/r/6E2ED4BBF7) blitzmania [https://blitzmania.com/r/6E2ED4BBF7](https://blitzmania.com/r/6E2ED4BBF7) Bracco [https://game.pla",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "Referrals",
+      "title": "comment by u/AutoModerator",
+      "created": "2026-05-30",
+      "url": "https://www.reddit.com/r/Referrals/comments/1trx53q/my_top_casino_referral_links_some_have_1daily/ooqqjwt/",
+      "score": 1,
+      "text": "**In order to fight scammers and misuse of throwaway accounts, we require accounts to have a certain amount of karma to post. Your account does not qualify to post on this subreddit, your post has been removed.** **MESSAGING MODERATORS ABOUT THIS MESSAGE WILL RESULT IN A BAN** Consider participating in other subreddits to build up the karma you need to post here. Participation on Reddit must be organic. Anything deemed to be karma farming will disqualify you from being able to post here. Thanks for understanding. Some of my favorite casinos, all have daily bonuses! Feel free to use my Links for signup and we can both receive extra bonuses! RealPrize - https://realprize.com/refer/688696 High5 - https://high5casino.com/gc?openRegOnInit=1&adId=INV001%3AMd93 Pulsz - https://www.pulsz.com/?invited\\_by=exz5ru Pulsz Bingo - https://www.pulszbingo.com/?invited\\_by=wfajrx MyPrize - https://myprize.us/invite/Rarity93 WowVegas - https://www.wowvegas.com/?raf=3533924 LoneStar - https://lonestarcas",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "Referrals",
+      "title": "comment by u/AutoModerator",
+      "created": "2026-05-30",
+      "url": "https://www.reddit.com/r/Referrals/comments/1trx4be/my_top_casino_referral_links_some_have_1daily/ooqqeol/",
+      "score": 1,
+      "text": "**In order to fight scammers and misuse of throwaway accounts, we require accounts to have a certain amount of karma to post. Your account does not qualify to post on this subreddit, your post has been removed.** **MESSAGING MODERATORS ABOUT THIS MESSAGE WILL RESULT IN A BAN** Consider participating in other subreddits to build up the karma you need to post here. Participation on Reddit must be organic. Anything deemed to be karma farming will disqualify you from being able to post here. Thanks for understanding. Some of my favorite casinos, all have daily bonuses! Feel free to use my Links for signup and we can both receive extra bonuses! RealPrize - https://realprize.com/refer/688696 High5 - https://high5casino.com/gc?openRegOnInit=1&adId=INV001%3AMd93 Pulsz - https://www.pulsz.com/?invited\\_by=exz5ru Pulsz Bingo - https://www.pulszbingo.com/?invited\\_by=wfajrx MyPrize - https://myprize.us/invite/Rarity93 WowVegas - https://www.wowvegas.com/?raf=3533924 LoneStar - https://lonestarcas",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "SideHustleGold",
+      "title": "comment by u/wiscofarmer420",
+      "created": "2026-05-25",
+      "url": "https://www.reddit.com/r/SideHustleGold/comments/1nph6qw/realprize_and_lonestar_redemptions_extremely_slow/onq6tqk/",
+      "score": 1,
+      "text": "Lavish luck, cider Casino, and Gleaming Slots are some of the fastest redemptions. I’ve gotten a couple of them hours after submitting it, but they charge a percentage for cashing out which kind of sucks!! Funzcity and sweepico anr also extremely fast for redemptions taking less then 24 hours. Even for my first redemptions from them less then 24 hours! Hello millions and mcluck also fast! But take a bit longer. Especially for first redemptions taking less",
+      "hours": [
+        24,
+        24
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "CrownCoinsOfficial",
+      "title": "comment by u/Professional-Pen8656",
+      "created": "2026-04-15",
+      "url": "https://www.reddit.com/r/CrownCoinsOfficial/comments/1skn2t6/back_when_they_used_to_actually_pay_out/ogd1iob/",
+      "score": 1,
+      "text": "https://preview.redd.it/xe853au7zdvg1.jpeg?width=1284&format=pjpg&auto=webp&s=c07ff5b74540ea003413faff1f96c0d24ae43a4b Yeah I use to hit on Crown too but I seriously haven’t cashed anything out or hit descent in over two months. I tried Modo and couldn’t hit, then Sweepico and I’ve cashed out 400 today and 100 yesterday. It took honestly about 3 hours to hit my bank account, the amazing diamonds game did it for me. Of course I’m going to post my link for referral but honestly might be worth a try if crown isn’t paying for you either. [http://sweepico.com/?invited\\_by=F3YG4L](http://sweepico.com/?invited_by=F3YG4L)",
+      "hours": [
+        3
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "onlinegambling",
+      "title": "comment by u/livjm22",
+      "created": "2026-04-12",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1s5hf93/sweepico/ofoyagl/",
+      "score": 1,
+      "text": "Are they related to scoop? I just won $900 from scoop within my first week. They have the same redemption rules where first is limited to 100. They had the best customer service I've ever experienced with these. And I've never won more than what I just won with them! Do you have a referral for sweepico also?",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/beccaboo0702",
+      "created": "2026-04-06",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1sdsoo1/jackpot_daily_casino_anything_on_these_guys_cant/oem490i/",
+      "score": 1,
+      "text": "In November is when I started playing these and sweepico was my very first one and I won 17,000 but I thought it was fake I couldn't find a single thing on them because they were only like a week old so I blew 3,000 of that because I thought it was fake money until I thought i would cash a little out to my cash app just in case I were to be scammed turns out it was real money was in my account within 6 hours and I was sick that I blew threw 3 grand. So I hate to discredit a site if I cant find anything on it right away",
+      "hours": [
+        6
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "LoneStarOfficial",
+      "title": "comment by u/JustinDallas",
+      "created": "2026-03-14",
+      "url": "https://www.reddit.com/r/LoneStarOfficial/comments/1rsz22e/whats_up_with_redemptions/oafjk0z/",
+      "score": 1,
+      "text": "Not true at all bro funzpoints, playtana, firesevens, luckparty, taosweeps, sweep shark, sweepico, spinquest, my prize, Mr Goodwin, A1 casino, scarlet sands, stormrush, and a few more I can’t remember right now all pay out within a few hours to 48 at the most. Check them all out. Also use skrill for crown coins payouts it’s always been 12-48 hours for me.",
+      "hours": [
+        48
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "SCBonusHunters",
+      "title": "comment by u/shay_still",
+      "created": "2026-02-25",
+      "url": "https://www.reddit.com/r/SCBonusHunters/comments/1qhojq8/sweeps_casinos_to_avoid/o7cp136/",
+      "score": 1,
+      "text": "Ok so I just signed up on sweepico. I had the free 3$ sign up bonus. And am currently up to 50$ I know I have to make a purchase before withdrawing. Does this purchase have to be a certain amount? Does the 25$ capped bonus affect my winnings because I've played through it several times.. will I still be limited to 25$? Thanks for ur help",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "CasinoFreebies",
+      "title": "comment by u/beccaboo0702",
+      "created": "2026-02-01",
+      "url": "https://www.reddit.com/r/CasinoFreebies/comments/1qshrw2/fortune_coins_casino_legit_or_not/o2wgt03/",
+      "score": 1,
+      "text": "Its legit. I won 14,000 a month ago on sweepico (sister site) and thought it was fake because it was new casino couldn't find any info on it, but turned out 100% legit! I couldn't believe it. So the whole chain of those sister sites are legit",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "Referrals",
+      "title": "comment by u/AutoModerator",
+      "created": "2026-01-31",
+      "url": "https://www.reddit.com/r/Referrals/comments/1qrokbl/sweeps_referral_mega_list/o2ppjp8/",
+      "score": 1,
+      "text": "**In order to fight scammers and misuse of throwaway accounts, we require accounts to have a certain amount of karma to post. Your account does not qualify to post on this subreddit, your post has been removed.** **MESSAGING MODERATORS ABOUT THIS MESSAGE WILL RESULT IN A BAN** Consider participating in other subreddits to build up the karma you need to post here. Participation on Reddit must be organic. Anything deemed to be karma farming will disqualify you from being able to post here. Thanks for understanding. scoop - [https://scoop.com/?ref=r\\_casinoguy1899](https://scoop.com/?ref=r_casinoguy1899) zunado [https://app.zunado.com/invite/aXVQTPVHnO5C](https://app.zunado.com/invite/aXVQTPVHnO5C) sweepluxe -https://sweepluxe.com/sign-up?referralCode=6A7cL1 cluck - [https://cluck.us/?ref=8NV4WMDU](https://cluck.us/?ref=8NV4WMDU) vegas glory - [https://vegasglory.com?referralCode=2OuYKV#signup](https://vegasglory.com?referralCode=2OuYKV#signup) sheesh - [https://sheeshcasino.com/?ref=zwuz",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "CrownCoinsOfficial",
+      "title": "comment by u/Professional-Pen8656",
+      "created": "2026-04-15",
+      "url": "https://www.reddit.com/r/CrownCoinsOfficial/comments/1slzyin/holy_moly/ogczhpn/",
+      "score": 0,
+      "text": "Played sweepico this morning, cash out was 3 hours later to my debit card, bought 20 and cashed out 400 (hit for 650 on .40 cent bet but gave 250 back of course)",
+      "hours": [
+        3
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "SweepsCasinosReviews",
+      "title": "comment by u/NoLuckKitty",
+      "created": "2026-02-25",
+      "url": "https://www.reddit.com/r/SweepsCasinosReviews/comments/1resjah/fortunewheelz_warning/o7f9en8/",
+      "score": 0,
+      "text": "Time to start pushing this around again: https://docs.google.com/document/d/1uyiSrl7ryuqbw8Hiu186nrpJ49DcjNVGErzI2zADSAk/edit?usp=drivesdk - Share the link or the text, I'll post it too in a minute for reposts ------------------------------------------------------------ ALL SWEEPSTAKES PLATFORMS operating under A1 Development LLC & UTech Solutions LLC Located under the Legal section at the bottom of their platforms websites: [PlatformName] Award Rules url: https://www.[platform].com/page/promotional-games-rules “5.7. The maximum winnings that can be redeemed resulting from a prize that (the) player has gotten for free… …are limited to 25.00 winnings per account.” (per account of promotional bonus, not per player account) A1 Platforms: FortuneWheelz Funrize Funzcity NolimitCoins StormRush Sweepshark TaoFortunes UTech Platforms: FireSevens JackpotRabbit Mr. Goodwin Playtana ScarletSands Sweepico VegasWay ------------------------------------------------------------ SweepJungle operating u",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "We understand how disappointing it can be to receive a different amount than expected. Redemption requests are processed in accordance with our Award Rules and Terms & Conditions, which include specific limits on rewards obtained through free activities.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "Our Support Team will be happy to clarify how these rules apply to your particular redemption.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "## [Great game with big payouts!](https://www.trustpilot.com/reviews/6b1398e6ba23987efe29be47)",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "We're delighted to hear you've had such a positive experience with our games and redemption process!",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "I received an email for 45 free spins saying I deserve a boost and to enter a code. I click on it and an error message pops up and says not for my account so now I’m confused because why would you send an email not for me. I reached out to support and was told oh it’s not for everyone well that email did not say that. Very misleading.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "We'd encourage you to share the email with our Support Team so they can take a closer look at the offer you received.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "It's great to hear you're enjoying the games and having fun! If you ever have any questions about the redemption process, our Support Team will be happy to help.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "We appreciate your feedback, and our Support Team is available if you'd like further clarification.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "I loved the game variety I love how u can bet low 10 cents 20 cents 30 cents that's cool too, BUT I won a GRAND tonight I was so excited til I went to cash out. I was only able to cash out 100 dollars. And I'm still confused on...what I can't withdrawl my winnings only if I put more money on the website or if it's 100 dollars a day? I never will have 100 bucks for tier 1 tier 2 is u have to upload 200 bucks to withdrawl 200? That's insane unless I'm completely wrong I don't know what to think I wish someone from sweepico would contact me and explain.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "We're glad you're enjoying our game variety and flexible play levels, but we understand your confusion about the redemption limits. These limits depend on account activity and are displayed during the redemption process.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "Our Support Team will be happy to review your account and explain the applicable limits and available redemption options.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "I have used this platform for several months made several purchases and everything seemed legit until it came time to pay winnings. I won $2500 and started the redemption process. I verified the card I was using and they told me i could only redeem $100 a day. That was annoying but ok. I put in a redemption for the $100 they allowed and waited. Next day they said my redemption was processed. I looked and to my dismay i received $25. I went to the app and my$2450 remaining was gone! O talked to support and was told because my winnings consisted of free coins they did not have to pay out. I told them of my several purchased, one of which was on the day of my winnings and was basically told too bad so sad. Do not give your money to these crooks. There are plenty of other platforms that are honest in their business practices. These people are not.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "We understand why you'd feel frustrated, especially after spending several months on our platform and receiving a redemption amount different from what you expected. Redemption requests are reviewed in accordance with our Award Rules and Terms & Conditions, which determine the amount eligible for redemption.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "We're sorry that the outcome was disappointing, and our Support Team remains available if you'd like further clarification about how the rules were applied to your account.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "We're delighted to hear that our Support Team provided clear answers and made you feel welcome throughout your interaction. Friendly, respectful service is exactly what we strive for, and it's wonderful to know that your experience reflected that.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "Thank you for your support, and we hope you continue enjoying your time with us!",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "## [Great service reliable payouts](https://www.trustpilot.com/reviews/6afc687a2b97cb4f030af888)",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/sweepico.com",
+      "score": null,
+      "text": "It's wonderful to hear that you've had a positive experience with our service and redemptions! Knowing that you find our platform reliable means a great deal to us.",
+      "hours": []
+    }
+  ]
 }

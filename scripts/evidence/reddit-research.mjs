@@ -42,9 +42,13 @@ async function pullpush(kind) {
   const seen = new Set();
   for (const q of QUERIES) {
     const url = `https://api.pullpush.io/reddit/search/${kind}/?q=${encodeURIComponent(`"${brandName}"`)}&size=50`;
-    const res = await fetch(url).catch(() => null);
-    if (!res?.ok) continue;
-    const j = await res.json().catch(() => null);
+    let j = null;
+    for (let attempt = 0; attempt < 3 && !j; attempt++) {
+      const res = await fetch(url).catch(() => null);
+      if (res?.ok) j = await res.json().catch(() => null);
+      if (!j) await new Promise((r) => setTimeout(r, 8000 * (attempt + 1)));
+    }
+    if (!j) { console.log(`  ! pullpush ${kind} failed for "${q}"`); continue; }
     for (const d of j?.data || []) {
       if (!d?.id || seen.has(d.id)) continue;
       const text = clean(d.selftext || d.body || '');
@@ -64,7 +68,7 @@ async function pullpush(kind) {
         hours: toHours(text),
       });
     }
-    await new Promise((r) => setTimeout(r, 900));
+    await new Promise((r) => setTimeout(r, 2500));
   }
   return items;
 }

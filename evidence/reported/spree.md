@@ -1,12 +1,27 @@
 # Spree — player-reported dossier
 
-Generated 2026-12-07T12:21:21.167Z. Reddit 0 · Trustpilot 21.
+Generated 2026-12-07T17:17:53.630Z. Reddit 14 · Trustpilot 18.
 Reported payout times parsed: 2 (median 24h).
 
 > Attribution rule: quote these as **player-reported**, never as our own test.
 
 | Date | Source | Reported hours | Excerpt |
 |--|--|--|--|
+| 2026-10-13 | [reddit-post](https://www.reddit.com/r/SmutWritersCoven/comments/1x4qhf5/kinktober_2026_day_12_findom/) | — | You Should Stop word count: 980 Tags: >!Findom, paypig, debt, addiction, poverty, public humiliation, poor financial decisions, poor life choices, edging, ruined orgasm, cruel mist |
+| 2026-10-13 | [reddit-post](https://www.reddit.com/r/Eroticasexstories/comments/1x4qh4q/kinktober_2026_day_12_findom/) | — | You Should Stop word count: 980 Tags: >!Findom, paypig, debt, addiction, poverty, public humiliation, poor financial decisions, poor life choices, edging, ruined orgasm, cruel mist |
+| 2026-10-13 | [reddit-post](https://www.reddit.com/r/u_RapeMeatPig/comments/1x4qg69/kinktober_2026_day_12_findom/) | — | You Should Stop word count: 980 Tags: >!Findom, paypig, debt, addiction, poverty, public humiliation, poor financial decisions, poor life choices, edging, ruined orgasm, cruel mist |
+| 2026-10-13 | [reddit-post](https://www.reddit.com/r/createthisworld/comments/1x4kxps/more_developments_in_aelbic_flood_management_1214/) | — | The Aelish are a people who can charitably be described as in the middle of the road; practically, this also describes them accurately. Smoldering looks aside, they are not particu |
+| 2026-10-13 | [reddit-post](https://www.reddit.com/r/PubTips/comments/1x4jqjv/qcrit_skeleton_guitar_adult_queer_horror_slasher/) | — | This is my first ever attempt at writing a query letter, so if I have made any super egregious errors I apologize! Dear \[Agent\], I am seeking representation for my queer surreali |
+| 2026-10-13 | [reddit-post](https://www.reddit.com/r/RWATimes/comments/1x4ivb3/cnbcs_the_china_connection_newsletter_how_a/) | — | This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/RWATimes/comments/1x4ivb3) |
+| 2026-10-13 | [reddit-post](https://www.reddit.com/r/CitizenWatchNews/comments/1x4ikon/china_central_bank_buys_gold_for_23rd_straight/) | — | China’s central bank has bought gold for 23 straight months, and the country is importing more of the precious metal than ever. That buying spree reflects Beijing’s push to cut its |
+| 2026-10-12 | [reddit-post](https://www.reddit.com/r/The_Agency_Files/comments/1x4fjrl/the_collective_meets_the_agency/) | — | Whitney in her early twenties now stands on cracked and broken street, sweat and blood dripping from her arms. Across from her a man buried in the to the in the pavement to shoulde |
+| 2026-10-12 | [reddit-post](https://www.reddit.com/r/u_NoctiLuxAnalysis/comments/1x4edll/the_great_reserve_reallocation_how_china_and_the/) | — | For over a decade, China’s reduction of U.S. Treasury holdings wasn’t panic selling — it was a calculated structural exit. Peak Chinese holdings sat at \~$1.3T; today, they are bel |
+| 2026-10-12 | [reddit-post](https://www.reddit.com/r/indiansexting/comments/1x4c8eg/m27_looking_for_woman_who_are_feeling_horny_and/) | — | Looking to connect with women for RP or just chat and explore together. Kinks - golden shower, ABF, foot and armpit fetish, public, RP, outfit play and more Limit - scat, gore, blo |
+| 2026-10-10 | [reddit-comment](https://www.reddit.com/r/YesOrNoAnswers/comments/1x12a7o/execution/pezlayf/) | — | Nope. People who commit school shootings, terrorist attacks, or serial killing sprees do not deserve forgiveness, redemption, or humanity. They deserve to be treated like animals a |
+| 2026-10-10 | [reddit-comment](https://www.reddit.com/r/RecklessBen/comments/1x1yl86/who_is_really_hiding_the_truth_about_tattle/pezap6g/) | — | JJ stole your bird amidst a literal crime spree, lied to everyone about everything for years, and let the world assume the bird was dead. I like every other Matty video, but Josh i |
+| 2026-10-10 | [reddit-comment](https://www.reddit.com/r/nojudgementfashion/comments/1x0vdwe/welcome_to_rnojudgementfashion_introduce_yourself/pez1ary/) | — | 1. You’ve been spam commenting on all my post, but unhinged but I’ll respond. 2. I do take criticism very well. What your referring to is not criticism. There is a very clear line  |
+| 2026-10-10 | [reddit-comment](https://www.reddit.com/r/humansarespaceorcs/comments/1x1ou5r/humans_are_willing_to_put_up_with_and_take_a_lot/peyu4zv/) | — | Sean Vay’yein considered himself many things: warrior, retainer, protector, kinsman, half- primitive, a kind of crusader, and yes- human. There was one thing he admitted himself on |
+| — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | We truly appreciate your kind words and feel the love! Thank you so much for your wonderful review. We’re delighted to hear you’re enjoying the games, great deals, and smooth redem |
 | — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | We also appreciate your honest comments regarding technical issues. Your feedback is valuable, and we'll continue working to improve the support we provide. |
 | — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | We’re always working to make Spree an even better entertainment place. We truly appreciate your kind support and hope to earn your 5-Star rating soon! |
 | — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | I love playing the games here, fun and very rewarding. Payouts are fast. I recommend this website.😀 |
@@ -24,7 +39,3 @@ Reported payout times parsed: 2 (median 24h).
 | — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | ## [Fun games easy to use and cash out](https://www.trustpilot.com/reviews/6b1223a32ead32f49d4ae339) |
 | — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | We're thrilled to hear that you're having fun with our games, finding the platform easy to use, and enjoying a smooth redemption experience. |
 | — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | Reviews like yours truly make our day! Thanks for being part of the Spree community, wishing you continued fun and best of luck on your next spins! 🍀✨ |
-| — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | Love spree , the games the website, easy to get through redeeming quick just love it |
-| — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | We truly appreciate your kind words and support! Thank you so much for the wonderful review. We’re delighted to hear you’re enjoying the games, our platform, the visuals, and the s |
-| — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | For those giving good reviews they can't be paying attention to the fact that if you put let's say $50 in to play and you play at a dollar bet you don't get 50 spins. Pay attention |
-| — | [trustpilot](https://www.trustpilot.com/review/spree.com) | — | Please accept our request for information or reach out to us at support@spree.com. |

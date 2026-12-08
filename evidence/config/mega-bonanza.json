@@ -1,4 +1,10 @@
 {
   "entry": "https://megabonanza.com/",
-  "confirmEntry": true
+  "confirmEntry": true,
+  "extraSources": [
+    "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza/",
+    "https://www.thelines.com/casino/sweepstakes/megabonanza/redemption/",
+    "https://thegamehaus.com/igaming/reviews/megabonanza/redemption/",
+    "https://about.darkhorseodds.com/sweepstakes-casinos/mega-bonanza"
+  ]
 }

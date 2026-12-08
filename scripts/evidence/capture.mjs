@@ -63,6 +63,25 @@ else if (!identity.email || /yourdomain/.test(identity.email)) {
 const url = entry.startsWith('/') ? `https://sweepstakeswiz.com${entry}` : entry;
 
 ensureDirs();
+
+// Preflight: operators on Firebase App Check 403 the token endpoint for flagged
+// IP ranges, which silently kills every signup/login. Fail fast with the reason.
+async function appCheckPreflight(site) {
+  if (!site) return;
+  let host;
+  try { host = new URL(site).hostname.replace(/^www\./, ''); } catch { return; }
+  const api = `https://api.${host.split('.').slice(-3).join('.')}/v1/app-check/recaptcha`;
+  const res = await fetch(api, {
+    method: 'POST', headers: { origin: `https://${host}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ token: 'preflight' }),
+  }).catch(() => null);
+  if (res && res.status === 403) {
+    console.log(`\n⚠ App Check endpoint 403 for this IP (${api}).`);
+    console.log('  Signups/logins will fail with auth/firebase-app-check-token-is-invalid.');
+    console.log('  Use a cleaner (residential) exit — see evidence:ip.\n');
+    notes.push('Preflight: App Check endpoint returned 403 for this IP.');
+  }
+}
 const started = nowIso();
 const steps = [];
 const evidence = [];
@@ -144,6 +163,7 @@ try {
       notes.push('Resume requested but no saved link — started from entry.');
     }
   } else {
+    await appCheckPreflight(url);
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await page.waitForTimeout(4000);
     await step(page, 'landing', async () => { await snap(page, 'landing', 'entry ' + url); });

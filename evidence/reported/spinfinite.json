@@ -2,15 +2,486 @@
   "slug": "spinfinite",
   "brandName": "Spinfinite",
   "domain": "spinfinite.com",
-  "generatedAt": "2026-12-07T12:26:00.293Z",
+  "generatedAt": "2026-12-07T18:51:42.132Z",
   "counts": {
-    "reddit": 0,
-    "trustpilot": 0
+    "reddit": 19,
+    "trustpilot": 25
   },
   "reportedHoursToPayout": {
-    "median": null,
-    "n": 0,
-    "values": []
+    "median": 72,
+    "n": 12,
+    "values": [
+      336,
+      72,
+      72,
+      72,
+      72,
+      48,
+      72,
+      72,
+      48,
+      72,
+      24,
+      72
+    ]
   },
-  "items": []
+  "items": [
+    {
+      "source": "reddit-comment",
+      "subreddit": "TheSweepsHub",
+      "title": "comment by u/thediscjoker",
+      "created": "2026-07-10",
+      "url": "https://www.reddit.com/r/TheSweepsHub/comments/1usvipn/newsite_roundup_4_more_new_sweepstakes_casinos/owr77ze/",
+      "score": 3,
+      "text": "$20 in, $180 out of Dragon Phoenix. Redeem requested, will update with results. I'm a sucker for the Spinfinite sister/clone sites and have never had an issue redeeming.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "SweepstakesChurning",
+      "title": "comment by u/cnavla",
+      "created": "2026-01-10",
+      "url": "https://www.reddit.com/r/SweepstakesChurning/comments/1q9ffph/spinfinite_100_email_offer_anyone_tested/nyvklte/",
+      "score": 3,
+      "text": "Spinfinite is reliable and has been very profitable (right up until they put a purchase ban on my account this week). They have deals offering 30% or more extra very regularly. What you need to look out for: \\* they won't let you purchase if you have more than 100 SC - so play some, redeem, and make your purchase right after. You can even have multiple pending redemptions. \\* some offers are limited to a specific 3-hour window, but often advertised beforehand. I once bought one of those on accident, contacted support, and they just added the difference without any fuss. \\* 6 Wild Sharks has fairly high volatility. Don't be surprised to end up with 40% extra some days, and 40% less on others. Still, it works very well.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/Irysh320",
+      "created": "2026-08-03",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1vectha/weekly_discussion_thread_aug_3aug_9/p1gvdxf/",
+      "score": 2,
+      "text": "Has anyone been able to do the verification on spinfinite? There are two verification icons but neither one of them start the verification process.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/No_Worth5060",
+      "created": "2026-07-30",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1vb2q3g/new_casino_spinfinite_review_great_bonuses/p0qfd06/",
+      "score": 2,
+      "text": "Strange I redeemed from Spinfinite and it took about 2weeks for my first redemption as they wouldn't let you verify account until you had enough to redeem which is 100 then I was ask to verify each item per 3days id selfie, 3days for them to acknowledge, proof of residence 3more days, bank account from purchase method 3days then I was able to redeem it was approved in 3 days and in account within 24hrs from approval, but they do pay once that phase is over and I still play with them as they have some of the most hard to believe deals if you didn't have history with them one would probably find it hard to believe but spinszy, zonko are identical to spinfinite with same deals on same days and same requirements but all are good casino options that actually pay!",
+      "hours": [
+        336,
+        72,
+        72,
+        72,
+        72
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "SweepsCasinosReviews",
+      "title": "comment by u/No_Efficiency9931",
+      "created": "2026-06-23",
+      "url": "https://www.reddit.com/r/SweepsCasinosReviews/comments/1ub003h/which_sweepstakes_casinos_have_the_fastest/otd403t/",
+      "score": 2,
+      "text": "My top five for redemption are Pulz- quickest deposit time Mega bonanza- close to pulz Spinfinite- slower deposit but hey at least they did lol BlackLotus-slower and had an issue with kyc but who doesn’t at least once lol PlayFame- I’m waiting a current deposit of $950 so I’ll update once I find out",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "SweepstakesChurning",
+      "title": "comment by u/avatarcordlinux",
+      "created": "2025-12-27",
+      "url": "https://www.reddit.com/r/SweepstakesChurning/comments/1lksnyh/massive_update_the_best_spreadsheet_for_tracking/nw4u3dv/",
+      "score": 2,
+      "text": "Are those season passes on Spinfinite legit? They look too good to be true? * $39 - 140 SC - Snowman Pass * $19 - 65 SC - Prime Pass I see you have to login every day, but is that the only catch?",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/No_Worth5060",
+      "created": "2026-07-30",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1vb2q3g/new_casino_spinfinite_review_great_bonuses/p0qsb4b/",
+      "score": 1,
+      "text": "I've cashed out on spinszy and spinfinite a couple of times each but not zonko but I can say my experience with these sites was on edge at first glance but after the first redemption they're on my everyday list as they randomly give free 10,20 Sc out free I'd definitely recommend! https://preview.redd.it/molp50c1hfgh1.png?width=1220&format=png&auto=webp&s=93abc6b5b618d17359bd9c0e51068348ce98ae39",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "OnTheHouse",
+      "title": "comment by u/Variety_Jonez",
+      "created": "2026-05-27",
+      "url": "https://www.reddit.com/r/OnTheHouse/comments/1tmoxw4/sunday_snapshot_time/oo8kzgy/",
+      "score": 1,
+      "text": "Hello, welcome to the group! I spend about 30 mins to 1h a day on this, most the time about 30 mins. Just depends how much game play you need to go through. At least it's kind of fun though, I enjoy playing casino games especially when I'm just min betting and not worried about the outcome since I know the math checks out. My daily workflow is to know which sites have a happy hour, most of the time its at like 4pm-7pm eastern for most sites. Spinfinite, Wow vegas, Rolla, slotomo have happy hours. I have a chrome profile with all of the sites bookmarked and all passwords saved in the google password manager. This way you dont have to ever type much to log into sites you just click and log in. From there, I collect daily login bonuses & check the store for bonus offers. If no bonus offers found, I move to the next site. If it has a bonus > 10% and a game I want to play with favorable terms I buy it. Over time you will find a group of sites that are offering you bonuses consistently and y",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "CrownCoinsOfficial",
+      "title": "comment by u/ketol",
+      "created": "2026-05-20",
+      "url": "https://www.reddit.com/r/CrownCoinsOfficial/comments/1tg12cr/promo_banned/omuvsih/",
+      "score": 1,
+      "text": "Spinfinite does it too. I'm promo banned.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "onlinegambling",
+      "title": "comment by u/GetGerthd",
+      "created": "2026-05-19",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1q0xdwa/spinfinite_casino_game_scam/ompptej/",
+      "score": 1,
+      "text": "Don’t listen to any of these comments. Spinfinite is legit as it gets. I deposit and play there every single day. They tell you ahead of time you have to wait 48 hours after signing up to redeem. The best part about them is they pay on time EVERY time. Exactly 72 hours since your redemption is placed.",
+      "hours": [
+        48,
+        72
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "onlinegambling",
+      "title": "comment by u/GetGerthd",
+      "created": "2026-05-19",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1q0xdwa/spinfinite_casino_game_scam/omppihp/",
+      "score": 1,
+      "text": "It’s not a scam in any way shape or form, you just have no self control lmao. If I ran $150 up to $2k and I couldn’t cash out yet I’d leave it on the site and not touch it until I could redeem. I use Spinfinite every day along with their other 2 sites. They pay out exactly 72 hours from the time redemption is placed like clockwork. When you sign up you have to wait 48 hours from first spin to redeem. Then 72 hours from every placed redemption. They’re a big money maker for me along with their 2 sister sites. Totally legit. Very easy to use with no support needed. Try it again",
+      "hours": [
+        72,
+        48,
+        72
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "gambling",
+      "title": "comment by u/Variety_Jonez",
+      "created": "2026-05-14",
+      "url": "https://www.reddit.com/r/gambling/comments/1tchl7c/they_give_me_free_money_every_week_how_long_can/olu6j2w/",
+      "score": 1,
+      "text": "Spinfinite is a good one, i got promo banned from them about 5 months ago but if you do their daily happy hour purchases + the season passes, you can make some nice dough. The slot \"Fruit Million\" always did well for me game wise. I think I ended up with around $2500 profit from them. You can try that haha.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/2001_Odyssey13",
+      "created": "2026-05-05",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1t4mhte/slot_strat/ok3ywfp/",
+      "score": 1,
+      "text": "Really? I've never tried Deal or No Deal. I don't play much at Spinfinite and haven't redeemed there but I was thinking about purchasing the prime package. I probably won't though if you had issues there. I have kind of been wanting to purchase at Playfame because I had pretty good luck there in the past. I was even able to redeem from one of those 1 SC gifts a few weeks ago. But I don't want to support sites that stopped the daily bonuses.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "OnTheHouse",
+      "title": "comment by u/Variety_Jonez",
+      "created": "2026-04-28",
+      "url": "https://www.reddit.com/r/OnTheHouse/comments/1swbjat/sunday_snapshot_time/oiquem8/",
+      "score": 1,
+      "text": "I was promo banned from spinfinite a while back, had a great run with them, so I jumped at a sister site. There is 2 more, but the reviews are iffy, I will test them this week though. Sometimes I'm willing to take a little more risk than I would if I was going to recommend a site to you guys.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "OnTheHouse",
+      "title": "comment by u/Variety_Jonez",
+      "created": "2026-03-23",
+      "url": "https://www.reddit.com/r/OnTheHouse/comments/1s147k7/sunday_snapshot/obyd5lc/",
+      "score": 1,
+      "text": "Hey bro how u been? So I had another person discussing this with me in chat. For me personally, I just farm the promos and move on. After 2 years I've lost all the good sites, they just don't offer bonuses anymore. I do try to not farm too obviously, but I think over time they simply can just see the in and outs and conclude you are a winning player. One thing I've noticed is sites have cut off limits for profit. Spinfinite, the second I hit 2500 profit, they limited M Me to $1 purchases, crown coins was the same I think. So maybe it's a dollar amount. Not really sure. I think it's a combo, if you are profiting and then they see you play smartly, they promo ban u. There's speculation that buying non bonus packages can lead to getting unpromo banned. I had minor success with this on crowncoins but the very next offer I farmed I was promo banned after again. That's a smart idea about closing and reopening your account. That might work. I do know alot of these sites are from the same comp",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "OnTheHouse",
+      "title": "comment by u/Variety_Jonez",
+      "created": "2026-01-27",
+      "url": "https://www.reddit.com/r/OnTheHouse/comments/1qo04fp/sunday_snapshot_correction_the_oops_my_bad_edition/o22zwjz/",
+      "score": 1,
+      "text": "Haha yea, I hear ya. As time went on and I get offered less bonuses those 5% offers start looking fairly decent. They have lucky sevens bj which has probably a 1% house edge. So a 6% bonus with a 1% house edge on 1x play through Is still +5% EV. Lol honestly, I use a couple rewards credit cards to help me fund this and once it hits my bank I just pay off the card. It's extra percentage on top of my bonuses and as long as you pay it off monthly theres no interest. Just be careful man, there's a reason I haven't recommended that to you all even though it's a solid idea. It requires discipline, you know? I know I won't chase losses or do anything crazy haha. As for the promos, a lot of sites had great welcome bonuses for me, but since I can only get them once it's kind of just a guess on who has the best right now. If you go to the casinos list and sort by promo value most of the golds had good offers. Here's what I remember: Pulsz I remember it had a decent welcome bonus and offers you c",
+      "hours": [
+        24
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "onlinegambling",
+      "title": "comment by u/rossanthony188",
+      "created": "2026-01-06",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1q0xdwa/spinfinite_casino_game_scam/nxx14z8/",
+      "score": 1,
+      "text": "I stupidly made an account to get the bonus. Ended up hitting just over 100. It’s ridiculous how hard it is to redeem. If/when I get my money. I will never bet with them again. Pulsz and crown coins are legit. Fuck what ever spinfinite is trying to be.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "onlinegambling",
+      "title": "comment by u/AutomaticStory7440",
+      "created": "2026-01-01",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1q0xdwa/spinfinite_casino_game_scam/nx2chvl/",
+      "score": 1,
+      "text": "Dang, I've redeemed from Spinfinite a few times, I will say their redemptions have gotten alot slower now though.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "onlinegambling",
+      "title": "comment by u/Big-Personality-7533",
+      "created": "2026-01-01",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1pw9p8f/what_is_the_best_new_online_casino_right_now/nx1kjun/",
+      "score": 1,
+      "text": "I know one to NOT join \"Spinfinite\" huge scam that locks you out and keeps your money. They offer big bonus credits to lure you in then randomly lock you out and ignore your email to their 1 contact resource. Stay away from that one.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Looking at 256 reviews, most reviewers were somewhat happy with their experience overall. Consumers generally find that the website offers a fantastic variety of engaging games and a very easy layout to navigate. Many people also appreciate the fun daily rewards and the various attractive bonuses that keep things interesting. Some reviewers were not happy with the slow redemption times and the co mplicated account verification processes required. A few other people also felt that customer support response times need significant improvement when urgent issues arise. Additionally, some customers noted unexpected difficulties and frustrating delays when attempting to cash out their winnings successfully.See more",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Reviewers highlight negative aspects of response time, expressing deep frustration over prolonged redemption... See more",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "I'm still waiting on a redemption it's been over a week now since the verification started and have completed all the required steps. Since then have waited over 72 hrs for the funds to process and I... See more",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "The wins were ok, the redemption process was very tedious & took awhile but after the first redeem i think will go smoother. VERY NICE SELECTION of different slots of all kinds! Very unexpected win! T... See more",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Y’all customer service needs to do better assisting customers. Not only through email but some faster way than that. I have redeemed winnings before so why is this taking so long. Don’t get me wrong t... See more",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Almost a year ago, there were a bunch of glitches. Those glitches have been ironed out however support is very limited compared to when the site first began. All I can say is my recent redemptio... See more",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Spinfinite is a dynamic and innovative social gaming experience that offers sweepstakes prizes. The site is designed to bring players an exciting and rewarding gaming experience. Built on the foundation of endless entertainment - forever winning - Spinfinite combines cutting-edge technology with a user-friendly interface to create a seamless and engaging pla tform. With a vast selection of thrilling games, players can enjoy non-stop action in a fair and secure environment. What sets Spinfinite apart is its commitment to customer satisfaction and responsible gaming. The platform offers generous promotions, rewarding loyalty programs, and frequent giveaways, ensuring that every player has the opportunity to win big. Its sleek design and smooth navigation make it easy for users to immerse themselves in the fun, whether playing casually or competing for top prizes. Powered by state-of-the-art software and supported by a dedicated team, Spinfinite delivers a world-class experience that keep",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "A legit sweeps platform! Got my payout after completing simple ID checks.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "## [Lewis helped me on support](https://www.trustpilot.com/reviews/6b12eec4d626918094828d14)",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Lewis helped me on support, no problems at all! Good service and fun site",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "## [Cash out was bit of a process but love…](https://www.trustpilot.com/reviews/6b123dc928e2def17462a1f0)",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Cash out was bit of a process but love this app none the less!",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Thank you for your feedback about our redemption process as well. We're always looking for ways to improve, and feedback like yours helps us a lot.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "However we were a little surprised by your comments, as we’ve had a look at your account and can see that you’ve had multiple successful redemptions from us.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "If not, we’d be happy to discuss your experience further. Feel free to get in touch with our support team via email, and they'd be happy to help.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Gaming is great. Love the games and variety. Redeeming is a bit challenging and slow. Customer service response times need improvement.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "We're very happy to hear that you've enjoyed your experience on site. Thank you for your feedback about our redemption process and our response times - we're always looking to improve!",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Played normally on Casino Spinfinite until one morning the account was locked. Support only said “security review” and gave no timeline.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "when u start out with 40sc and it's 90% gone in less than ten minutes that's pathic WHY DONT YOU HAVE LIVE SUPPORT SCAMMERS EMAIL SUPPORT IS NOT HELPING JACK ....ITS VERY PATHIC THAT YOU PPL ROB AND STEAL FROM PLAYERS WOULD IT DO ME ANY GOOD TO ASK FOR A REFUND OF THE MONEY I HAVE LEFT I Prefer IT NOT GET STOLEN FROM YALL your platform is garbage it sucks and I've craped better trash that this in the toilet 🚽 the nerve of some ppl",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "I verified sever times I have waiting a week and they still will not let me redeem my funds",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "Hi Amanda. I can see that your redemption was successfully processed and your prize has been received.",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "The game play and win rate were what you would expect but the issues come when i seen you have to play for 3 days b4 they will let you pull any money out. And then you have to jump hurdles to get certified and they dont tell you this b4 you pay Money in",
+      "hours": [
+        72
+      ]
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "## [I was trying to cash out at 1,200 and…](https://www.trustpilot.com/reviews/6abdc3fce79c6d68085cfdb2)",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "I was trying to cash out at 1,200 and everything went good during verififation until I was tryn to prove the card I bought the sc with the keep not excepting my proof then with no explanation my hole account was closed down and can't get ne one to return a. E mail for a vexplanarion as to y I can't redembmy money now don't play with this casino",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/spinfinite.com",
+      "score": null,
+      "text": "## [The redemption process is long and…](https://www.trustpilot.com/reviews/6a91b421539ba094f78cf358)",
+      "hours": []
+    }
+  ]
 }

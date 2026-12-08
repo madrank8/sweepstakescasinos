@@ -1,7 +1,7 @@
 # Splash Coins — player-reported dossier
 
-Generated 2026-12-07T12:10:32.778Z. Reddit 33 · Trustpilot 8.
-Reported payout times parsed: 39 (median 72h).
+Generated 2026-12-07T15:12:21.674Z. Reddit 37 · Trustpilot 8.
+Reported payout times parsed: 42 (median 72h).
 
 > Attribution rule: quote these as **player-reported**, never as our own test.
 
@@ -40,6 +40,10 @@ Reported payout times parsed: 39 (median 72h).
 | 2026-05-16 | [reddit-post](https://www.reddit.com/r/SweepstakesReviewsUS/comments/1tf2cmt/new_sweepstakes_casino_list_2026_best_promo_bonus/) | 72, 72 | New to sweeps casinos or just hunting the best sign-up deals? Here's a clean updated list for 2026. All no-deposit unless noted. Brought by: https://sweepstakescasinopromo.codes 🟡 |
 | 2026-05-02 | [reddit-post](https://www.reddit.com/r/Sweeps_Casinos_List/comments/1t1o8bp/complete_list_of_legit_sweepstakes_casinos_in_2026/) | 72, 72 | **Sweepstakes Casinos List in 2026 — Ultra Short Review (2026)** Clean, promo-focused directory of **legit sweepstakes casinos with fast payouts (often 1–3 days)**, real no-deposit |
 | 2026-03-30 | [reddit-post](https://www.reddit.com/r/CasinoBonus_Codes/comments/1s7x4kd/sweepstakes_casino_freebies_april_2026_legit/) | — | # 🎰 Complete Sweepstakes Casinos List 2026 – Instant Withdrawal & Daily Bonus Guide Discover **verified sweepstakes casinos** for fair play, instant withdrawals, and generous regi |
+| 2026-05-25 | [reddit-comment](https://www.reddit.com/r/SweepsCasinosReviews/comments/1tl79g7/splash_coins_redemption/onvj85s/) | — | I wrote to support. I got the “I assure u we are legit” and “we are doing standard safety checks that we cannot disclose” and ended with it should be resolved next week. Today is a |
+| 2026-05-24 | [reddit-comment](https://www.reddit.com/r/SweepsCasinosReviews/comments/1tl79g7/splash_coins_redemption/onmdkfp/) | 72, 48, 96 | My first splash coins redemption took 3 business days. I used Skrill. Now that I've completed my verification it takes 1 to 2 business days. If it's a weekend or a holiday, it drag |
+| 2026-02-22 | [reddit-comment](https://www.reddit.com/r/RealPrizeCommunity/comments/1qldbfo/site_barely_wants_to_pay_and_when_they_do_its/o6pgyhh/) | — | I just recently had to cancel a redemption from Splash Coins and thought I'd have to wait and it went through next day but I'm sorry that happened to you. And sorry took so long to |
+| 2025-07-02 | [reddit-comment](https://www.reddit.com/r/Sweepstakes_Reddit/comments/1cwh60c/what_sweepstakes_casinos_are_legitimate/n0xwjlk/) | — | You can definitely add [**Splash Coins**](http://SplashCoins.com) to the list of legit sweepstakes casinos. It just launched recently and follows all the standard sweepstakes casin |
 | — | [trustpilot](https://www.trustpilot.com/review/splashcoins.com) | — | Only played here a few times (just because they don’t have much for extra SC purchases), but so far it’s been, most importantly, a fun site to play on. It doesn’t seem to have the  |
 | — | [trustpilot](https://www.trustpilot.com/review/splashcoins.com) | — | If you believe you were facing technical issues with claiming your Free Spins, please reach out to us at support@splashcoins.com and we'll do our best to assist you 💌 |
 | — | [trustpilot](https://www.trustpilot.com/review/splashcoins.com) | — | Awesome experience so far! Pretty quick redemptions! And awesome contest. Hoping to win a cruise so I can take my mom who’s health just went south. 🤞🏼 |

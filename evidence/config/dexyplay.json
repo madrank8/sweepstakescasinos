@@ -1,4 +1,10 @@
 {
   "entry": "https://dexyplay.com/",
-  "confirmEntry": true
+  "confirmEntry": true,
+  "extraSources": [
+    "https://sweepscasinos.us/reviews/dexyplay/",
+    "https://thesweepshub.com/sweepstakes-casinos/dexyplay",
+    "https://casinoroom.com/casino/dexyplay-casino-review/",
+    "https://www.clovr.com/reviews/dexyplay/"
+  ]
 }

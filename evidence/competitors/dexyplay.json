@@ -1,11 +1,15 @@
 {
   "slug": "dexyplay",
   "brandName": "Dexyplay",
-  "scannedAt": "2026-12-07T12:29:09.396Z",
+  "scannedAt": "2026-12-08T12:17:44.877Z",
   "sources": [
     "https://sweepstakescasinoreviews.com/review/dexyplay",
     "https://deadspin.com/sweepstakes-casinos/reviews/dexyplay",
-    "https://dexyplay.com"
+    "https://dexyplay.com",
+    "https://sweepscasinos.us/reviews/dexyplay",
+    "https://thesweepshub.com/sweepstakes-casinos/dexyplay",
+    "https://casinoroom.com/casino/dexyplay-casino-review",
+    "https://www.clovr.com/reviews/dexyplay"
   ],
   "facts": [
     {
@@ -14,7 +18,7 @@
       "quote": "Most social casinos provide at least 1 SC to get you started. First GC Purchase Boost The final component of the welcome pack is an optional GC purchase bonus, where you can snag a 100% boost up to 500,000 Gold Coins, 30 free SC, and 10 Free Plays. That’s pretty good value, as the industry standard ",
       "source": "deadspin.com",
       "url": "https://deadspin.com/sweepstakes-casinos/reviews/dexyplay",
-      "fetchedAt": "2026-12-07T12:29:05.828Z",
+      "fetchedAt": "2026-12-08T12:17:26.167Z",
       "viaOperatorDomain": false
     },
     {
@@ -23,7 +27,7 @@
       "quote": "Buying Gold Coins and redeeming SC winnings at Dexyplay Next in this Dexyplay review, it’s time to find out more about purchasing GC packages and redeeming SC. For the time being, you can only buy GC bundles with PayPal or a Visa or Mastercard debit card.",
       "source": "deadspin.com",
       "url": "https://deadspin.com/sweepstakes-casinos/reviews/dexyplay",
-      "fetchedAt": "2026-12-07T12:29:05.829Z",
+      "fetchedAt": "2026-12-08T12:17:26.168Z",
       "viaOperatorDomain": false
     },
     {
@@ -32,7 +36,7 @@
       "quote": "The minimum redemption amount for all payment methods is 100 SC",
       "source": "deadspin.com",
       "url": "https://deadspin.com/sweepstakes-casinos/reviews/dexyplay",
-      "fetchedAt": "2026-12-07T12:29:05.829Z",
+      "fetchedAt": "2026-12-08T12:17:26.168Z",
       "viaOperatorDomain": false
     },
     {
@@ -41,7 +45,556 @@
       "quote": "25 SC FREE and 250K GC Sign Up Bonus + 1 SC and 10K GC For Life Our Favorite",
       "source": "deadspin.com",
       "url": "https://deadspin.com/sweepstakes-casinos/reviews/dexyplay",
-      "fetchedAt": "2026-12-07T12:29:05.829Z",
+      "fetchedAt": "2026-12-08T12:17:26.168Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "300,000 GC + 24 SC",
+      "quote": "300,000 GC + 24 SC for $11.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,500,000 GC + 30 SC",
+      "quote": "1,500,000 GC + 30 SC for $9.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "40,000 GC + 40 SC",
+      "quote": "40,000 GC + 40 SC + 40 Spins for $15.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "100,000 GC + 20 SC",
+      "quote": "100,000 GC + 20 SC for $9.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,250,000 GC + 60 SC",
+      "quote": "1,250,000 GC + 60 SC for $29.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "42,000 GC + 22 SC",
+      "quote": "42,000 GC + 22 SC + 1 FS for $19.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "750,000 GC + 40 SC",
+      "quote": "750,000 GC + 40 SC for $19.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "900,000 GC + 60 SC",
+      "quote": "900,000 GC + 60 SC for $29.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "7,500 GC + 75 SC",
+      "quote": "7,500 GC + 75 SC for $24.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "875,000 GC + 50 SC",
+      "quote": "875,000 GC + 50 SC for $24.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "75,000 GC + 25 SC",
+      "quote": "75,000 GC + 25 SC for $9.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "400,000 GC + 40 SC",
+      "quote": "400,000 GC + 40 SC for $19.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "450,000 GC + 15.75 SC",
+      "quote": "450,000 GC + 15.75 SC for $15",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "300,000 GC + 25 SC",
+      "quote": "300,000 GC + 25 SC for $15",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "400,000 GC + 60 SC",
+      "quote": "400,000 GC + 60 SC for $34.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "112,000 GC + 65 SC",
+      "quote": "112,000 GC + 65 SC + Infinity Wheel for $20",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "5,500 GC + 55 SC",
+      "quote": "5,500 GC + 55 SC for $19.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "2,500,000 GC + 40 SC",
+      "quote": "2,500,000 GC + 40 SC for $24.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "50,000 GC + 40 SC",
+      "quote": "50,000 GC + 40 SC for $19.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "75,000 GC + 75 SC",
+      "quote": "75,000 GC + 75 SC for $49.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "10,000 GC + 30 SC",
+      "quote": "10,000 GC + 30 SC for $9.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "250,000 GC + 25 SC",
+      "quote": "250,000 GC + 25 SC for $9.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "150,000 GC + 15 SC",
+      "quote": "150,000 GC + 15 SC for $4.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "220,000 GC + 22 SC",
+      "quote": "220,000 GC + 22 SC for $9.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "10,000,000 GC + 30 SC",
+      "quote": "10,000,000 GC + 30 SC for $10",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "650,000 GC + 65 SC",
+      "quote": "650,000 GC + 65 SC for $23.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "200,000 GC + 20 SC",
+      "quote": "200,000 GC + 20 Free SC Spins",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,750,000 GC + 70 SC",
+      "quote": "1,750,000 GC + 70 SC for $19.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,250,000 GC + 50 SC",
+      "quote": "1,250,000 GC + 50 SC for $24.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "70,000 GC + 60 SC",
+      "quote": "70,000 GC + 60 SC for $19.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "33,333 GC + 22 SC",
+      "quote": "33,333 GC + 22 SC + 11 Free Spins for $9.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "125,000 GC + 50 SC",
+      "quote": "125,000 GC + 50 SC for $24.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,050,000 GC + 60 SC",
+      "quote": "1,050,000 GC + 60 SC for $29.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "20,000 GC + 20 SC",
+      "quote": "20,000 GC + 20 SC for $9.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "300,000 GC + 30 SC",
+      "quote": "300,000 GC + 30 SC for $10",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "120,000 GC + 12 SC",
+      "quote": "120,000 GC + 12 SC + 20 FS",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "500,000 GC + 50 SC",
+      "quote": "500,000 GC + 50 SC + 50 FS for $19.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "735,000 GC + 68 SC",
+      "quote": "735,000 GC + 68 SC for $29.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "60,000 GC + 30 SC",
+      "quote": "60,000 GC + 30 SC for $9.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "60,000 GC + 40 SC",
+      "quote": "60,000 GC + 40 SC for $20",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "80,000 GC + 40 SC",
+      "quote": "80,000 GC + 40 SC for $19.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "250,000 GC + 50 SC",
+      "quote": "250,000 GC + 50 SC for $25",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "700 GC + 55 SC",
+      "quote": "700 GC + 55 SC for $29.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,000,000 GC + 30 SC",
+      "quote": "1,000,000 GC + 30 SC for $9.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "50,000 GC + 0.2 SC",
+      "quote": "50,000 GC + 0.2 SC Daily",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "900,000 GC + 50 SC",
+      "quote": "900,000 GC + 50 SC for $24.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "120,000 GC + 60 SC",
+      "quote": "120,000 GC + 60 SC for $29.99",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.085Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "65 SC",
+      "quote": "The daily login bonus builds progressively over 7 consecutive days and can total up to 65 SC.",
+      "source": "sweepscasinos.us",
+      "url": "https://sweepscasinos.us/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:33.086Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "Minor Issues Signup pays only 1 SC under the rules Redemption limits are tight: 25 SC minimum, $100 per day and one request every 5 days.",
+      "source": "thesweepshub.com",
+      "url": "https://thesweepshub.com/sweepstakes-casinos/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:36.133Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "300,000 GC + 24 SC",
+      "quote": "Players who care most about getting paid should look at McLuck instead. DexyPlay promo code and current bonus terms Exclusive Welcome Pack 300,000 GC + 24 FREE SC + for only $11.99 250,000 GC upon Sign-up Growing Rewards Daily Level Up Rewards up to 20% Referral Bonus PLAY NOW Terms 18+ DexyPlay Cas",
+      "source": "casinoroom.com",
+      "url": "https://casinoroom.com/casino/dexyplay-casino-review",
+      "fetchedAt": "2026-12-08T12:17:39.677Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "That makes mail-in entry the only uncapped free route in the text we read. Exclusive Welcome Pack 300,000 GC + 24 FREE SC + for only $11.99 250,000 GC upon Sign-up Growing Rewards Daily Level Up Rewards up to 20% Referral Bonus PLAY NOW Terms 18+ How DexyPlay Redemptions Work DexyPlay’s minimum rede",
+      "source": "casinoroom.com",
+      "url": "https://casinoroom.com/casino/dexyplay-casino-review",
+      "fetchedAt": "2026-12-08T12:17:39.677Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "min_redemption",
+      "value": "25 SC",
+      "quote": "That makes mail-in entry the only uncapped free route in the text we read. Exclusive Welcome Pack 300,000 GC + 24 FREE SC + for only $11.99 250,000 GC upon Sign-up Growing Rewards Daily Level Up Rewards up to 20% Referral Bonus PLAY NOW Terms 18+ How DexyPlay Redemptions Work DexyPlay’s minimum rede",
+      "source": "casinoroom.com",
+      "url": "https://casinoroom.com/casino/dexyplay-casino-review",
+      "fetchedAt": "2026-12-08T12:17:39.677Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "payout_speed",
+      "value": "30 days",
+      "quote": "You can opt out within 30 days by emailing support with the subject OPT-OUT. DexyPlay Complaint Record We found no structured DexyPlay complaint record on the major complaint platforms in September 2026.",
+      "source": "casinoroom.com",
+      "url": "https://casinoroom.com/casino/dexyplay-casino-review",
+      "fetchedAt": "2026-12-08T12:17:39.678Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "75 SC",
+      "quote": "The trade-off is a 75 SC cash minimum and a smaller lobby. High 5 gives 3 SC on sign-up, three times DexyPlay’s free SC, and scores 6.7.",
+      "source": "casinoroom.com",
+      "url": "https://casinoroom.com/casino/dexyplay-casino-review",
+      "fetchedAt": "2026-12-08T12:17:39.678Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "300,000 GC + 24 SC",
+      "quote": "300,000 GC + 24 FREE SC",
+      "source": "clovr.com",
+      "url": "https://www.clovr.com/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:43.374Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "min_redemption",
+      "value": "25 SC",
+      "quote": "DexyPlay pays $1.00 for each Super Coin you redeem, from a minimum of 25 SC.",
+      "source": "clovr.com",
+      "url": "https://www.clovr.com/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:43.374Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "Metric DexyPlay Mega Bonanza VegasWay Clovr Sweeps Score 4.9 7.0 4.9 Free SC on sign-up 1 SC Up to 3.55 over 3 days 1 SC Minimum redemption 25 SC 50 SC for cash; 10 SC for gift cards 100 SC Redemption time (rules) Up to 30 days Up to 10 days Up to 30 days Daily redemption limit Usually $100 May be l",
+      "source": "clovr.com",
+      "url": "https://www.clovr.com/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:43.374Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "payout_speed",
+      "value": "30 days",
+      "quote": "Metric DexyPlay Mega Bonanza VegasWay Clovr Sweeps Score 4.9 7.0 4.9 Free SC on sign-up 1 SC Up to 3.55 over 3 days 1 SC Minimum redemption 25 SC 50 SC for cash; 10 SC for gift cards 100 SC Redemption time (rules) Up to 30 days Up to 10 days Up to 30 days Daily redemption limit Usually $100 May be l",
+      "source": "clovr.com",
+      "url": "https://www.clovr.com/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:43.374Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "method",
+      "value": "gift card",
+      "quote": "Metric DexyPlay Mega Bonanza VegasWay Clovr Sweeps Score 4.9 7.0 4.9 Free SC on sign-up 1 SC Up to 3.55 over 3 days 1 SC Minimum redemption 25 SC 50 SC for cash; 10 SC for gift cards 100 SC Redemption time (rules) Up to 30 days Up to 10 days Up to 30 days Daily redemption limit Usually $100 May be l",
+      "source": "clovr.com",
+      "url": "https://www.clovr.com/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:43.374Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "20 SC",
+      "quote": "Referral Bonus: 900K GC + 20 SC",
+      "source": "clovr.com",
+      "url": "https://www.clovr.com/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:43.375Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "9,000 GC + 25 SC",
+      "quote": "Referral Bonus: 9,000 GC + 25 SC",
+      "source": "clovr.com",
+      "url": "https://www.clovr.com/reviews/dexyplay",
+      "fetchedAt": "2026-12-08T12:17:43.375Z",
       "viaOperatorDomain": false
     }
   ]

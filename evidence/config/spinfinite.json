@@ -1,4 +1,10 @@
 {
   "entry": "https://spinfinite.com/",
-  "confirmEntry": true
+  "confirmEntry": true,
+  "extraSources": [
+    "https://www.spinfinite.com/help/play-rules/",
+    "https://next.io/sweepstakes-casinos-us/spinfinite/redemptions/",
+    "https://www.lineups.com/sweepstakes-casinos/spinfinite/",
+    "https://www.casinomeister.com/sweepstakes/reviews/spinfinite-casino/"
+  ]
 }

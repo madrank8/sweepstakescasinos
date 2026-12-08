@@ -2,17 +2,571 @@
   "slug": "hello-millions",
   "brandName": "Hello Millions",
   "domain": "hellomillions.com",
-  "generatedAt": "2026-12-07T12:19:02.548Z",
+  "generatedAt": "2026-12-07T16:33:13.503Z",
   "counts": {
-    "reddit": 0,
+    "reddit": 47,
     "trustpilot": 25
   },
   "reportedHoursToPayout": {
-    "median": null,
-    "n": 0,
-    "values": []
+    "median": 72,
+    "n": 33,
+    "values": [
+      2,
+      2,
+      48,
+      72,
+      240,
+      72,
+      72,
+      720,
+      72,
+      720,
+      72,
+      120,
+      200,
+      200,
+      24,
+      200,
+      200,
+      24,
+      72,
+      72,
+      72,
+      168,
+      24,
+      0.1,
+      96,
+      96,
+      24,
+      2,
+      48,
+      24,
+      360,
+      360,
+      0.5
+    ]
   },
   "items": [
+    {
+      "source": "reddit-post",
+      "subreddit": "DailyCashList",
+      "title": "B Two Operations casinos are scam. Social media contest link they send..40 times..1 time it worked. 40 times 20sc added to my account. 1 time I cashed out?!? What can be done ??",
+      "created": "2026-08-01",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1vc8ek9/b_two_operations_casinos_are_scam_social_media/",
+      "score": 5,
+      "text": "Im so sick of mcluck. Spinblitz. Hello Millions. Playfame. Jackpota. Mega Bonanza.. B Two Operations casinos.. wasting my time. They intentionally send out bad links. Wait 2 hours on average to get it added to my account. To lose fast... Not even a bonus. In 20 cent spins. 40 times!! So 800 sc. I maybe triggered a dozen bonuses. After I waited on live chat to get winnings added. They were told in April the links don't work. It's crazy. I have a background in law and just wondering if anyone else has had issues with them? I initially liked them. A couple years ago. Now it's like they're a scam casino. Anyone who's had issues with them, please let me know. I know it's not just me ..any ideas on suggestions on how to handle this? This week was final straw. 6 contest wins. 6 links that didn't work. 6 times 20sc was added manually and 6 times I lost it without triggering a bonus. 30 times before were spread out .. this is just too much. Too blatant. I feel like something should be done.",
+      "hours": [
+        2
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "SweepstakeSideHustle",
+      "title": "Got banned from PlayFame",
+      "created": "2026-07-30",
+      "url": "https://www.reddit.com/r/SweepstakeSideHustle/comments/1vb9rze/got_banned_from_playfame/",
+      "score": 5,
+      "text": "Also Hello Millions, Mr. Luck, and Spin Blitz. All owed by B-Two Operations Limited. I had no idea they were all the same company lol. I All these places had stupid sales so I loaded up and went on an absolute banger grinding on low stakes roulette, high RTP games, and collected all the promotions along the way. Came out 2.4k ahead before they banned me. I guess except a ban if you're a winning player?",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "onlinegambling",
+      "title": "HELLO MILLIONS SCAM",
+      "created": "2026-08-16",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1vq3v61/hello_millions_scam/",
+      "score": 4,
+      "text": "I discovered this site last night, put in $200 as a first time promo. Played for hours and just when I almost lost it all I hit a bonus and came out up about 30 bucks. I decided I would withdraw to see how smooth that process is, and bam 2 hours later my account is banned and I have no access to my money. Any advice on how to proceed? Chargeback? UPDATE: I was told they closed the account and they would not provide a reason, just that they can close an account at their discretion, they also wont provide a refund. What a scam take my 200$ and two hours later account closed with no reasoning.",
+      "hours": [
+        2
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "onlinegambling",
+      "title": "Got banned from PlayFame",
+      "created": "2026-07-30",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1vb9oyr/got_banned_from_playfame/",
+      "score": 4,
+      "text": "Also Hello Millions, Mr. Luck, and Spin Blitz. All owed by B-Two Operations Limited. I had no idea they were all the same company lol. I All these places had stupid sales so I loaded up and went on an absolute banger grinding on low stakes roulette, high RTP games, and collected all the promotions along the way. Came out 2.4k ahead before they banned me. I guess except a ban if you're a winning player?",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "PredictionMarkets",
+      "title": "LuckyStake is shutting down!",
+      "created": "2026-08-14",
+      "url": "https://www.reddit.com/r/PredictionMarkets/comments/1vo3zrq/luckystake_is_shutting_down/",
+      "score": 3,
+      "text": "Gameplay and Gold Coin purchases stop on **August 14**, and any Sweeps Coin redemption requests need to be submitted by **August 20**. If you get your request in before that deadline, it can still be processed afterward, but it'll be subject to verification and the platform's usual requirements — so if you haven't finished KYC/account verification, do that now before you try to cash out. This one stings a bit more for players who came over from SweepNext, since LuckyStake absorbed a chunk of that operator's user base earlier this year after SweepNext wound down. For some of you, that's two shutdowns in under a year. LuckyStake joins a fairly long list of recent closures, SweepNext, LuckyStars, Turbo Stakes Casino, Gold Treasure Casino, Betty Sweeps, Mega Frenzy, Vegas Coins, Kickr, GummyPlay, and Starlight Casino have all shut down or exited markets recently, as states like Indiana, Iowa, Minnesota, Maryland, and Virginia tighten enforcement on dual-currency sweepstakes models. If you'",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "slots",
+      "title": "LuckyStake is shutting down!",
+      "created": "2026-08-14",
+      "url": "https://www.reddit.com/r/slots/comments/1vo3zhd/luckystake_is_shutting_down/",
+      "score": 3,
+      "text": "Gameplay and Gold Coin purchases stop on **August 14**, and any Sweeps Coin redemption requests need to be submitted by **August 20**. If you get your request in before that deadline, it can still be processed afterward, but it'll be subject to verification and the platform's usual requirements — so if you haven't finished KYC/account verification, do that now before you try to cash out. This one stings a bit more for players who came over from SweepNext, since LuckyStake absorbed a chunk of that operator's user base earlier this year after SweepNext wound down. For some of you, that's two shutdowns in under a year. LuckyStake joins a fairly long list of recent closures, SweepNext, LuckyStars, Turbo Stakes Casino, Gold Treasure Casino, Betty Sweeps, Mega Frenzy, Vegas Coins, Kickr, GummyPlay, and Starlight Casino have all shut down or exited markets recently, as states like Indiana, Iowa, Minnesota, Maryland, and Virginia tighten enforcement on dual-currency sweepstakes models. If you'",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "DailyCashList",
+      "title": "Hello Millions redemption?",
+      "created": "2026-08-03",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1veci2p/hello_millions_redemption/",
+      "score": 3,
+      "text": "I made my first redemption with hello millions and it already shows it is processing. How long after that will it be in my bank account? Thank you! Also love their site and great game selection!! Here's my link below if anyone hasnt signed up yet. Its the sister site to card crush, mcluck, and those sites. https://www.hellomillions.com/lp/raf?r=0bfce5e6%2F840434077 Edit : I have received it, so it was less than a full day to receive the redemption.",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "CrownCoinsOfficial",
+      "title": "Looking for sweeps casinos that pay out fast — tired of waiting weeks",
+      "created": "2026-07-28",
+      "url": "https://www.reddit.com/r/CrownCoinsOfficial/comments/1v9dcyv/looking_for_sweeps_casinos_that_pay_out_fast/",
+      "score": 3,
+      "text": "Anyone have solid recommendations for online sweepstakes casinos with quick redemption times? I’ve tried CC, McLuck, Zula, SpinPals, and Hello Millions, but the payout wait times are killing me. Looking for something similar (slots-focused) that processes redemptions faster — ideally 24hrs, not weeks. Bonus points if you’ve got a referral code to drop, always down to try something new. Thanks in advance!",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "Hello_Millions",
+      "title": "comment by u/Traditional_Kiwi8562",
+      "created": "2026-08-15",
+      "url": "https://www.reddit.com/r/Hello_Millions/comments/1vpb46e/teleport_or_fly_how_would_you_get_to_your_summer/p3xj1gb/",
+      "score": 2,
+      "text": "Id go to puertorico and see my dad's family i haven't seen them since his wake when I was 3 but then id go to Cali get alot of ummm herbs come back to Florida after maybe going inna bank legally lol and spinning on hello millions everything while smoking",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "Hello_Millions",
+      "title": "comment by u/Beautiful-Part-6165",
+      "created": "2026-08-13",
+      "url": "https://www.reddit.com/r/Hello_Millions/comments/1vn1f98/hello_millions/p3id4pd/",
+      "score": 2,
+      "text": "Never not one time. Hello millions is the most legit sweepstakes casino out there and I've played them all and redeemed on all of them. No matter what the amount my redemption is there less than 24 hours. Their games played great and their customer service is good. Not one bad thing to say about this company",
+      "hours": [
+        24
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "SweepstakesReviews_US",
+      "title": "Sweepstakes Social Casinos – Fall 2026 No Deposit List (28 Sites, Free SC & Promo Codes + Tips)",
+      "created": "2026-10-10",
+      "url": "https://www.reddit.com/r/SweepstakesReviews_US/comments/1x2mv5g/sweepstakes_social_casinos_fall_2026_no_deposit/",
+      "score": 1,
+      "text": "Fall update: every sweeps casino worth joining right now, plus how to turn free SC into actual redemptions. # Tips & tricks \\* **Claim daily.** Bonuses reset every 24h and streaks break if you miss a day. 0.3 SC/day across 5 sites ≈ 45 SC/month. \\* **Log in for drops.** Wheels, scratch cards and timers only pay if you show up. \\* **Use mail-in (AMOE).** Free SC by post. Follow the rules exactly. Best now: AceBet 7.5 SC, LuckyZino 5 SC, Mrs. Maple 2 SC. \\* **Do KYC on day one.** It takes 24–72h, and nothing redeems until it's done. \\* **Play SC on 96%+ RTP slots.** Test games and chase jackpots with GC. \\* **Redeem at the minimum.** \"One more spin\" is how balances hit zero. **Why smaller can be better:** 2 SC with 1x playthrough and a 10 SC minimum beats 10 SC with 3x playthrough, a 100 SC minimum and a 7-day expiry. Always check the rules, not the banner. # Fall 2026 list (no deposit, no code needed) We picked these for verified fast payouts, clean terms and working mail-in. Offers cha",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "GetPaidToPlay",
+      "title": "Gemsloot support asked me to send Solana (SOL) to clear a negative wall balance. Is this normal or a major red flag?",
+      "created": "2026-10-03",
+      "url": "https://www.reddit.com/r/GetPaidToPlay/comments/1wwxkfa/gemsloot_support_asked_me_to_send_solana_sol_to/",
+      "score": 1,
+      "text": "Hey everyone, looking for some advice from experienced offer grinders on a weird support interaction. I currently have a **$210 SoFi offer pending** on Gemsloot (clearing around Oct 15). However, RevU recently issued two retroactive chargebacks for WOW Vegas and Hello Millions, leaving my dashboard at **-$67.21**. I submitted full bank statement proof of completion to support. They replied with this: https://preview.redd.it/7x5m3z90dbth1.png?width=572&format=png&auto=webp&s=35f3fed2a3a45388ac921832ba04b84992afb8f5 I’ve never had a legitimate GPT site ask for external crypto transfers to settle an ad wall tracking dispute. 1. Is this a known scam or a rogue support agent trying to pocket crypto on the side? 2. If I don't pay, will Gemsloot's automated system swallow my incoming $210 SoFi payout to cover the negative balance on Oct 15? I already emailed their official corporate address to verify, but wanted to see if anyone else has run into this. Thanks!",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "DailyCashList",
+      "title": "Class Action Lawsuit Settlements Against McLuck, SpinBlitz, HelloMillions, PlayFame",
+      "created": "2026-09-25",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1wpqe6a/class_action_lawsuit_settlements_against_mcluck/",
+      "score": 1,
+      "text": "Just got the email today. We won! They have agreed to settle!! Check your emails FYI I used these sites in 2025 and my debit card was used for hundreds of fraudulent charges. I know they recently took away their daily bonus, which sucks, but it doesnt matter since no one should be using these fake casinos anyway. Scammers!!! \" Dear REDACTED, Milberg PLLC is pleased to announce that you have received a settlement offer in your McLuck, Hello Millions, Play Fame, and/or Spin Blitz **(“B-Two”)** case. To claim your settlement,\"",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "ClassActionSettlement",
+      "title": "Mass arbitration vs Online Casino",
+      "created": "2026-09-07",
+      "url": "https://www.reddit.com/r/ClassActionSettlement/comments/1w9drhy/mass_arbitration_vs_online_casino/",
+      "score": 1,
+      "text": "Hello! I am wondering what peoples thoughts are on a mass arbitration case with Bryson Harris against B2 Limited (Hello millions etc) and what potential payouts could look like per person or percentages? Some comparable online gambling cases go off total spend and not losses and some go off losses as a recovery point. Our case specifically states they are going after the company for “pixel tracking” but the goal is to recover losses plus additional compensation under law. When they asked for documentation they stated they only wanted records showing money spend on the site in the last two years and did not ask for losses. Do you think they will try to recover aa percentage of total spend? Or a percentage of losses plus special damages maybe? Im really not sure what to expect and there are several online casino lawsuits that have settled with 25-30%+ of total spend per claim based on spend, and then some recoveries based strictly off losses. They stated mediation went very well and that",
+      "hours": [
+        1440
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "BonusBandit",
+      "title": "Is Hello Millions legit? $819 delivered across 3 tests (Aug. 2026)",
+      "created": "2026-09-01",
+      "url": "https://www.reddit.com/r/BonusBandit/comments/1w4tjte/is_hello_millions_legit_819_delivered_across_3/",
+      "score": 1,
+      "text": "[removed]",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "onlinegambling",
+      "title": "Hello millions",
+      "created": "2026-08-17",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1vr28dz/hello_millions/",
+      "score": 1,
+      "text": "How long is hello Millions taking to approve redemptions?",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "Hello_Millions",
+      "title": "HELLO MILLIONS SCAM",
+      "created": "2026-08-16",
+      "url": "https://www.reddit.com/r/Hello_Millions/comments/1vq3ui1/hello_millions_scam/",
+      "score": 1,
+      "text": "[removed]",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "SweepstakeSharks",
+      "title": "LuckyStake is shutting down!",
+      "created": "2026-08-14",
+      "url": "https://www.reddit.com/r/SweepstakeSharks/comments/1vo3y10/luckystake_is_shutting_down/",
+      "score": 1,
+      "text": "LuckyStake is shutting down! Gameplay and Gold Coin purchases stop on **August 14**, and any Sweeps Coin redemption requests need to be submitted by **August 20**. If you get your request in before that deadline, it can still be processed afterward, but it'll be subject to verification and the platform's usual requirements — so if you haven't finished KYC/account verification, do that now before you try to cash out. This one stings a bit more for players who came over from SweepNext, since LuckyStake absorbed a chunk of that operator's user base earlier this year after SweepNext wound down. For some of you, that's two shutdowns in under a year. LuckyStake joins a fairly long list of recent closures, SweepNext, LuckyStars, Turbo Stakes Casino, Gold Treasure Casino, Betty Sweeps, Mega Frenzy, Vegas Coins, Kickr, GummyPlay, and Starlight Casino have all shut down or exited markets recently, as states like Indiana, Iowa, Minnesota, Maryland, and Virginia tighten enforcement on dual-currenc",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "SweepstakeRedemptions",
+      "title": "Withdrawal Method Deep Dive: Crypto vs. Bank Transfer vs. Gift Cards",
+      "created": "2026-07-30",
+      "url": "https://www.reddit.com/r/SweepstakeRedemptions/comments/1vapvfl/withdrawal_method_deep_dive_crypto_vs_bank/",
+      "score": 1,
+      "text": "Hello gang, One thing we don't see discussed enough is **which withdrawal method people actually prefer**. Everyone wants the fastest cashout, but speed isn't the only factor. Convenience, fees, minimum redemption amounts, and security can all make a big difference. Here's a quick comparison: |**Method**|**Speed**|**Fees**|**Best For**| |:-|:-|:-|:-| |Crypto|15 mins–24 hrs|Network fees|Fastest cashouts| |Gift Cards|1–2 days|None|Small, hassle-free redemptions| |E-Wallets|1–3 days|None|Good balance of speed and convenience| |Bank Transfer|2–10 days|Usually none|Larger withdrawals| Some operators also stand out depending on what you're looking for: |**Looking For**|**Good Options**| |:-|:-| |Fast Crypto|Stake us, SpeedSweeps, Rich Sweeps| |Gift Cards|McLuck, Hello Millions, RealPrize| |E-Wallets|Rolla, WOW Vegas, Crown Coins| |Bank Transfers|PlayFame, Moonspin| A few tips if you're redeeming for the first time: * Complete KYC before requesting a payout. * Add a backup withdrawal method t",
+      "hours": [
+        48,
+        72,
+        240
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "SweepstakesChurning",
+      "title": "First day results and referral links",
+      "created": "2026-07-26",
+      "url": "https://www.reddit.com/r/SweepstakesChurning/comments/1v7hcqv/first_day_results_and_referral_links/",
+      "score": 1,
+      "text": "Lonestarcasion - only bought packages with freebies 25% or more. Only played Plinko (look for highest RTP) https://lonestarcasino.com/refer/3080855 Chiptowin - only played plinko XY https://chipnwin.com/?earn=vgpHQypE SpinBlitz - only played Gravity Plinko https://www.spinblitz.com/lp/raf?r=30f6abb6%2F2854642802 Hello Millions - Only played Gravity Plinko https://www.hellomillions.com/lp/raf?r=be69e422%2F2864860355 Megabonanza- Only played Gravity Plinko https://www.megabonanza.com/?r=480047079 Spree- only played Plinko XY https://spree.com/?r=2432406 McLuck - Gravity Plinko https://www.mcluck.com/lp/raf?r=567d7610%2F2853249114 My total profits are $702.21. I only played until SC could be redeemed. Highest profit was Mr Luck from all the rewards and bonuses.",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "SweepstakesReviews_US",
+      "title": "Sweepstakes Casinos - Complete Sign Up Bonus Freebies List - Verified Sweep Sites",
+      "created": "2026-07-26",
+      "url": "https://www.reddit.com/r/SweepstakesReviews_US/comments/1v6xj0u/sweepstakes_casinos_complete_sign_up_bonus/",
+      "score": 1,
+      "text": "SWEEPSTAKES CASINOS — SIGN-UP BONUS FREEBIES LIST (25+ VERIFIED SITES) Free SC & GC at Legit USA Sweepstakes Casinos in Summer 2026 Last Updated: July 26, 2026 \\[CHECK\\] 25+ verified sweepstakes casinos tested for speed & payouts \\[CHECK\\] Sign-up bonuses from 10,000 GC up to 550,000 GC + free SC \\[CHECK\\] No deposit required — claim full bonus for free \\[CHECK\\] Fast payouts: 48-72 hours from verified players \\[CHECK\\] Daily free SC via wheels, login streaks, social drops \\[CHECK\\] Legal in most US states (48+) Since offers often change you can check https://sweepstakescasinoslist.com https://sweepstakescasinopromo.codes for latest deals, updated every week... \\--- TOP 3 July SIGN-UP BONUSES \\#1 LUCKY BUNNY — Rating: 4.9/5 550,000 FC + 5 Free Sweeps Coins | No Deposit 6,000+ games | 12-tier VIP | Daily SC wheel \\#2 ROLLA CASINO — Rating: 5.0/5 500,000 GC + 10 Free SC + $10 Coin Pack | No Deposit Fastest claim (under 60 sec) | Daily credits | VIP included \\#3 COINSBACK — Rating: 4.9/5 ",
+      "hours": [
+        72,
+        72,
+        720,
+        72,
+        720,
+        72,
+        120
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "ChoiceMirror",
+      "title": "SweepsPulse guide to best sweepstakes casinos",
+      "created": "2026-07-22",
+      "url": "https://www.reddit.com/r/ChoiceMirror/comments/1v3nz4j/sweepspulse_guide_to_best_sweepstakes_casinos/",
+      "score": 1,
+      "text": "When I started looking for the best sweepstakes casinos a few months ago, I quickly realized how much noise there is in this space. Between operator ads, affiliate pages that rank their own partners, and Reddit threads full of conflicting opinions, it was hard to separate useful information from marketing. That is when I came across the SweepsPulse guide to best sweepstakes casinos. The site claims to have tested over 180 sweepstakes casinos and spent more than 200 hours checking welcome offers, KYC verification, payout speed, RTP, mobile experience, and game count. That level of detail was exactly what I needed as someone who wanted a practical, hands-on breakdown rather than a generic list. I spent a few evenings reading through the SweepsPulse guide to best sweepstakes casinos, and the first thing that stood out was how the review process is structured. The site says it starts with corporate structure and legal compliance before any gameplay testing. That means they verify whether a",
+      "hours": [
+        200
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "PickChoiceSpot",
+      "title": "SweepsPulse vs Lineups: what to compare",
+      "created": "2026-07-21",
+      "url": "https://www.reddit.com/r/PickChoiceSpot/comments/1v2fjue/sweepspulse_vs_lineups_what_to_compare/",
+      "score": 1,
+      "text": "If you are trying to decide between SweepsPulse and Lineups as your go-to source for sweepstakes casino information, the question is really about what kind of detail and focus you need. Both sites cover the sweepstakes casino space, but they take noticeably different approaches. SweepsPulse positions itself as a specialized review hub built entirely around sweepstakes and social casinos, with a hands-on testing philosophy that claims no paid reviews. Lineups, on the other hand, has a broader editorial scope that includes sports betting, fantasy sports, and general gambling content, with sweepstakes casinos being one of several verticals. That difference in focus affects everything from the depth of the reviews to the frequency of updates and the types of guides you will find. For anyone serious about comparing sweepstakes casinos, understanding these differences matters because the accuracy of terms, bonus structures, and redemption rules can vary widely between operators. SweepsPulse ",
+      "hours": [
+        200,
+        24
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "ChoiceCircle",
+      "title": "SweepsPulse vs Legal Sports Report: what to compare",
+      "created": "2026-07-21",
+      "url": "https://www.reddit.com/r/ChoiceCircle/comments/1v29lqf/sweepspulse_vs_legal_sports_report_what_to_compare/",
+      "score": 1,
+      "text": "If you are researching sweepstakes casino review sites, two names you will run into are SweepsPulse and Legal Sports Report. Both cover the iGaming space, but they serve different audiences. Legal Sports Report is a well-known outlet for sports betting news, legalization updates, and general gambling industry coverage. SweepsPulse, on the other hand, is a dedicated sweepstakes casino review hub that focuses solely on social casinos, sweeps coins, gold coins, free SC offers, and the legal gray area that surrounds these platforms. The question of which one to use depends on what you are after. If you want deep dives into specific sweepstakes casinos, hands-on testing of KYC processes, redemption speeds, and game libraries, SweepsPulse is the better fit. If you want broader industry news that includes sweepstakes as a side topic, Legal Sports Report has value. But for a player who wants to compare sign-up bonuses, verify whether a casino accepts PayPal or Apple Pay, or check if a new site",
+      "hours": [
+        200
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "ValueTalkWorld",
+      "title": "SweepsPulse vs Techopedia for sweeps reviews",
+      "created": "2026-07-20",
+      "url": "https://www.reddit.com/r/ValueTalkWorld/comments/1v1wfz3/sweepspulse_vs_techopedia_for_sweeps_reviews/",
+      "score": 1,
+      "text": "If you are looking for sweepstakes casino reviews, you have probably run into SweepsPulse and Techopedia as two options. Both claim to cover the space, but they serve different purposes. SweepsPulse is a dedicated sweepstakes casino review site that has tested over 180 platforms and logged more than 200 hours verifying welcome offers, KYC processes, payout speeds, RTP, mobile experience, and game counts. Techopedia is a general technology and gambling news site that also publishes sweepstakes casino content, but its focus is much broader. This distinction matters when you are trying to decide between the two for reliable sweeps reviews. SweepsPulse explicitly states on its homepage that it provides hands-on-only reviews with no paid reviews. Its review process starts with corporate structure and legal compliance, then moves to no-purchase-necessary rules, restricted-state availability, and third-party fairness testing like iTech Labs or GLI checks. After that comes actual gameplay test",
+      "hours": [
+        200
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "TheSweepsHub",
+      "title": "Weekly Sweeps Digest — July 13–19, 2026",
+      "created": "2026-07-20",
+      "url": "https://www.reddit.com/r/TheSweepsHub/comments/1v1nuu1/weekly_sweeps_digest_july_1319_2026/",
+      "score": 1,
+      "text": "Welcome to the weekly sweeps digest - your quick, no-frills look at the past week in the ever-changing sweepstakes casino industry: this week's standout site, the free SC worth grabbing, network news across our sites, community updates, and the latest in sweepstakes legislation. Mid-summer and the industry is moving fast in both directions — a big week for player payouts, and a big week for grade downgrades. ## ⭐ Featured Site of the Week - **[Lucky Buddha](https://sweepsguard.com/casinos/lucky-buddha)** (Grade B) — Upgraded from C this week, and it earned it: a **verified $480 payout** on Case #112 with the player confirming receipt, plus the operator claimed its SweepsGuard profile, gave us a **direct complaints contact**, and committed to engaging with player disputes. We appreciate the engagement — a direct line for disputes is a good signal about how a site runs its customer support. Dual-currency with a 1,000+ game library and a player-friendly **1x SC playthrough**. Sign-up offe",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "BrandWatchers",
+      "title": "SweepsPulse for restricted-state casino checks",
+      "created": "2026-07-20",
+      "url": "https://www.reddit.com/r/BrandWatchers/comments/1v1e4gy/sweepspulse_for_restrictedstate_casino_checks/",
+      "score": 1,
+      "text": "If you play sweepstakes casinos and live in a state where social casino rules are murky, restricted-state checks become a critical step before you even think about signing up. A lot of players in places like Washington, Idaho, Michigan, or New York quickly find that their favorite sweepstakes casino brands either block registration or disable redemptions based on geolocation. The problem is that most review sites treat state availability as an afterthought, burying it under general bonus comparisons or game library notes. That is where SweepsPulse makes a real difference for people who need practical, up-to-date information on which sweepstakes casinos actually accept players from their home state. They position their entire review process around legal compliance and restricted-state rules, which is exactly what a cautious player wants when they are researching a new sweeps casino. SweepsPulse for restricted-state casino checks works because they start their review process with corpora",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "BuyerChoicePro",
+      "title": "SweepsPulse for restricted-state casino checks",
+      "created": "2026-07-19",
+      "url": "https://www.reddit.com/r/BuyerChoicePro/comments/1v0hevy/sweepspulse_for_restrictedstate_casino_checks/",
+      "score": 1,
+      "text": "If you play sweepstakes casinos and live in a state where social casino rules are murky, restricted-state checks become a critical step before you even think about signing up. A lot of players in places like Washington, Idaho, Michigan, or New York quickly find that their favorite sweepstakes casino brands either block registration or disable redemptions based on geolocation. The problem is that most review sites treat state availability as an afterthought, burying it under general bonus comparisons or game library notes. That is where SweepsPulse makes a real difference for people who need practical, up-to-date information on which sweepstakes casinos actually accept players from their home state. They position their entire review process around legal compliance and restricted-state rules, which is exactly what a cautious player wants when they are researching a new sweeps casino. SweepsPulse for restricted-state casino checks works because they start their review process with corpora",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "SweepstakesReviews_US",
+      "title": "Sweepstakes Casinos - Bonus - Free SC - Reviews with Tips & Tricks 2026",
+      "created": "2026-07-18",
+      "url": "https://www.reddit.com/r/SweepstakesReviews_US/comments/1uzmcod/sweepstakes_casinos_bonus_free_sc_reviews_with/",
+      "score": 1,
+      "text": "Sweeps Casino Tips & Tricks: How to Actually Win More Free SC in 2026 Bonus codes, sign-up offers, and the stuff nobody tells you until you've already messed it up Got promo codes? Full list right here → https://sweepstakescasinopromo.codes Full casino rankings → https://sweepstakescasinoslist.com I've been messing around with sweeps casinos for a while now, and honestly the biggest mistake I see people make is treating every site the same way. They're not. Some pay out in 24 hours, some make you wait weeks and hope you forget. Some give you real SC on sign-up, some bury it behind a mountain of playthrough requirements you'll never clear. So before you start dropping your info into every \"free SC\" popup you see on Reddit, here's how to actually play this smart. Quick refresher if you're new: Gold Coins (GC) are just for fun, no cash value, play them however you want. Sweeps Coins (SC) are the ones that matter — you earn those free (no purchase required, ever, that's the law) and can re",
+      "hours": [
+        24,
+        72,
+        72,
+        72
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/Stock-Afternoon9863",
+      "created": "2026-09-15",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1w9rkq9/weekly_discussion_thread_sep_7sep_13/p9z6ljn/",
+      "score": 1,
+      "text": "They paid me my redemption and banned me. Heres the thing . i did it the right way. i did the switch account code to elminnate my extra accounts long before i submmited a redemption, and confirmed i was good to continue on their platform. it wasnt until i pointed out the illgeal things i got screenshotted to their sister platform Taofortune. Then they ban me across their websites Utech and A1 development. Why bc they seen the danger i was to them with the things i got. thank god Hello Millions made me start recording everything i did online with gambling. I caught so many lies and so much wrong doings they ban me instantly aftre reading the email i sent them. They then refunded all active accounts (Bc i was in the wrong) and started quoting rules and policy, TOS yadda yadda Im not innnocent but im not responsible for their faults and weaknesss such as having AI bots pretend to be \"live\" agents. Its easy to get them to admit to things if you know how to word you questions bc they are ju",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "SweepstakesChurning",
+      "title": "comment by u/throwaway2b4c",
+      "created": "2026-09-13",
+      "url": "https://www.reddit.com/r/SweepstakesChurning/comments/1wepg0c/updated_list_of_recommended_sites/p9gdbha/",
+      "score": 1,
+      "text": "Stay away from B2 sites (PlayFame, SpinBlitz, Hello Millions) they banned me for winning and are fighting the charge backs. Lonestar and RealPrize - have had a redemption out since 7/31. I feel like they are scam artists at this point",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "Referrallinks",
+      "title": "comment by u/Original-Acadia-3729",
+      "created": "2026-09-10",
+      "url": "https://www.reddit.com/r/Referrallinks/comments/1w49r4k/urgently_need_500_any_ideas_on_how_to_get_it_in_a/p906p39/",
+      "score": 1,
+      "text": "I normally play Juwa or orion. Im stuck on Juwa right now and I go directly through a person on Facebook. Been using the same person 3 years. No scam. I've also won 5000 from Playfame and the next day 2400 on Hello millions. Ive cashed out 500 , 800, 350. Spinblitz as well. Personally I lose way more on big casinos so I stay away.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "classactions",
+      "title": "comment by u/Middle_Question2312",
+      "created": "2026-09-07",
+      "url": "https://www.reddit.com/r/classactions/comments/1w9wk64/mass_arbitration_vs_online_casino/p8ejie8/",
+      "score": 1,
+      "text": "Yes so i actually signed up for pulsz, playfame, spin blitz & hello millions separately. Milberg grouped all of the b-two companies together and pulsz but itself,, so I’ll be receiving 2 settlements but yes, you would’ve had to sign up for each site separately. I also only had to provide my statements and email from each site, I don’t remember uploading bank statements & I’m not sure what my win to lose ratio was. It wasn’t listed in any of the paperwork and I’m not too sure how I’d find it on the websites. I did use multiple so really I wasn’t keeping track of what I spent lol",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "classactions",
+      "title": "comment by u/indigothecaretaker",
+      "created": "2026-09-07",
+      "url": "https://www.reddit.com/r/classactions/comments/1w9wk64/mass_arbitration_vs_online_casino/p8ei5uh/",
+      "score": 1,
+      "text": "Thats odd considering I could only sign up for hello millions but have substantial losses across mcluck, spinblitz and playfame as well and they said my case was only based on hello millions and other damages would have to be seeked separately. Did you have bank statements? You don’t know how much you spent vs loss etc? My total spend on hello millions alone is $301k and $30k losses, total B2 in general is over $100k losses and likely $600k+ spend. May have to just seek individual arbitration with a different firm.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "classactions",
+      "title": "comment by u/Middle_Question2312",
+      "created": "2026-09-07",
+      "url": "https://www.reddit.com/r/classactions/comments/1w9wk64/mass_arbitration_vs_online_casino/p8e9t65/",
+      "score": 1,
+      "text": "Also I think it depends on how many b-2 sites you played on. I played on hello millions, spinblitz & playfame. That could also determine payouts",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "skrill",
+      "title": "comment by u/KINGMITCH8961",
+      "created": "2026-09-07",
+      "url": "https://www.reddit.com/r/skrill/comments/1w9hcp3/skrill_account_restricted_whats_next/p8c6tv1/",
+      "score": 1,
+      "text": "I'm glad you gave me a heads up because I knew it was too good to be true I leave at the very least I was able to cash out at least $500 I think three on one and two on the other it's only a matter of time something that easy don't last that long we do all that work yeah it's fun but it does get a little intense from time to time and then waiting for the money only to get played or scammed SMH not to mention hello millions just played me out of $1,100 even took my $50 doordash card away from me they said I canceled the transaction but they clearly sent me a email saying it was declined tried to play me and say we don't they don't do that on their end smh",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/throwaway2b4c",
+      "created": "2026-09-05",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1w80kj5/dont_trust_mods_at_sub_rcasinofreebies/p81zex5/",
+      "score": 1,
+      "text": "Yep - I have posted twice in the Lonestar sub asking for help. They deleted my post each time. Also, avoid B2 sites (PlayFame, Hello Millions, McLuck, SpinBlitz). They banned my account and refused a 1.5k redemption request. They also are fight my disputes with the CC. https://preview.redd.it/00lh4sfi0snh1.jpeg?width=1080&format=pjpg&auto=webp&s=ed257bd71fabeef50add454cd1a5cc5ae37c8511",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/kingsoqu",
+      "created": "2026-09-02",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1w4t93y/b2_casinos_are_dead_to_meexcept_4_sb/p7bjh2g/",
+      "score": 1,
+      "text": "each of these sites when they redid their daily bonus they all gave out increadible dailys. got me a redemption from each of them never deposited. now they all pay liike a dollor for 7 days but i cant complain free 100sc from 5 sites was much needed. btw this isnt the fiirst time they turned the daily bonus down to almost no sc. hello millions turned sc off 6 months ago but for some reason they all did a revamp 1 month or so ago i hope they do it again",
+      "hours": [
+        168
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "AffiliateMarket",
+      "title": "comment by u/Cloud03032020",
+      "created": "2026-09-02",
+      "url": "https://www.reddit.com/r/AffiliateMarket/comments/1vx6vxc/starting_an_igaming_affiliate_agency_looking_for/p7at3u4/",
+      "score": 1,
+      "text": "Hey - I'm coming at this from the creator/traffic side (chasing the same kind of direct deals), so a tip that saved me time: go after the operator groups, not just single brands. One contact often covers several - e.g. Medialicious handles Pulsz/McLuck/Hello Millions, and Blazesoft's PriorityPlay covers Fortune Coins/Zula/Sportzino. Cuts your outreach down a lot. Also worth knowing the vertical's had a rough 2026 on the US regulatory side (a lot of state C&Ds and bans), so the operators still worth chasing are the ones that geo-gate to legal states and take compliance seriously. If you lock in solid operator deals, I could be a fit for your roster too - full-time gaming creator, US/UK 18-34 audience, genuine fans (not incentive traffic), platform-safe funnel. Happy to DM and compare notes either way.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "CrownCoinsOfficial",
+      "title": "comment by u/Ok-Hamster-7005",
+      "created": "2026-08-29",
+      "url": "https://www.reddit.com/r/CrownCoinsOfficial/comments/1w15fb9/avoid_crowncoins_casino_it_is_offshore_read/p6juwpp/",
+      "score": 1,
+      "text": "Favorite? Hard to say. I have stopped playing on Chumba and LuckyLand Casino and wasn't sad that the original LuckyLand shut down. Obviously, the 1st thing I care about is how often I can cash out and does it come within 24 hours. My Top 3 are Pulsz, Modo, Crown. After that, Pulsz Bingo, SpinQuest, Spin Blitz, RealPrize And the bottom of my favorite are Hello Millions and McLuck. A big reason I am willing to give my money to a site is feeling appreciated. Pulsz has the Wednesday Icon Wheel and Fri, Sat, Sun they have wheels to spins. Sure, you sometimes get discount deals and Drawing Enteries, but more often than not you get free spins or SC. Modo is going to start monthly bonuses Sept. I randomly get Click and Claim 1 or 3 SC. If you play your GC you earn Stars which can be redeemed for SC. It's 500 stars for 5 SC and I have redeemed 6500 stars over the last few months. Crown does a monthly bonus. On Sun they give 3 SC. They do give a lot a 1 SC throughout the week.",
+      "hours": [
+        24
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "Casino",
+      "title": "comment by u/Suspicious_Nerve_744",
+      "created": "2026-08-29",
+      "url": "https://www.reddit.com/r/Casino/comments/1w11xx3/after_using_both_a_bitcoin_casino_and_a_fiat_site/p6j2pko/",
+      "score": 1,
+      "text": "I think it just depends on the site. Won $9000 on casinoextreme.eu which is crypto and apparently I wasn’t allowed to bet more than $20 for the coupon I had used BUT I was buying the feature and the amount was still under $20 technically but they confiscated my money. Bigshotgames I had won a little over a thousand and I put the redemption in on Aug 10th and still haven’t seen a penny!!! Had me do kyc twice Today I played titantreasure.com and won $7000 played it down to $5000 then cashed out. Did verification (10 min) and had the $5000 in my account in under an hour. https://titantreasure.com/ref/player444521 That’s my referral if anyone is interested. I have also won big on hello millions and crown coins I always try to buy the features",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/LetsGetWeirdd33",
+      "created": "2026-08-27",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1vzpw7n/avoid_these_casinos/p693a5o/",
+      "score": 1,
+      "text": "Crypto redemptions are basically instant and stake is my top preferred but shuffle is a great site as well but they are around $10 more to cash out. I prefer crypto sent to my PayPal and I use litecoin since it's only a penny to send the crypto verses bitcoin being around $0.50. But I have never redeemed any type of crypto to anything other than PayPal so I don't know if any other wallet is faster than around 5 minutes. Then you can tell PayPal you want to sell your crypto and they will immediately place the cash amount for them into your checking balance. You dont have to wait for the crypto to sell for them to get the cash amount available. Now i read through comments on this and i was originally commenting whats typed under this to some of your comments but figured i might as well just do one comment for the whole thing instead of individual ones to your comments on here. Realprize took one week exactly for me using skrill to redeem. Until I tierd up using gold coins on 12 masks of ",
+      "hours": [
+        0.1,
+        96,
+        96,
+        24
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "SweepstakeSideHustle",
+      "title": "comment by u/throwaway2b4c",
+      "created": "2026-08-23",
+      "url": "https://www.reddit.com/r/SweepstakeSideHustle/comments/1vwb6sa/free_spins_lonestar_82326/p5hzrd1/",
+      "score": 1,
+      "text": "Yep - and Real Prize. Same thing, holding my money hostage since 7/31. All B2B sites (Hello Millions, SpinBlitz, McLuck, and PlayFame) should be blacklisted as well. Pretty sure Dogbear just gets a fat referral bonus while they ban players for winning.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "onlinegambling",
+      "title": "comment by u/Faith_based",
+      "created": "2026-08-17",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1vq3v61/hello_millions_scam/p478oxs/",
+      "score": 1,
+      "text": "Not sure but I started an account on hello millions and I rarely use it as I noticed they don’t even give daily bonuses and their deals are kinda shite compared to most other online casinos. I don’t have any experience but man that sucks I hope you get it figured out. The few times I was having problems with online casinos and I talked to their support as soon as I mentioned I have a lawyer or some kind of legal consequences and leave them a bad review somehow my issue usually then magically gets resolved🤣. They can’t just shut down your account they have to give you a reason, did you possibly create a duplicate account by accident? I’ve done that before by using Apple ID to create an account then trying to sign in with my email, google etc sometimes it creates another account and you then have to sort that out because they’ll block redemptions.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "onlinegambling",
+      "title": "comment by u/OkAssistance8184",
+      "created": "2026-08-17",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1vq3v61/hello_millions_scam/p45b2oq/",
+      "score": 1,
+      "text": "This happened to me also but with a 5k withdraw. I did 2 2400 withdraws because if you did under 2500 you wouldn’t trigger the extra security measures, so since it was under 2500 the approval would be approved right. I check 2 hour later and it was saying approved already so I went to check on it again and bang I couldn’t login anymore said my account was banned and I couldn’t do nothing. Support was no help all the answers were bot answers and etc. thank god 2 days later I get a bank notification that 5000 was deposited in my account so I went straight to the bank and got my money back incase hello millions were to try and wipe my account. This is by far the worst experience I’ve had! And I truly recommend you sign up to spinquest",
+      "hours": [
+        2,
+        48
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "Hello_Millions",
+      "title": "comment by u/madametrebekfor100",
+      "created": "2026-08-16",
+      "url": "https://www.reddit.com/r/Hello_Millions/comments/1vhl0hh/social_competition_disappointment/p3zsgf9/",
+      "score": 1,
+      "text": "This also happened to me. And happens now on any account I have throughout their hello millions multiverse (mcluck etc). One time it had been a year since I had redeemed one and they still made me wait a holding period. I stopped doing contests foe the most part and for a reason and unfortunately probably will again. Support is way too overloaded for this stuff. The last time I tried live chat there was 150-200 people ahead of me. Bc I could just leave it up on my work desktop I left it running to see how long and it took over two hours of virtually waiting in line to be told that. They’re just so many options for social casinos in the mix that, I just move on if a company gets shady, picky or super cheap. More fish in the sea. But we had a good run 😂🤣😂",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "adultingph",
+      "title": "comment by u/cloudypopsicle",
+      "created": "2026-08-12",
+      "url": "https://www.reddit.com/r/adultingph/comments/1vmfvku/mentally_physically_emotionally_and_financially/p39ezg8/",
+      "score": 0,
+      "text": "Ay hindi para magonline mamalimos, I'm just voicing my rants here, the agency did really told him about his visa application na approved, and he also received and email and no the agency didn't tell mu husband to resign,it is his choice since akala nya makakaalis na sya sooner,his mom knows his agent so may contact sya and they are somewhat close. He choose to resign kasi incase na may schedule na sya that month for flight hindi na sya makakapagrender which is needed. My husbands salary on his previous job before the bank was around 12k less deductions and when he landed sa bank he's getting around 30k+ sa salary and allowance . 8:30-5:30 work nila and nung probi pa sya he come home late na talaga 11-12 ganung level and his overtime pay that time malaki talaga. Hindi naman same time yung out nila so hindi fixed yung sahod , every year tumataas yung sahod nila so yung deductions rin tumataas. He wasn't getting deductions pa when he's still on probi so may naipon and also got his CBA dag",
+      "hours": [
+        360,
+        360,
+        0.5
+      ]
+    },
     {
       "source": "trustpilot",
       "subreddit": null,

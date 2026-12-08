@@ -1,6 +1,6 @@
 # American Luck — player-reported dossier
 
-Generated 2026-12-07T11:47:14.571Z. Reddit 27 · Trustpilot 25.
+Generated 2026-12-07T12:50:46.409Z. Reddit 27 · Trustpilot 25.
 Reported payout times parsed: 8 (median 24h).
 
 > Attribution rule: quote these as **player-reported**, never as our own test.

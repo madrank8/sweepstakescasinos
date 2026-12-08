@@ -2,15 +2,400 @@
   "slug": "playfame",
   "brandName": "Playfame",
   "domain": "playfame.com",
-  "generatedAt": "2026-12-07T12:20:32.763Z",
+  "generatedAt": "2026-12-07T17:08:12.441Z",
   "counts": {
-    "reddit": 0,
-    "trustpilot": 0
+    "reddit": 28,
+    "trustpilot": 7
   },
   "reportedHoursToPayout": {
-    "median": null,
-    "n": 0,
-    "values": []
+    "median": 120,
+    "n": 13,
+    "values": [
+      720,
+      168,
+      120,
+      64.8,
+      45.6,
+      24,
+      132,
+      331.2,
+      465.6,
+      72,
+      120,
+      10,
+      0.1
+    ]
   },
-  "items": []
+  "items": [
+    {
+      "source": "reddit-post",
+      "subreddit": "DailyCashList",
+      "title": "Playfame legit?",
+      "created": "2026-08-11",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1vl3fbz/playfame_legit/",
+      "score": 4,
+      "text": "Is playfame legit? And how long is redemption roughly",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "CashInStyle",
+      "title": "🎉 Referral Contest Winners Announced! 🎉",
+      "created": "2026-10-11",
+      "url": "https://www.reddit.com/r/CashInStyle/comments/1x38akx/referral_contest_winners_announced/",
+      "score": 1,
+      "text": "🎉 **Referral Contest Winners Announced!** 🎉 Congratulations to our top referrers this week! 🏆🔥 Your efforts and dedication continue to make the CashInStyle (CIS) community amazing! 💪✨ 🏆 **Referral Contest Winners:** 🥇 CIS Panelist 🥇 CIS Panelist 🥇 sivedme 🥇 ConsPubli 🥇 CIS Panelist 🥇 akos38 🥇 Auzzieky 🥇 v7kill 🥇 Maxmaro 🥇 oussama55 👏 **Incredible work, everyone!** You’ve shown what true hustle looks like! 💪✨ ❌ **Didn't make it this time?** No worries — **the leaderboard has RESET!** 🚀 That means a fresh opportunity for EVERYONE to climb to the top and win big. Keep grinding, keep referring, and the spotlight could be on YOU next week! 🏆🔥 📈 **Top Offers This Week:** 🔥 Chime - $200 Direct Deposit 🔥 The Farmer's Dog - Purchase 🔥 OG: Predict & Trade The Future 🔥 Raid Shadow Legends - Multi - 30 days 🔥 Lonestar Casino 🔥 SoFi Checking and Savings - Register + $350 Direct Deposit 🔥 Frost & Flame: King of Avalon 🔥 Playfame iOS US 🔥 Jackpota - Multi 🔥 Splash Coin",
+      "hours": [
+        720,
+        168
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "SweepstakesReviews_US",
+      "title": "Sweepstakes Social Casinos – Fall 2026 No Deposit List (28 Sites, Free SC & Promo Codes + Tips)",
+      "created": "2026-10-10",
+      "url": "https://www.reddit.com/r/SweepstakesReviews_US/comments/1x2mv5g/sweepstakes_social_casinos_fall_2026_no_deposit/",
+      "score": 1,
+      "text": "Fall update: every sweeps casino worth joining right now, plus how to turn free SC into actual redemptions. # Tips & tricks \\* **Claim daily.** Bonuses reset every 24h and streaks break if you miss a day. 0.3 SC/day across 5 sites ≈ 45 SC/month. \\* **Log in for drops.** Wheels, scratch cards and timers only pay if you show up. \\* **Use mail-in (AMOE).** Free SC by post. Follow the rules exactly. Best now: AceBet 7.5 SC, LuckyZino 5 SC, Mrs. Maple 2 SC. \\* **Do KYC on day one.** It takes 24–72h, and nothing redeems until it's done. \\* **Play SC on 96%+ RTP slots.** Test games and chase jackpots with GC. \\* **Redeem at the minimum.** \"One more spin\" is how balances hit zero. **Why smaller can be better:** 2 SC with 1x playthrough and a 10 SC minimum beats 10 SC with 3x playthrough, a 100 SC minimum and a 7-day expiry. Always check the rules, not the banner. # Fall 2026 list (no deposit, no code needed) We picked these for verified fast payouts, clean terms and working mail-in. Offers cha",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "Stake",
+      "title": "If you cash out your Stake winnings in Bitcoin, this might be worth checking out",
+      "created": "2026-10-02",
+      "url": "https://www.reddit.com/r/Stake/comments/1wvxgqq/if_you_cash_out_your_stake_winnings_in_bitcoin/",
+      "score": 1,
+      "text": "If you cash out from Stake in Bitcoin (AceBet, PlayFame, and several others also allow it), this is what I've been doing with some of mine. I use GoMining, which lets you buy digital shares in Bitcoin mining and earn BTC from it daily. Returns vary, obviously, but I think it's worth looking into if you're already getting paid in BTC. Also, the ROl will be insane once Bitcoin hits another bull market. If nothing else, it's free to check out: https://gomining.com/?ref=CP4Q71K Code: CP4Q71K That is my referral link, just to be transparent. Feel free to ask any questions. I've been using GoMining tor about 5 months now.",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "gambling",
+      "title": "If you cash out your sweeps casino winnings in Bitcoin (Stake, AceBet, PlayFame, etc), this might be worth checking out",
+      "created": "2026-10-02",
+      "url": "https://www.reddit.com/r/gambling/comments/1wvxeoj/if_you_cash_out_your_sweeps_casino_winnings_in/",
+      "score": 1,
+      "text": "[removed]",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "onlinegambling",
+      "title": "Massive win on Playfame, looking for advice.",
+      "created": "2026-10-02",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1wvtpg1/massive_win_on_playfame_looking_for_advice/",
+      "score": 1,
+      "text": "So I went on a massive run on Playfame and I am up multiple max redemptions. Anyone here cashout a large win with them? What was the experience? What kind of time frame? I have some smaller redemptions from earlier this year that went through just fine but I know things can get tricky for the large ones.",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "DailyCashList",
+      "title": "Class Action Lawsuit Settlements Against McLuck, SpinBlitz, HelloMillions, PlayFame",
+      "created": "2026-09-25",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1wpqe6a/class_action_lawsuit_settlements_against_mcluck/",
+      "score": 1,
+      "text": "Just got the email today. We won! They have agreed to settle!! Check your emails FYI I used these sites in 2025 and my debit card was used for hundreds of fraudulent charges. I know they recently took away their daily bonus, which sucks, but it doesnt matter since no one should be using these fake casinos anyway. Scammers!!! \" Dear REDACTED, Milberg PLLC is pleased to announce that you have received a settlement offer in your McLuck, Hello Millions, Play Fame, and/or Spin Blitz **(“B-Two”)** case. To claim your settlement,\"",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "ModoCasinoOfficial",
+      "title": "Missing SC",
+      "created": "2026-09-17",
+      "url": "https://www.reddit.com/r/ModoCasinoOfficial/comments/1wj8vlp/missing_sc/",
+      "score": 1,
+      "text": "I recently made a purchase on Modo for 17.99. While I was still in Pennsylvania I somehow purchased only gold coins now mind you I have never purchased gold coins. I wouldn’t. Especially without getting SC included. They are refusing to refund or credit. They cited some legal code. I have spent a ton of money on this casino. I’m really displeased. Given the fact I was 3 miles from my home within an eligible SC state, Pennsylvania, and feel completely scammed. I’m better off on tang and playfame. What a disappointment l",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "slotmachine",
+      "title": "Best online slots?",
+      "created": "2026-09-11",
+      "url": "https://www.reddit.com/r/slotmachine/comments/1wd15rv/best_online_slots/",
+      "score": 1,
+      "text": "(These ARE NOT ONLINE GAMBLING SLOTS) 😉😉 I live in illinois. Looking for online slots to play that have daily bonus These are the ones I have so far. Rebet - easiest and fastest redemption process imo Mr goodwin - just redeemed for the first time today. You have to make a purchase before being eligible to redeem. $100 minimum for card and ach - the first time i tried it didnt verify my card. Got declined. Second attempt I took a screenshot of my card I fo on my uber app bc thats the card I redeemed to and my physical card is unreadable. Got declined due to me cropping the screenshot. I submitted a non cropped screenshot around noon. Still processing. Mega bonanza - $50 minimum cashout it said 3-5 business days. I cashed out 10p Thursday. Got approved 7a friday got my winnings 3pm firday Lavish luck - i rarely won on here. I won $20 once. Cashed out to my bank account. Super fast and easy Below are the ones I havent won YET Scarlet sands Sweepsharks (the thing i like about this one is",
+      "hours": [
+        120
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "BonusBandit",
+      "title": "Today's free sweeps coin drops (September 10, 2026)",
+      "created": "2026-09-10",
+      "url": "https://www.reddit.com/r/BonusBandit/comments/1wcmh9o/todays_free_sweeps_coin_drops_september_10_2026/",
+      "score": 1,
+      "text": "12 sweepstakes casinos are showing a fresh no-purchase daily bonus on our tracker. Scores are today's database values, highest first; where the feed states no amount, we don't guess. - **PlayFame**: fresh drop, amount not stated. Spotted at 12:30 UTC. Trusted tier, 79/100. First-hand: two cashouts paid, averaging 2.7 days. [Claim the bonus](https://bonusbandit.win/go/drop/play-fame) · [Trust score](https://bonusbandit.win/trust-score/play-fame/?utm_source=reddit&utm_medium=post&utm_campaign=daily-roundup) - **WowVegas**: **2 SC**. Spotted at 02:00 UTC. Trusted tier, 76/100. First-hand: two cashouts paid, averaging 1.9 days. [Claim the bonus](https://bonusbandit.win/go/drop/wow-vegas) · [Trust score](https://bonusbandit.win/trust-score/wow-vegas/?utm_source=reddit&utm_medium=post&utm_campaign=daily-roundup) - **Sportzino**: **10 free spins**. Spotted at 02:00 UTC. Trusted tier, 73/100. [Claim the bonus](https://bonusbandit.win/go/drop/sportzino) · [Trust score](https://bonusbandit.win/t",
+      "hours": [
+        64.8,
+        45.6,
+        24,
+        132,
+        331.2,
+        465.6
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "DailyCashList",
+      "title": "New Partner Posts Coming to r/DailyCashList",
+      "created": "2026-09-06",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1w8z0i3/new_partner_posts_coming_to_rdailycashlist/",
+      "score": 1,
+      "text": "**Hi everyone,** I’m partnering with B-Two Operations, the team behind **SpinBlitz, McLuck, HelloMillions, and PlayFame**. As part of this partnership they’ll be posting in r/DailyCashList. I will be running a **1-month trial** to make sure this is a good fit for the community. If it’s just ads or it isn’t helping the community, I’ll end it. I’ll still be running the subreddit as always; this should just add more content, support, and hopefully value for everyone already playing these brands. I’ve spoken with them and I think they can bring real value to the community. Some post ideas are… * freebies * new offers / promotions * event announcements * polls * other community‑focused content I like that they are not new, they are well established in the social casino space and their goal isn’t acquisition but rather keeping their current players informed and satisfied. You will also have direct access to customer service / community contact from their team. Official posts from them will b",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "PlayFameOfficial",
+      "title": "Playfame redemption",
+      "created": "2026-08-24",
+      "url": "https://www.reddit.com/r/PlayFameOfficial/comments/1vx7rqn/playfame_redemption/",
+      "score": 1,
+      "text": "[removed]",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "gambling",
+      "title": "Can someone how me through this? I'm freaking out. Withdraw attempt / account suspended",
+      "created": "2026-08-23",
+      "url": "https://www.reddit.com/r/gambling/comments/1vw87hh/can_someone_how_me_through_this_im_freaking_out/",
+      "score": 1,
+      "text": "Hello, I was playing PlayFame this week and it's my first week on it. Deposited around 5k. Endddd up getting it to about 31k and now I am trying to withdraw. I verified my account with my driversss license but the first withdraw attempt Of 6k got to processing and that's when the account got suspended. (3 other transactions for 10k,10K,5k) are still pending so they weren't canceled which is good... but I'm wondering if it's because they need to more ID documents to verify it's me? I've never had this happen so I'm freaking out at 31k is life changing money. Customer service hasn't been too helpful but it is the weekend and just happened so. They said their review team will get in touch with me, but I'm just worried they will ban me or take the money. If anyone has any experience or help please let me know",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "onlinegambling",
+      "title": "Can someone how me through this? I’m freaking out. Withdraw attempt / account suspended",
+      "created": "2026-08-23",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1vw74qy/can_someone_how_me_through_this_im_freaking_out/",
+      "score": 1,
+      "text": "Hello, I was playing PlayFame this week and it’s my first week on it. Deposited around 5k. Endddd up getting it to about 31k and now I am trying to withdraw. I verified my account with my driversss license but the first withdraw attempt Of 6k got to processing and that’s when the account got suspended. (3 other transactions for 10k,10k,5k) are still pending so they weren’t canceled which is good… but I’m wondering if it’s because they need to more ID documents to verify it’s me? I’ve never had this happen so I’m freaking out at 31k is life changing money. Customer service hasn’t been too helpful but it is the weekend and just happened so. They said their review team will get in touch with me, but I’m just worried they will ban me or take the money. If anyone has any experience or help please let me know",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "gambling",
+      "title": "My account got restricted as I am trying wit withdraw need help asap.",
+      "created": "2026-08-23",
+      "url": "https://www.reddit.com/r/gambling/comments/1vw2vck/my_account_got_restricted_as_i_am_trying_wit/",
+      "score": 1,
+      "text": "Just tried to log in this morning to check my account and it says restricted, the account isn't even 3 days old. Was fully verified and I had a pending 31000 coming out. This is for playfame, I’m hoping it gets figured out as that’s life changing money.",
+      "hours": [
+        72
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "gambling",
+      "title": "Anyone ever use PlayFame? Withdrawing my biggest yet and need reassurance",
+      "created": "2026-08-22",
+      "url": "https://www.reddit.com/r/gambling/comments/1vvrnqz/anyone_ever_use_playfame_withdrawing_my_biggest/",
+      "score": 1,
+      "text": "Got extremely lucky,,, twice… hit a 17k one spin form a $35 bet, lost it back to 6k, played today and hit a 25k hit. Withdrawing all and not touching it. Wondering if anyone’s had any luck with them. Just wanting to make sure my funds go through!",
+      "hours": []
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "gambling",
+      "title": "Anyone use PlayFame? Just hit 5k! Worried lol",
+      "created": "2026-08-21",
+      "url": "https://www.reddit.com/r/gambling/comments/1vus2l9/anyone_use_playfame_just_hit_5k_worried_lol/",
+      "score": 1,
+      "text": "Just hit 5k on playfame, wondering anyone ever use them or have issues with withdraws? It’s pending for my bank but says 3-5 business days (usually so you play through it I’m sure lol) so was just seeing if I need to be worried at all.",
+      "hours": [
+        120
+      ]
+    },
+    {
+      "source": "reddit-post",
+      "subreddit": "DailyCashList",
+      "title": "Playfame redeem time question",
+      "created": "2026-08-17",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1vqpssm/playfame_redeem_time_question/",
+      "score": 1,
+      "text": "[removed]",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "FreeCash",
+      "title": "comment by u/LampSsbm",
+      "created": "2026-10-07",
+      "url": "https://www.reddit.com/r/FreeCash/comments/1wvovg2/ban_review_megathread_october_2026/pegrkp1/",
+      "score": 1,
+      "text": "* Freecash ID: 114656390 * I chose the Playfame app offer and I completed all the reward steps the night of 10/6. I was able to complete them quickly because they were just rewards for depositing into the Playfame app. I used my iPhone and apple pay to deposit into the app. Freecash tracked and completed the offer and I had confirmed the pending funds. Several hours later, I saw that my account is now restricting payouts. I have previously gotten paid out from freecash in the past and have done all verification. I tried using Live Chat to resolve the issue, but I have not received a message in there in almost 10 hours.",
+      "hours": [
+        10
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "HouseofNinjas",
+      "title": "comment by u/AutoModerator",
+      "created": "2026-10-02",
+      "url": "https://www.reddit.com/r/HouseofNinjas/comments/1wvzbno/sweepstakes_casinos_usa_2026_we_compared_social/pdg5dpf/",
+      "score": 1,
+      "text": "If you're comparing social and sweepstakes casinos available to US players, these are five options I'd put on the shortlist based on overall game selection, usability and mobile experience: [MegaBonanza](https://fitnessreviewed.com/xzHo) – one of the more feature-rich options, with a broad range of games and a platform that gives you plenty to explore. [CrownCoins](https://fitnessreviewed.com/lg3P) – has a polished feel overall, with a clean layout and a strong mix of games that makes the site easy to get familiar with. [Jackpota](https://fitnessreviewed.com/ZSJr) – a good choice for players who value variety, with lots of different titles and sections to browse through. [PlayFame](https://fitnessreviewed.com/MOZ9) – keeps things relatively simple, especially on mobile, with straightforward navigation and an uncluttered interface. [CardCrush](https://fitnessreviewed.com/y3iJ) – offers a simple setup with enough variety to make it a useful alternative when comparing different social cas",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "SweepstakesChurning",
+      "title": "comment by u/throwaway2b4c",
+      "created": "2026-09-13",
+      "url": "https://www.reddit.com/r/SweepstakesChurning/comments/1wepg0c/updated_list_of_recommended_sites/p9gdbha/",
+      "score": 1,
+      "text": "Stay away from B2 sites (PlayFame, SpinBlitz, Hello Millions) they banned me for winning and are fighting the charge backs. Lonestar and RealPrize - have had a redemption out since 7/31. I feel like they are scam artists at this point",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "Referrallinks",
+      "title": "comment by u/Original-Acadia-3729",
+      "created": "2026-09-10",
+      "url": "https://www.reddit.com/r/Referrallinks/comments/1w49r4k/urgently_need_500_any_ideas_on_how_to_get_it_in_a/p906p39/",
+      "score": 1,
+      "text": "I normally play Juwa or orion. Im stuck on Juwa right now and I go directly through a person on Facebook. Been using the same person 3 years. No scam. I've also won 5000 from Playfame and the next day 2400 on Hello millions. Ive cashed out 500 , 800, 350. Spinblitz as well. Personally I lose way more on big casinos so I stay away.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "PlayFameOfficial",
+      "title": "comment by u/TypeLogical1014",
+      "created": "2026-09-09",
+      "url": "https://www.reddit.com/r/PlayFameOfficial/comments/1w825pi/loyalty_club/p8rt3b2/",
+      "score": 1,
+      "text": "Hello there, We’d be happy to look into this for you! Please email us at [support@playfame.com](mailto:support@playfame.com) with the same screenshot so we can locate your account and assist you further.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "DailyCashList",
+      "title": "comment by u/HumanPoem8059",
+      "created": "2026-09-08",
+      "url": "https://www.reddit.com/r/DailyCashList/comments/1w8cuon/casinos_that_pay_out_thru_paypal_quickly/p8jr2k7/",
+      "score": 1,
+      "text": "Bangcoins, coinz.us guarantees less then an hour, Courtside has always paid me an hour and a half after approval which was only 4 minutes, Stake i believe after your first redemption goes through, Playfame and Megabonaza have always been the next day before noon unless it was a weekend",
+      "hours": [
+        0.1
+      ]
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "classactions",
+      "title": "comment by u/Middle_Question2312",
+      "created": "2026-09-07",
+      "url": "https://www.reddit.com/r/classactions/comments/1w9wk64/mass_arbitration_vs_online_casino/p8ejie8/",
+      "score": 1,
+      "text": "Yes so i actually signed up for pulsz, playfame, spin blitz & hello millions separately. Milberg grouped all of the b-two companies together and pulsz but itself,, so I’ll be receiving 2 settlements but yes, you would’ve had to sign up for each site separately. I also only had to provide my statements and email from each site, I don’t remember uploading bank statements & I’m not sure what my win to lose ratio was. It wasn’t listed in any of the paperwork and I’m not too sure how I’d find it on the websites. I did use multiple so really I wasn’t keeping track of what I spent lol",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "classactions",
+      "title": "comment by u/indigothecaretaker",
+      "created": "2026-09-07",
+      "url": "https://www.reddit.com/r/classactions/comments/1w9wk64/mass_arbitration_vs_online_casino/p8ei5uh/",
+      "score": 1,
+      "text": "Thats odd considering I could only sign up for hello millions but have substantial losses across mcluck, spinblitz and playfame as well and they said my case was only based on hello millions and other damages would have to be seeked separately. Did you have bank statements? You don’t know how much you spent vs loss etc? My total spend on hello millions alone is $301k and $30k losses, total B2 in general is over $100k losses and likely $600k+ spend. May have to just seek individual arbitration with a different firm.",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "classactions",
+      "title": "comment by u/Middle_Question2312",
+      "created": "2026-09-07",
+      "url": "https://www.reddit.com/r/classactions/comments/1w9wk64/mass_arbitration_vs_online_casino/p8e9t65/",
+      "score": 1,
+      "text": "Also I think it depends on how many b-2 sites you played on. I played on hello millions, spinblitz & playfame. That could also determine payouts",
+      "hours": []
+    },
+    {
+      "source": "reddit-comment",
+      "subreddit": "Casino",
+      "title": "comment by u/Bwool056",
+      "created": "2026-09-07",
+      "url": "https://www.reddit.com/r/Casino/comments/1w9kg15/the_best_loyalty_rewards_and_cashback_systems_at/p8b8uuw/",
+      "score": 1,
+      "text": "PlayFame was nice to me won 1500 of free 10 and gave it all back gone in 30 mins if my account is verified and good to go I’ll deposit3is amounts so I didn’t cancel all and cancel one by one smh 🤦‍♂️",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/playfame.com",
+      "score": null,
+      "text": "Looking at 1,206 reviews, reviewers overwhelmingly had a great experience with this company. Customers frequently praise the fantastic variety of entertaining games, noting that the platform offers exciting challenges and smooth navigation. Additionally, users appreciate the prompt payouts and the engaging daily bonuses that make playing enjoyable and rewarding. Some reviewers were not happy with customer support, mentioning excessively long waiting times and difficulties reaching a live agent. A few other people also noted that accounts experienced access issues after attempting to redeem their winnings. Some consumers also shared frustrating experiences regarding deposit management and gaming returns.See more",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/playfame.com",
+      "score": null,
+      "text": "Clients share ambiguous opinions on payment experiences, as some reviewers report fast payouts, easy... See more",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/playfame.com",
+      "score": null,
+      "text": "So far the games are fun, verification was quick and easy, and I’m making my first redemption of $2,094.55 we will see how long this takes and how smooth it goes I WILL UPDATE ON HOW IT GOES UPDAT... See more",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/playfame.com",
+      "score": null,
+      "text": "I enjoy the quality platform for real chances for big wins and lasting entertainment. There is something new and exciting everyday to fuel the fun and daily bonus that increase every day! The customer... See more",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/playfame.com",
+      "score": null,
+      "text": "## [Amazing platform easy to redeem](https://www.trustpilot.com/reviews/6b16bdfa75cd8566cf8542db)",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/playfame.com",
+      "score": null,
+      "text": "## [Simple cash out and fun games](https://www.trustpilot.com/reviews/6b16886af01503cbdb366a24)",
+      "hours": []
+    },
+    {
+      "source": "trustpilot",
+      "subreddit": null,
+      "title": "Trustpilot review",
+      "created": "",
+      "url": "https://www.trustpilot.com/review/playfame.com",
+      "score": null,
+      "text": "Love the games and rewards. Account was verified with ease and redemption process seems simple.",
+      "hours": []
+    }
+  ]
 }

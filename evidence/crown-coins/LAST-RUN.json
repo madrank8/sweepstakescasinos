@@ -4,20 +4,22 @@
     "brand_slug": "crown-coins",
     "date_tested": "2026-12-07",
     "tester_state": "FL",
-    "could_test": "no-redemption",
+    "could_test": "Y",
     "promo_code_needed": "see notes",
     "state_availability_ok": "",
-    "evidence_files": "crown-coins-resume-verify-link-73lm-20261207.png; crown-coins-post-gate-763m-20261207.png; crown-coins-post-login-86fu-20261207.png; crown-coins-welcome-balance-8a8g-20261207.png; crown-coins-lobby-8axq-20261207.png; crown-coins-cashier-8emd-20261207.png",
-    "notes": "Resumed: opened saved confirmation link. No login submit control. Steps: age-gate → login → welcome → lobby → cashier",
+    "evidence_files": "crown-coins-resume-verify-link-rgmr-20261207.png; crown-coins-post-gate-rj74-20261207.png; crown-coins-post-login-sji7-20261207.png; crown-coins-welcome-balance-snbs-20261207.png; crown-coins-lobby-snzo-20261207.png; crown-coins-cashier-t15o-20261207.png",
+    "notes": "Resumed: opened saved confirmation link. No login submit control. Methods seen: ACH. Steps: age-gate → location → login → welcome → lobby → cashier",
     "welcome_credited": "",
-    "games_ok": "Lobby loaded, games list visible"
+    "games_ok": "Lobby loaded, games list visible",
+    "redemption_method": "ACH"
   },
   "steps": [
     "age-gate",
+    "location",
     "login",
     "welcome",
     "lobby",
     "cashier"
   ],
-  "at": "2026-12-07T10:44:38Z"
+  "at": "2026-12-07T14:44:37Z"
 }

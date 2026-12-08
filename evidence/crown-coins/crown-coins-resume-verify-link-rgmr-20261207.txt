@@ -1,0 +1,5 @@
+resumed existing account
+Email Verification
+Success!
+
+Your email was verified successfully

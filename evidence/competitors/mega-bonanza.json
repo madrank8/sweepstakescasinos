@@ -1,11 +1,331 @@
 {
   "slug": "mega-bonanza",
   "brandName": "Mega Bonanza",
-  "scannedAt": "2026-12-07T12:33:11.702Z",
+  "scannedAt": "2026-12-08T12:19:09.526Z",
   "sources": [
     "https://sweepstakescasinoreviews.com/review/mega-bonanza",
     "https://deadspin.com/sweepstakes-casinos/reviews/mega-bonanza",
-    "https://megabonanza.com"
+    "https://megabonanza.com",
+    "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+    "https://www.thelines.com/casino/sweepstakes/megabonanza/redemption",
+    "https://thegamehaus.com/igaming/reviews/megabonanza/redemption",
+    "https://about.darkhorseodds.com/sweepstakes-casinos/mega-bonanza"
   ],
-  "facts": []
+  "facts": [
+    {
+      "field": "welcome_bonus",
+      "value": "7,500 GC + 2.5 SC",
+      "quote": "7,500 Gold Coins + 2.5 Sweeps Coins",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.887Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,500 GC + 0.20 SC",
+      "quote": "1,500 Gold Coins + 0.20 Sweeps Coins",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.887Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "2.5 SC",
+      "quote": "MegaBonanza offers a no-deposit sign-up bonus consisting of 7,500 Gold coins and 2.5 Sweeps Coins.",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.887Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1500 GC + 0.20 SC",
+      "quote": "| Daily Login Bonus | Daily | 1500 GC + 0.20 SC (scales with rank) | Log in each day to qualify |",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.887Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "0.20 SC",
+      "quote": "| Daily Login Bonus | Daily | 1500 GC + 0.20 SC (scales with rank) | Log in each day to qualify |",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.887Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "30,000 GC + 50 SC",
+      "quote": "| Refer a Friend | 10 Referrals per year | 15 SC + 30,000 GC (friend spends $30+); bonus 50 SC + 100,000 GC (friend reaches $500+) | Share your referral link |",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.887Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "15 SC",
+      "quote": "| Refer a Friend | 10 Referrals per year | 15 SC + 30,000 GC (friend spends $30+); bonus 50 SC + 100,000 GC (friend reaches $500+) | Share your referral link |",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.887Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "30,000 GC + 15 SC",
+      "quote": "If a friend whom you invite spends $30 or more, you get 30,000 GC + 15 SC.",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.887Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "100,000 GC + 50 SC",
+      "quote": "And if he/she spends $500, you get an extra 100,000 GC + 50 SC.",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "20,000,000 GC + 50,000 SC",
+      "quote": "The Mega Jackpot starts at 20,000,000 GC and 50,000 SC, with guaranteed drops at 10 billion GC and 600,000 SC.",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "50,000 GC + 25 SC",
+      "quote": "| $9.99 | 50,000 GC | 25 SC | Best (for first purchase) |",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "40,000 GC + 20 SC",
+      "quote": "| $19.99 | 40,000 GC | 20 SC | Fair |",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "200,000 GC + 101 SC",
+      "quote": "| $99.99 | 200,000 GC | 101 SC | Good |",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "600,000 GC + 303 SC",
+      "quote": "| $299.99 | 600,000 GC | 303 SC | Good |",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "min_redemption",
+      "value": "10 SC",
+      "quote": "The minimum redemption is 10 Sweeps Coins, which can be redeemed using an electronic gift card.",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "7500 GC + 2.5 SC",
+      "quote": "On the welcome screen, you’ll see your 7500 GC and 2.5 SC.",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "100 SC",
+      "quote": "Invite your friends and get a refer a friend bonus that goes up to 500K Gold Coins and 100 Sweeps Coins",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "437,000 GC + 17.5 SC",
+      "quote": "437,000 Gold Coins + 17.5 Sweeps Coins Free",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "58,000 GC + 58 SC",
+      "quote": "58,000 Gold Coins + 58 Sweeps Coins Free",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "5000 GC + 50 SC",
+      "quote": "150% Up To 5000 GC + 50 Sweeps Coins Free",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.888Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,500 GC + 0.2 SC",
+      "quote": "Yes, you can claim a daily login reward of 1,500 Gold Coins and 0.2 Sweeps Coins every 24 hours just for signing into your account.",
+      "source": "igamingfuture.com",
+      "url": "https://igamingfuture.com/sweepstakes-casinos/reviews/megabonanza",
+      "fetchedAt": "2026-12-08T12:18:59.889Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "method",
+      "value": "gift card",
+      "quote": "Since MegaBonanza is a sweepstakes casino, you can only redeem eligible Sweeps Coins (SCs) to exchange for a real prize, as you’ll find out below. We'll cover how to use FREE SCs, talk about their 1x playthrough requirement, and explain how you can redeem SC winnings for gift cards or a cash prize, ",
+      "source": "thelines.com",
+      "url": "https://www.thelines.com/casino/sweepstakes/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:03.670Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "7,500 GC + 2.5 SC",
+      "quote": "Firstly, you’ll receive a welcome bonus when you sign up, currently offering the following virtual currencies: 7,500 Gold Coins (GCs) 2.5 FREE Sweeps Coins (SCs) The two virtual currencies are separate from one another and you’ll use them in different ways.",
+      "source": "thelines.com",
+      "url": "https://www.thelines.com/casino/sweepstakes/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:03.670Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,500 GC + 0.20 SC",
+      "quote": "Additional T&Cs apply. Daily Bonus 1,500 GC and 0.20 FREE SC Play Now MegaBonanza Promo Age 21+.",
+      "source": "thelines.com",
+      "url": "https://www.thelines.com/casino/sweepstakes/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:03.670Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "1,500 GC + 0.2 SC",
+      "quote": "Here are a few suggestions. Daily login bonus The standard daily login brings you 1,500 GCs plus 0.2 FREE SCs.",
+      "source": "thelines.com",
+      "url": "https://www.thelines.com/casino/sweepstakes/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:03.670Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "130,000 GC + 65 SC",
+      "quote": "Additional T&Cs apply. Refer-a-friend program If you refer someone and they meet the requirements to unlock a bonus for you, you could get a maximum of 130,000 GCs along with 65 FREE SCs to play with.",
+      "source": "thelines.com",
+      "url": "https://www.thelines.com/casino/sweepstakes/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:03.670Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "method",
+      "value": "Gift Card",
+      "quote": "MegaBonaza Redemption Explained: Easy Steps to Redeem Cash or Gift Cards",
+      "source": "thegamehaus.com",
+      "url": "https://thegamehaus.com/igaming/reviews/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:06.200Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "method",
+      "value": "gift card",
+      "quote": "MegaBonanza supports cash prize and gift card redemptions.",
+      "source": "thegamehaus.com",
+      "url": "https://thegamehaus.com/igaming/reviews/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:06.200Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "7,500 GC + 2.5 SC",
+      "quote": "MegaBonanza Casino welcomes new players with a 7,500 GC and 2.5 SC bonus.",
+      "source": "thegamehaus.com",
+      "url": "https://thegamehaus.com/igaming/reviews/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:06.200Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "2.5 SC",
+      "quote": "MegaBonanza Casino welcomes new players with a 7,500 GC and 2.5 SC bonus.",
+      "source": "thegamehaus.com",
+      "url": "https://thegamehaus.com/igaming/reviews/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:06.200Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "0.2 SC",
+      "quote": "This bonus offered 0.2 SC and 1,500 GC on the first day, and subsequently, the amount varied.",
+      "source": "thegamehaus.com",
+      "url": "https://thegamehaus.com/igaming/reviews/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:06.200Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "25 SC",
+      "quote": "The bundle gave me a 25 SC bonus.",
+      "source": "thegamehaus.com",
+      "url": "https://thegamehaus.com/igaming/reviews/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:06.200Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "welcome_bonus",
+      "value": "100 SC",
+      "quote": "I went for it, too, and received a 100 SC bonus.",
+      "source": "thegamehaus.com",
+      "url": "https://thegamehaus.com/igaming/reviews/megabonanza/redemption",
+      "fetchedAt": "2026-12-08T12:19:06.200Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "min_redemption",
+      "value": "0.50 SC",
+      "quote": "To keep volatility at a bare minimum you’d place 0.50 SC on both “1st 12” and “2nd 12”. Highest RTP Game Gravity Blackjack (Manual) 99.46% Auto Roulette 97.3% Step 5: Redeem The minimum redemption amount for Mega Bonanza is $75.",
+      "source": "about.darkhorseodds.com",
+      "url": "https://about.darkhorseodds.com/sweepstakes-casinos/mega-bonanza",
+      "fetchedAt": "2026-12-08T12:19:08.025Z",
+      "viaOperatorDomain": false
+    },
+    {
+      "field": "method",
+      "value": "Skrill",
+      "quote": "Mega Bonanza uses Skrill as a deposit and withdrawal method, which is a popular method among sweepstakes casinos. Join Skrill ‍ Once your playthrough has been completed you will click the “Redeem” button and either link a bank account to send the funds to or redeem to Skrill .",
+      "source": "about.darkhorseodds.com",
+      "url": "https://about.darkhorseodds.com/sweepstakes-casinos/mega-bonanza",
+      "fetchedAt": "2026-12-08T12:19:08.025Z",
+      "viaOperatorDomain": false
+    }
+  ]
 }

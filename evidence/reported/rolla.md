@@ -1,6 +1,6 @@
 # Rolla — player-reported dossier
 
-Generated 2026-12-07T11:49:38.945Z. Reddit 13 · Trustpilot 25.
+Generated 2026-12-07T12:56:11.582Z. Reddit 13 · Trustpilot 25.
 Reported payout times parsed: 14 (median 120h).
 
 > Attribution rule: quote these as **player-reported**, never as our own test.
