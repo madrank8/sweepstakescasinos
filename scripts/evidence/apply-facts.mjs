@@ -65,6 +65,10 @@ function ourRead(db, rep) {
   if (mins.length === 1) lines.push(`every source checked puts the minimum redemption at <strong>${esc(mins[0])}</strong>`);
   else if (mins.length > 1) lines.push(`minimum-redemption claims split between ${mins.map((v) => `<strong>${esc(v)}</strong>`).join(', ')} — that split itself is why you should check the cashier yourself`);
   if (bonuses.length > 1) lines.push(`welcome-bonus figures differ across sources (${esc(bonuses.slice(0, 3).join('; '))})`);
+  if (!speeds.length) {
+    const pm = rep?.reportedHoursToPayout;
+    if (pm?.median && pm.n >= 3) lines.push(`dated player reports median <strong>${pm.median}h</strong> across ${pm.n} accounts (self-selected reports, KYC waits included)`);
+  }
   if (speeds.length) {
     const lo = Math.min(...speeds.map((x) => x.h.min));
     const hi = Math.max(...speeds.map((x) => x.h.max));
