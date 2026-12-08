@@ -62,17 +62,19 @@ function ourRead(db, rep) {
   const speeds = db.facts.filter((f) => f.field === 'payout_speed')
     .map((f) => ({ v: f.value, h: claimHours(f.value) })).filter((x) => x.h);
   const lines = [];
-  if (mins.length === 1) lines.push(`every source we checked puts the minimum redemption at <strong>${esc(mins[0])}</strong>`);
-  else if (mins.length > 1) lines.push(`minimum-redemption claims split between <strong>${esc(mins.join('</strong>, <strong>'))}</strong> — that split itself is why you should check the cashier yourself`);
+  if (mins.length === 1) lines.push(`every source checked puts the minimum redemption at <strong>${esc(mins[0])}</strong>`);
+  else if (mins.length > 1) lines.push(`minimum-redemption claims split between ${mins.map((v) => `<strong>${esc(v)}</strong>`).join(', ')} — that split itself is why you should check the cashier yourself`);
   if (bonuses.length > 1) lines.push(`welcome-bonus figures differ across sources (${esc(bonuses.slice(0, 3).join('; '))})`);
   if (speeds.length) {
     const lo = Math.min(...speeds.map((x) => x.h.min));
     const hi = Math.max(...speeds.map((x) => x.h.max));
-    lines.push(`published payout-speed claims range from <strong>${esc(speeds[0].v)}</strong> to <strong>${esc(speeds.at(-1).v)}</strong>`);
+    if (lo === hi) lines.push(`every published payout-speed claim says <strong>${esc(speeds[0].v)}</strong>`);
+    else lines.push(`published payout-speed claims range from <strong>${esc(speeds[0].v)}</strong> to <strong>${esc(speeds.at(-1).v)}</strong>`);
     const pm = rep?.reportedHoursToPayout;
     if (pm?.median && pm.n >= 3) {
-      const ratio = pm.median / Math.max(lo, 0.25);
-      lines.push(`dated player reports median <strong>${pm.median}h</strong> across ${pm.n} accounts${ratio >= 1.5 ? ` — roughly <strong>${ratio.toFixed(1)}×</strong> the fastest published claim` : ' — in line with the fastest published claim'}`);
+      if (pm.median >= lo * 1.5) lines.push(`dated player reports median <strong>${pm.median}h</strong> across ${pm.n} accounts — roughly <strong>${(pm.median / Math.max(lo, 0.25)).toFixed(1)}×</strong> the fastest published claim`);
+      else if (pm.median * 2 <= lo) lines.push(`dated player reports median <strong>${pm.median}h</strong> across ${pm.n} accounts — well ahead of the published claims`);
+      else lines.push(`dated player reports median <strong>${pm.median}h</strong> across ${pm.n} accounts — consistent with the published claims`);
     }
   }
   if (!lines.length) return '';
